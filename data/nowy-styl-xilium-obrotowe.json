@@ -1,0 +1,1276 @@
+{
+ "schema_version": "1.0",
+ "id": "nowy-styl-xilium-obrotowe",
+ "status": "ready",
+ "archetyp": "fotel-obrotowy",
+ "producent": "Nowy Styl",
+ "kolekcja": "Xilium",
+ "zdjecie_glowne": "nowy-styl-xilium-aranz-03.jpg",
+ "opis_nadrzedny": "Xilium zaprojektował Martin Ballendat — projektant, którego siedziska od trzech dekad wyznaczają standardy ergonomii w europejskich biurach. Efekt tej współpracy z Nowym Stylem zdobył German Design Award 2019 i German Innovation Award w kolorze złotym. To nie są wyróżnienia za wygląd: nagrodzono sposób, w jaki krzesło łączy prostą obsługę z realnym podparciem pleców przez cały dzień pracy.\n\nRodzina obrotowa występuje w trzech odmianach oparcia. UPH/P — tapicerowane, dla tych, którzy wolą pełne, miękkie oparcie klasycznego fotela biurowego. MESH — siatkowe, przewiewne, z naturalną cyrkulacją powietrza przy plecach. DUO-BACK — oparcie dzielone na dwie niezależnie pracujące części, które układają się po obu stronach kręgosłupa i podążają za ruchem pleców zamiast trzymać je w jednej pozycji. Osobno w rodzinie stoi Xilium G — fotel gamingowy na tej samej platformie ergonomicznej, dla stanowisk, gdzie pracuje się i gra dłużej niż osiem godzin.\n\nMechanizm synchroniczny prowadzi oparcie i siedzisko w skoordynowanym ruchu, z regulacją siły odchylenia dopasowaną do wagi użytkownika. Wysokość siedziska reguluje się w zakresie 400–570 mm, zależnie od zastosowanego podnośnika gazowego. Podparcie lędźwiowe, podłokietniki i zagłówek są opcjami — krzesło konfiguruje się pod stanowisko, nie odwrotnie. Tapicerki pochodzą z pełnej biblioteki tkanin Nowego Stylu, od Bondai i Ery po Silvertex i Main Line Flax, więc Xilium wpisze się zarówno w open space, jak i w gabinet.\n\nJakość potwierdzają certyfikat GS nadany przez TÜV SÜD oraz zgodność z normą DIN EN 1335. Projekt: Martin Ballendat. DB Meble — autoryzowany dystrybutor Nowy Styl.",
+ "opis_krotki": "Nagradzana rodzina krzeseł obrotowych projektu Martina Ballendata. Trzy odmiany oparcia — tapicerowane, siatkowe i dzielone DUO-BACK — plus wariant gamingowy, na wspólnej platformie z mechanizmem synchronicznym.",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "nowy-styl",
+   "krzesla-obrotowe"
+  ],
+  "nazwa_kategorii": "Krzesła obrotowe",
+  "podkategoria_slug": "pracownicze",
+  "podkategoria_nazwa": "Pracownicze"
+ },
+ "kategorie": [
+  "krzesla-obrotowe"
+ ],
+ "warianty": [
+  {
+   "kod": "XILIUM-UPHP",
+   "nazwa": "Xilium — oparcie tapicerowane (UPH/P)",
+   "klasa": "fotel-obrotowy",
+   "domyslny": true,
+   "opis_db": "Wersja z pełnym, tapicerowanym oparciem UPH — najbardziej reprezentacyjna sylwetka linii Xilium, przeznaczona do gabinetów i stanowisk menedżerskich, gdzie liczy się klasyczny, „ubrany\" charakter fotela. Miękkie oparcie domyka wizerunek stanowiska i dobrze współgra z gabinetową zabudową. Pod spodem pracuje ten sam mechanizm synchroniczny z opatentowaną funkcją X-MOVE (dynamiczny ruch oparcia na boki) i regulowane podłokietniki, więc komfort dorównuje wersjom operacyjnym. Projekt Martina Ballendata, nagrodzony German Innovation Award Gold 2019.",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Wysokość siedziska (regulacja podnośnikiem gazowym, zależnie od wersji): 410–535 mm (podnośnik GL-STD, certyfikat GS typ B); 400–530 mm (GL-A, GS typ A); 395–565 mm (GL-AX, GS typ Ax); 410–550 mm (GL-40.55, NPR).\nPodstawa: Ø 735 mm (pięcioramienna, TS30 — poliamid czarny/biały lub aluminium).\nKółka: Ø 60 mm (ESH60, do powierzchni miękkich lub twardych).\nGabaryt całkowity (wariant z zagłówkiem): 1259 × 722 × 705 mm (wys. × szer. × gł.).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie i siedzisko tapicerowane, pianka wylewana. Podłokietniki z regulacją wysokości. Podstawa pięcioramienna z poliamidu (czarny/biały) lub metalowa.",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Mechanizm synchroniczny (ER-ST) z regulacją głębokości siedziska; podnośnik gazowy 410–550 mm; kółka Ø 60 mm do powierzchni miękkich (ESH60) lub twardych (ESHH60).",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "znak GS (TÜV SÜD Product Service GmbH)",
+      "DIN EN 1335-1:2020 (wymiary) — typ A/B zależnie od konfiguracji",
+      "DIN EN 1335-2:2019 (bezpieczeństwo)",
+      "AfPS GS 2019:01 PAK",
+      "Certyfikat NF Environnement – Ameublement, nr 00017766, ważny do 03.06.2029, gama XILIUM OPERATIVE"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Regulacja w klasach (kod producenta w nawiasie): 2D (R33), 3D (R53), 4D (R54), XD (R55). Podłokietnik R31 to również klasa 4D (wg cennika, kolumna „Typ”). W wersji UPH/P z certyfikatem GS typ Ax (podnośnik GL-AX) dostępny dodatkowo podłokietnik 4D (R75).",
+     "verified": true
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "opcja",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "4D",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "pracowniczy",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "rysunek_wymiarowy": null,
+   "miniatura": "nowy-styl-xilium-uphp-01.jpg"
+  },
+  {
+   "kod": "XILIUM-MESH",
+   "nazwa": "Xilium — oparcie siatkowe (MESH)",
+   "klasa": "fotel-obrotowy",
+   "domyslny": false,
+   "opis_db": "Wersja z oparciem siatkowym MESH — dla open space i cieplejszych pomieszczeń, gdzie użytkownicy cenią przewiewność i lekką, techniczną estetykę. Elastyczna siatka odprowadza ciepło i dopasowuje się do pleców, a funkcja X-MOVE utrzymuje dynamiczne podparcie także podczas ruchu. Naturalny wybór na stanowiska pracownicze i zespołowe, gdzie fotel ma być ergonomiczny i „oddychający\" przez cały dzień.",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Wysokość siedziska (regulacja podnośnikiem gazowym, zależnie od wersji): 410–535 mm (GL-STD, GS typ B); 400–530 mm (GL-A, GS typ A); 410–550 mm (GL-40.55, NPR).\nPodstawa: Ø 735 mm (pięcioramienna, TS30).\nKółka: Ø 60 mm (ESH60).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie siatkowe (mesh), siedzisko tapicerowane z pianką wylewaną. Podłokietniki z regulacją wysokości. Podstawa poliamidowa lub metalowa.",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Mechanizm synchroniczny (ER-ST) z regulacją głębokości siedziska; podnośnik gazowy 410–550 mm; kółka do powierzchni miękkich lub twardych.",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "znak GS (TÜV SÜD)",
+      "DIN EN 1335-1:2020 (typ A/B)",
+      "DIN EN 1335-2:2019",
+      "AfPS GS 2019:01 PAK",
+      "Certyfikat NF Environnement – Ameublement, nr 00017766, ważny do 03.06.2029, gama XILIUM OPERATIVE"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Regulacja w klasach (kod producenta w nawiasie): 2D (R33), 3D (R53), 4D (R54), XD (R55). Podłokietnik R31 to również klasa 4D (wg cennika, kolumna „Typ”). W wersji UPH/P z certyfikatem GS typ Ax (podnośnik GL-AX) dostępny dodatkowo podłokietnik 4D (R75).",
+     "verified": true
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatkowe",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "opcja",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "4D",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "pracowniczy",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "rysunek_wymiarowy": null,
+   "miniatura": "nowy-styl-xilium-mesh-01.jpg"
+  },
+  {
+   "kod": "XILIUM-DUOBACK",
+   "nazwa": "Xilium — oparcie dzielone DUO-BACK",
+   "klasa": "fotel-obrotowy",
+   "domyslny": false,
+   "wyroznik": "Dzielone oparcie DUO-BACK — dwa niezależne panele",
+   "opis_db": "Wersja z dzielonym oparciem DUO-BACK — dla pracy długodystansowej i użytkowników o wysokich wymaganiach wobec podparcia kręgosłupa. Dwie niezależne płaszczyzny oparcia obejmują plecy po bokach kręgosłupa, odciążając odcinek lędźwiowy przy wielogodzinnym siedzeniu. To najbardziej „zdrowotny\" wariant linii — kierowany tam, gdzie ergonomia jest argumentem zakupowym numer jeden.",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Wysokość siedziska (regulacja podnośnikiem gazowym, zależnie od wersji): 410–535 mm (GL-STD, GS typ B); 400–530 mm (GL-A, GS typ A).\nPodstawa: Ø 735 mm (pięcioramienna, TS30).\nKółka: Ø 60 mm (ESH60).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie dzielone DUO-BACK (dwa niezależne panele tapicerowane), siedzisko tapicerowane. Podłokietniki z regulacją wysokości. Podstawa poliamidowa lub metalowa.",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Mechanizm synchroniczny (ER-ST) z regulacją głębokości siedziska; podnośnik gazowy 410–550 mm.",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "znak GS (TÜV SÜD)",
+      "DIN EN 1335-1:2020 (typ A/B)",
+      "DIN EN 1335-2:2019",
+      "AfPS GS 2019:01 PAK",
+      "Certyfikat NF Environnement – Ameublement, nr 00017766, ważny do 03.06.2029, gama XILIUM OPERATIVE"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Regulacja w klasach (kod producenta w nawiasie): 2D (R33), 3D (R53), 4D (R54), XD (R55). Podłokietnik R31 to również klasa 4D (wg cennika, kolumna „Typ”). W wersji UPH/P z certyfikatem GS typ Ax (podnośnik GL-AX) dostępny dodatkowo podłokietnik 4D (R75).",
+     "verified": true
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "opcja",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "4D",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "pracowniczy",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "rysunek_wymiarowy": null,
+   "miniatura": "nowy-styl-xilium-duoback-01.jpg"
+  },
+  {
+   "kod": "XILIUM-G",
+   "nazwa": "Xilium G — fotel gamingowy",
+   "klasa": "fotel-obrotowy",
+   "domyslny": false,
+   "wyroznik": "Xilium G — wersja gamingowa (zestawienia RED / BLUE / BLACK)",
+   "opis_db": "Xilium G — wariant do stanowisk gamingowych i hybrydowej pracy-gry, projektowany pod wiele godzin ciągłego użycia. Łączy sportową sylwetkę z ergonomią biurowego Xilium: funkcja X-MOVE w standardzie i regulacje znane z wersji operacyjnych. Dla firm i użytkowników, którzy chcą fotela „gamingowego\" bez rezygnacji z jakości i norm rynku biurowego.",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Wysokość siedziska: 405–525 mm (regulacja podnośnikiem gazowym GL-STD).\nPodstawa: Ø 735 mm (pięcioramienna, metalowa — aluminium malowane proszkowo; kolor wg edycji: Carmine Red RAL 3002 / Distant Blue RAL 5023 / White Aluminium RAL 9006).\nKółka: Ø 60 mm (ESH60).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie i siedzisko tapicerowane z osłoną z tworzywa. Podłokietniki HRUA tapicerowane z regulacją wysokości. Podstawa metalowa malowana (m.in. Distant Blue RAL 5023, White Aluminium RAL 9006).",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Mechanizm synchroniczny (ER-ST) z regulacją głębokości siedziska; podnośnik gazowy 405–525 mm.",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "znak GS (TÜV SÜD)",
+      "DIN EN 1335-1:2020",
+      "DIN EN 1335-2:2019"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "4D (R54)",
+     "verified": true
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "opcja",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "4D",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "pracowniczy",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "rysunek_wymiarowy": null,
+   "miniatura": "nowy-styl-xilium-gaming-02.jpg"
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "nowy-styl-xilium-uphp-01.jpg",
+   "wariant": "XILIUM-UPHP"
+  },
+  {
+   "plik": "nowy-styl-xilium-uphp-02.jpg",
+   "wariant": "XILIUM-UPHP"
+  },
+  {
+   "plik": "nowy-styl-xilium-mesh-01.jpg",
+   "wariant": "XILIUM-MESH"
+  },
+  {
+   "plik": "nowy-styl-xilium-mesh-02.jpg",
+   "wariant": "XILIUM-MESH"
+  },
+  {
+   "plik": "nowy-styl-xilium-duoback-01.jpg",
+   "wariant": "XILIUM-DUOBACK"
+  },
+  {
+   "plik": "nowy-styl-xilium-duoback-02.jpg",
+   "wariant": "XILIUM-DUOBACK"
+  },
+  {
+   "plik": "nowy-styl-xilium-duoback-03.jpg",
+   "wariant": "XILIUM-DUOBACK"
+  },
+  {
+   "plik": "nowy-styl-xilium-gaming-01.png",
+   "wariant": "XILIUM-G"
+  },
+  {
+   "plik": "nowy-styl-xilium-gaming-02.jpg",
+   "wariant": "XILIUM-G"
+  },
+  {
+   "plik": "nowy-styl-xilium-gaming-03.jpg",
+   "wariant": "XILIUM-G"
+  },
+  {
+   "plik": "nowy-styl-xilium-gaming-04.png",
+   "wariant": "XILIUM-G"
+  },
+  {
+   "plik": "nowy-styl-xilium-det-01.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-02.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-03.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-04.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-05.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-06.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-07.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-08.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-09.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-det-10.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-01.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-02.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-03.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-04.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-05.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-06.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-07.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-08.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-09.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-aranz-10.jpg",
+   "wariant": null
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "katalog",
+   "nazwa": "Xilium — broszura produktowa (PDF, PL/EN)",
+   "plik": "nowy-styl-xilium-broszura.pdf",
+   "okladka": "nowy-styl-xilium-broszura-okladka.jpg"
+  },
+  {
+   "typ": "certyfikat",
+   "nazwa": "Xilium — certyfikat GS / DIN EN 1335 (PDF, PL)",
+   "plik": "nowy-styl-xilium-cert-gs.pdf",
+   "okladka": "nowy-styl-xilium-cert-gs-okladka.jpg"
+  },
+  {
+   "typ": "certyfikat",
+   "nazwa": "Xilium — certyfikat środowiskowy NF Environnement – Ameublement (PDF)",
+   "plik": "nowy-styl-xilium-cert-epd.pdf",
+   "okladka": "nowy-styl-xilium-cert-epd-okladka.jpg"
+  }
+ ],
+ "meta": {
+  "sprawdzone_dnia": "2026-08-21",
+  "zdjecia_db": 31
+ },
+ "faq": [
+  {
+   "pytanie": "Czym jest oparcie DUO-BACK?",
+   "odpowiedz": "To oparcie podzielone na dwie niezależne części, które układają się po obu stronach kręgosłupa. Każda połowa pracuje osobno i podąża za ruchem pleców, zamiast trzymać je przy jednej sztywnej płaszczyźnie. Rozwiązanie dla osób spędzających przy biurku wiele godzin dziennie.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Które oparcie wybrać — tapicerowane czy siatkowe?",
+   "odpowiedz": "Tapicerowane UPH/P daje pełne, miękkie podparcie i cieplejszy charakter — częsty wybór do gabinetów. Siatkowe MESH zapewnia cyrkulację powietrza przy plecach, co docenia się w cieplejszych pomieszczeniach i przy intensywnej pracy. Ergonomicznie oba warianty stoją na tej samej platformie.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaka jest wysokość siedziska?",
+   "odpowiedz": "Zależy od wersji podnośnika. Standardowy daje zakres 410–535 mm, wersja obniżona 400–530 mm, wersja o powiększonym skoku 395–565 mm, a wariant NPR 410–550 mm. Wersję podnośnika dobiera się do wzrostu użytkowników i wysokości blatu — przy nietypowych stanowiskach warto to ustalić przed zamówieniem.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Co potwierdza certyfikat GS?",
+   "odpowiedz": "Znak GS nadaje niezależna jednostka TÜV SÜD po badaniach bezpieczeństwa użytkowania. Razem ze zgodnością z normą DIN EN 1335 dla mebli biurowych oznacza, że konstrukcja została zweryfikowana poza fabryką producenta.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy Xilium spełnia wymogi rozporządzenia MRPiPS z 2023 r.?",
+   "odpowiedz": "Producent deklaruje, że wybrane modele tej linii spełniają wymogi rozporządzenia, ale nie publikuje ich listy. Jeśli zgodność jest warunkiem w postępowaniu lub w Państwa regulaminie stanowisk pracy, potwierdzamy ją u producenta dla konkretnej konfiguracji przed złożeniem oferty — nie deklarujemy jej z góry dla całej linii.",
+   "poziom": "produkt",
+   "faqpage": true
+  }
+ ],
+ "rodzina": [
+  {
+   "kolekcja": "Xilium",
+   "label": "Cała linia Xilium",
+   "url": "/producenci/nowy-styl/xilium/",
+   "thumb": "nowy-styl-xilium-aranz-01.jpg"
+  },
+  {
+   "kolekcja": "Xilium konferencyjne",
+   "label": "Krzesła konferencyjne, ramowe i wizytarskie",
+   "url": "/producenci/nowy-styl/krzesla-konferencyjne/nowy-styl-xilium-konferencyjne/",
+   "thumb": "nowy-styl-xilium-konf-conf-01.jpg"
+  }
+ ],
+ "segment": "średni",
+ "cechy_kolekcji": [
+  {
+   "tytul": "Trzy oparcia w jednej linii",
+   "tekst": "XILIUM UPH (tapicerowane), MESH (siatkowe), DUO BACK (dzielone) plus wariant gamingowy G."
+  },
+  {
+   "tytul": "Projekt Martina Ballendata",
+   "tekst": "Nagradzana rodzina krzeseł obrotowych na wspólnej platformie."
+  },
+  {
+   "tytul": "X-MOVE",
+   "tekst": "Opatentowany dynamiczny ruch oparcia w płaszczyźnie czołowej, na boki — oparcie podąża za skrętem tułowia."
+  },
+  {
+   "tytul": "Mechanizm synchroniczny ER-ST",
+   "tekst": "Z regulacją głębokości siedziska; podłokietniki w trzech wersjach: 3D, 4D i XD."
+  },
+  {
+   "tytul": "Trzy podnośniki",
+   "tekst": "GL-STD 410–535 mm (GS typ B), GL-A 400–530 mm (GS typ A), GL-AX 395–565 mm — wysokość dobierana do użytkownika."
+  },
+  {
+   "tytul": "Podstawa i kółka",
+   "tekst": "Pięcioramienna z poliamidu (czarny / biały) lub metalowa; kółka Ø 60 mm do podłóg miękkich (ESH60) lub twardych (ESHH60)."
+  }
+ ],
+ "opis_wariantow": "UPH/P — gabinety i stanowiska, gdzie liczy się pełne tapicerowane oparcie i klasyczny charakter\n\nMESH — open space, cieplejsze pomieszczenia, użytkownicy ceniący przewiewność\n\nDUO-BACK — praca długodystansowa, użytkownicy z wysokimi wymaganiami wobec podparcia kręgosłupa\n\nXilium G — stanowiska gamingowe i hybrydowe praca-gra, wiele godzin w ciągłym użyciu",
+ "termin_realizacji": {
+  "wartosc": "standard",
+  "verified": false
+ },
+ "faqpage": true,
+ "pokaz_cene": true,
+ "cena_format": "od_netto",
+ "warstwa2_wzornik": {
+  "grupy_cenowe": [
+   {
+    "etykieta": "grupa 1",
+    "grupa": 1,
+    "tkaniny": [
+     {
+      "nazwa": "Bondai",
+      "swatche": [
+       {
+        "kod": "BN1008",
+        "plik": "textures/nowy-styl-ns-bondai-bn1008.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn1008.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN6003",
+        "plik": "textures/nowy-styl-ns-bondai-bn6003.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn6003.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN6006",
+        "plik": "textures/nowy-styl-ns-bondai-bn6006.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn6006.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN6016",
+        "plik": "textures/nowy-styl-ns-bondai-bn6016.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn6016.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN7048",
+        "plik": "textures/nowy-styl-ns-bondai-bn7048.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn7048.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN8010",
+        "plik": "textures/nowy-styl-ns-bondai-bn8010.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn8010.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN8033",
+        "plik": "textures/nowy-styl-ns-bondai-bn8033.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn8033.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN8078",
+        "plik": "textures/nowy-styl-ns-bondai-bn8078.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn8078.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Era",
+      "swatche": [
+       {
+        "kod": "CSE02",
+        "plik": "textures/nowy-styl-ns-era-cse02.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse02.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE11",
+        "plik": "textures/nowy-styl-ns-era-cse11.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse11.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE14",
+        "plik": "textures/nowy-styl-ns-era-cse14.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse14.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE28",
+        "plik": "textures/nowy-styl-ns-era-cse28.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse28.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE29",
+        "plik": "textures/nowy-styl-ns-era-cse29.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse29.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE33",
+        "plik": "textures/nowy-styl-ns-era-cse33.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse33.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE34",
+        "plik": "textures/nowy-styl-ns-era-cse34.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse34.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE39",
+        "plik": "textures/nowy-styl-ns-era-cse39.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse39.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Lucia",
+      "swatche": [
+       {
+        "kod": "YB009",
+        "plik": "textures/nowy-styl-ns-lucia-yb009.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb009.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB011",
+        "plik": "textures/nowy-styl-ns-lucia-yb011.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb011.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB046",
+        "plik": "textures/nowy-styl-ns-lucia-yb046.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb046.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB093",
+        "plik": "textures/nowy-styl-ns-lucia-yb093.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb093.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB094",
+        "plik": "textures/nowy-styl-ns-lucia-yb094.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb094.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB130",
+        "plik": "textures/nowy-styl-ns-lucia-yb130.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb130.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB156",
+        "plik": "textures/nowy-styl-ns-lucia-yb156.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb156.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB200",
+        "plik": "textures/nowy-styl-ns-lucia-yb200.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb200.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Oflum",
+      "swatche": [
+       {
+        "kod": "OL01",
+        "plik": "textures/nowy-styl-ns-oflum-ol01.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol01.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL02",
+        "plik": "textures/nowy-styl-ns-oflum-ol02.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol02.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL03",
+        "plik": "textures/nowy-styl-ns-oflum-ol03.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol03.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL05",
+        "plik": "textures/nowy-styl-ns-oflum-ol05.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol05.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL06",
+        "plik": "textures/nowy-styl-ns-oflum-ol06.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol06.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL07",
+        "plik": "textures/nowy-styl-ns-oflum-ol07.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol07.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL08",
+        "plik": "textures/nowy-styl-ns-oflum-ol08.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL09",
+        "plik": "textures/nowy-styl-ns-oflum-ol09.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol09.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Sempre",
+      "swatche": [
+       {
+        "kod": "SM01",
+        "plik": "textures/nowy-styl-ns-sempre-sm01.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm01.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM02",
+        "plik": "textures/nowy-styl-ns-sempre-sm02.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm02.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM03",
+        "plik": "textures/nowy-styl-ns-sempre-sm03.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm03.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM06",
+        "plik": "textures/nowy-styl-ns-sempre-sm06.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm06.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM07",
+        "plik": "textures/nowy-styl-ns-sempre-sm07.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm07.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM08",
+        "plik": "textures/nowy-styl-ns-sempre-sm08.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM12",
+        "plik": "textures/nowy-styl-ns-sempre-sm12.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm12.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SMM03",
+        "plik": "textures/nowy-styl-ns-sempre-smm03.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-smm03.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "etykieta": "grupa 3",
+    "grupa": 3,
+    "tkaniny": [
+     {
+      "nazwa": "Runner",
+      "swatche": [
+       {
+        "kod": "RN60011",
+        "plik": "textures/nowy-styl-ns-runner-rn60011.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60011.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60025",
+        "plik": "textures/nowy-styl-ns-runner-rn60025.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60025.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60061",
+        "plik": "textures/nowy-styl-ns-runner-rn60061.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60061.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60165",
+        "plik": "textures/nowy-styl-ns-runner-rn60165.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60165.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60999",
+        "plik": "textures/nowy-styl-ns-runner-rn60999.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60999.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN63034",
+        "plik": "textures/nowy-styl-ns-runner-rn63034.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn63034.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN64089",
+        "plik": "textures/nowy-styl-ns-runner-rn64089.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn64089.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN68056",
+        "plik": "textures/nowy-styl-ns-runner-rn68056.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn68056.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Silvertex",
+      "swatche": [
+       {
+        "kod": "SX2012",
+        "plik": "textures/nowy-styl-ns-silvertex-sx2012.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx2012.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX2016",
+        "plik": "textures/nowy-styl-ns-silvertex-sx2016.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx2016.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX3007",
+        "plik": "textures/nowy-styl-ns-silvertex-sx3007.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx3007.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX3066",
+        "plik": "textures/nowy-styl-ns-silvertex-sx3066.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx3066.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX4001",
+        "plik": "textures/nowy-styl-ns-silvertex-sx4001.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx4001.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX4002",
+        "plik": "textures/nowy-styl-ns-silvertex-sx4002.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx4002.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX5008",
+        "plik": "textures/nowy-styl-ns-silvertex-sx5008.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx5008.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX5020",
+        "plik": "textures/nowy-styl-ns-silvertex-sx5020.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx5020.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Step / Step Melange",
+      "swatche": [
+       {
+        "kod": "STG63012",
+        "plik": "textures/nowy-styl-ns-step-melange-stg63012.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg63012.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG65011",
+        "plik": "textures/nowy-styl-ns-step-melange-stg65011.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg65011.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG66018",
+        "plik": "textures/nowy-styl-ns-step-melange-stg66018.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg66018.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG67004",
+        "plik": "textures/nowy-styl-ns-step-melange-stg67004.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg67004.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG68119",
+        "plik": "textures/nowy-styl-ns-step-melange-stg68119.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg68119.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG68120",
+        "plik": "textures/nowy-styl-ns-step-melange-stg68120.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg68120.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STMG67004",
+        "plik": "textures/nowy-styl-ns-step-melange-stmg67004.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stmg67004.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STMG68119",
+        "plik": "textures/nowy-styl-ns-step-melange-stmg68119.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stmg68119.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "etykieta": "grupa 4",
+    "grupa": 4,
+    "tkaniny": [
+     {
+      "nazwa": "Blazer",
+      "swatche": [
+       {
+        "kod": "CUZ08",
+        "plik": "textures/nowy-styl-ns-blazer-cuz08.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ28",
+        "plik": "textures/nowy-styl-ns-blazer-cuz28.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz28.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ33",
+        "plik": "textures/nowy-styl-ns-blazer-cuz33.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz33.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ62",
+        "plik": "textures/nowy-styl-ns-blazer-cuz62.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz62.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ82",
+        "plik": "textures/nowy-styl-ns-blazer-cuz82.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz82.jpg",
+        "verified": true
+       },
+       {
+        "kod": "N2",
+        "plik": "textures/nowy-styl-ns-blazer-n2.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-n2.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Main Line Flax",
+      "swatche": [
+       {
+        "kod": "MLF01",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf01.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf01.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF03",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf03.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf03.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF08",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf08.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF13",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf13.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf13.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF16",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf16.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf16.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF23",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf23.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf23.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF28",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf28.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf28.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF63",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf63.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf63.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS27",
+        "plik": "textures/nowy-styl-ns-synergy-lds27.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds27.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS54",
+        "plik": "textures/nowy-styl-ns-synergy-lds54.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds54.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS56",
+        "plik": "textures/nowy-styl-ns-synergy-lds56.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds56.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS60",
+        "plik": "textures/nowy-styl-ns-synergy-lds60.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds60.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS74",
+        "plik": "textures/nowy-styl-ns-synergy-lds74.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds74.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS76",
+        "plik": "textures/nowy-styl-ns-synergy-lds76.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds76.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS79",
+        "plik": "textures/nowy-styl-ns-synergy-lds79.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds79.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS88",
+        "plik": "textures/nowy-styl-ns-synergy-lds88.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds88.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "etykieta": "grupa 5",
+    "grupa": 5,
+    "tkaniny": [
+     {
+      "nazwa": "Remix 3",
+      "swatche": [
+       {
+        "kod": "RX123",
+        "plik": "textures/nowy-styl-ns-remix-rx123.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx123.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX163",
+        "plik": "textures/nowy-styl-ns-remix-rx163.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx163.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX612",
+        "plik": "textures/nowy-styl-ns-remix-rx612.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx612.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX662",
+        "plik": "textures/nowy-styl-ns-remix-rx662.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx662.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX743",
+        "plik": "textures/nowy-styl-ns-remix-rx743.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx743.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX866",
+        "plik": "textures/nowy-styl-ns-remix-rx866.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx866.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX933",
+        "plik": "textures/nowy-styl-ns-remix-rx933.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx933.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX982",
+        "plik": "textures/nowy-styl-ns-remix-rx982.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx982.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "osie": [
+   {
+    "nazwa": "Siatka oparcia (MESH — AX / WX)",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "",
+      "nazwa": "",
+      "plik": "textures/nowy-styl-ns-mesh-n0.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-n0.jpg"
+     },
+     {
+      "kod": "",
+      "nazwa": "",
+      "plik": "textures/nowy-styl-ns-mesh-n1.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-n1.jpg"
+     },
+     {
+      "kod": "AX01",
+      "nazwa": "AX01",
+      "plik": "textures/nowy-styl-ns-mesh-ax01.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-ax01.jpg"
+     },
+     {
+      "kod": "AX02",
+      "nazwa": "AX02",
+      "plik": "textures/nowy-styl-ns-mesh-ax02.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-ax02.jpg"
+     },
+     {
+      "kod": "WX01",
+      "nazwa": "WX01",
+      "plik": "textures/nowy-styl-ns-mesh-wx01.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-wx01.jpg"
+     },
+     {
+      "kod": "WX02",
+      "nazwa": "WX02",
+      "plik": "textures/nowy-styl-ns-mesh-wx02.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-wx02.jpg"
+     }
+    ]
+   },
+   {
+    "nazwa": "Podstawa i stelaż",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "TS30",
+      "nazwa": "Poliamid czarny",
+      "hex": "#1A1A1E"
+     },
+     {
+      "kod": "TS30-W",
+      "nazwa": "Poliamid biały",
+      "hex": "#F1F1EE"
+     },
+     {
+      "kod": "ST56-POL",
+      "nazwa": "Aluminium polerowane",
+      "hex": "#C9CBCC"
+     },
+     {
+      "kod": "ST56-DB",
+      "nazwa": "Distant Blue (RAL 5023)",
+      "hex": "#2E5978"
+     },
+     {
+      "kod": "ST56-WA",
+      "nazwa": "White Aluminium (RAL 9006)",
+      "hex": "#A5A5A4"
+     }
+    ]
+   },
+   {
+    "nazwa": "Xilium G — zestawienia kolorystyczne",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "RED",
+      "nazwa": "Xilium G Red",
+      "hex": "#9B2D2D"
+     },
+     {
+      "kod": "BLUE",
+      "nazwa": "Xilium G Blue (Distant Blue RAL 5023)",
+      "hex": "#2E5978"
+     },
+     {
+      "kod": "BLACK",
+      "nazwa": "Xilium G Black",
+      "hex": "#1A1A1E"
+     }
+    ]
+   }
+  ]
+ }
+}

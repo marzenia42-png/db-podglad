@@ -1,0 +1,1263 @@
+{
+ "schema_version": "1.0",
+ "id": "nowy-styl-xilium-konferencyjne",
+ "status": "ready",
+ "archetyp": "krzeslo-konferencyjne",
+ "producent": "Nowy Styl",
+ "kolekcja": "Xilium",
+ "zdjecie_glowne": "nowy-styl-xilium-konf-aranz-01.jpg",
+ "segment": "średni",
+ "opis_nadrzedny": "Sala konferencyjna, przestrzeń spotkań i strefa wysokich stołów rzadko dają się umeblować jedną sylwetką — a mieszanie rodzin krzeseł kończy się wnętrzem, które wygląda na złożone z resztek. Xilium rozwiązuje to inaczej: jedna linia Martina Ballendata w czterech wariantach konstrukcji, od obrotowego krzesła konferencyjnego po hoker, ze wspólnym językiem formy i wspólną biblioteką tkanin.\n\nCONFERENCE SWIVEL to obrotowe krzesło na kółkach z regulacją wysokości siedziska w zakresie 395–525 mm — do sal, gdzie uczestnicy siedzą długo i potrzebują dopasowania jak przy biurku. COUNTER to hoker z podnośnikiem o zakresie 595–780 mm i podnóżkiem w standardzie, do stołów wysokich i stref szybkiej pracy. FRAME 4L stoi na czterech nogach, a FRAME CF na płozie — oba na stałym stelażu metalowym, do ustawienia w rzędach i przy stołach, gdzie regulacja nie jest potrzebna, a liczy się porządek i trwałość.\n\nOparcia występują w wersji siatkowej i tapicerowanej, z tkaninami z tej samej biblioteki Nowego Stylu co linia obrotowa — dzięki czemu sala konferencyjna, recepcja i open space mogą mówić jednym językiem kolorystycznym. Spójność z krzesłami obrotowymi Xilium to zresztą najprostszy argument za tą linią: biuro wyposażone w jedną rodzinę wygląda na zaprojektowane, nie skompletowane.\n\nProjekt: Martin Ballendat. DB Meble — autoryzowany dystrybutor Nowy Styl.",
+ "opis_krotki": "Konferencyjna odsłona rodziny Xilium: obrotowe krzesło do sal spotkań, hoker z podnóżkiem oraz dwa warianty na stałym stelażu — cztery nogi lub płoza. Spójne z linią obrotową formą i tkaninami.",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "nowy-styl",
+   "krzesla-konferencyjne"
+  ],
+  "nazwa_kategorii": "Krzesła konferencyjne",
+  "podkategoria_slug": "konferencyjne",
+  "podkategoria_nazwa": "Konferencyjne"
+ },
+ "kategorie": [
+  "krzesla-konferencyjne"
+ ],
+ "warianty": [
+  {
+   "kod": "KONF-CONF",
+   "nazwa": "Xilium — obrotowe konferencyjne",
+   "klasa": "krzeslo-konferencyjne",
+   "domyslny": true,
+   "opis_db": "Wersja obrotowa konferencyjna — do sal spotkań i długich narad, gdzie potrzebna jest regulacja zbliżona do fotela przy biurku. Obrotowa podstawa i regulacja wysokości siedziska pozwalają dopasować pozycję do stołu i utrzymać komfort przez całe spotkanie. Wspólny język formy z obrotowymi krzesłami Xilium sprawia, że sala konferencyjna i stanowiska pracy wyglądają jak jedna, spójna linia.",
+   "miniatura": "nowy-styl-xilium-konf-conf-01.jpg",
+   "rysunek_wymiarowy": null,
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Wysokość siedziska: 405–525 mm (regulacja podnośnikiem gazowym GL-STD).\nPodstawa pięcioramienna: Ø 710 mm (poliamid, TS25) lub Ø 700 mm (aluminium, ST44).\nKółka: Ø 60 mm (ESH60).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie tapicerowane lub siatkowe, siedzisko tapicerowane. Podłokietniki opcjonalne. Podstawa pięcioramienna na kółkach.",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Mechanizm odchylania TILT2 (odchylanie oparcia z blokadą); podnośnik gazowy.",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "znak GS (TÜV SÜD)",
+      "DIN EN 1335-1:2020 (typ A/B)",
+      "DIN EN 1335-2:2019",
+      "AfPS GS 2019:01 PAK"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Podłokietniki opcjonalne, stałe (wersja z podłokietnikami): ARF-BPA (czarny poliamid) lub ARF-WPA (biały poliamid)",
+     "verified": true
+    }
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatka+tapicerka",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "segment": {
+     "wartosc": "pracowniczy",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "nowy-styl-xilium-konf-conf-01.jpg",
+     "nowy-styl-xilium-konf-conf-02.jpg"
+    ]
+   }
+  },
+  {
+   "kod": "KONF-COUNTER",
+   "nazwa": "Xilium — hoker (counter)",
+   "klasa": "krzeslo-konferencyjne",
+   "domyslny": false,
+   "wyroznik": "Wersja wysoka do lad i stołów barowych, z podnóżkiem",
+   "opis_db": "Wersja hoker (counter) na podwyższonej podstawie z podnóżkiem — do stołów wysokich, stref szybkich spotkań i pracy „na stojąco-siedząco\". Utrzymuje sylwetkę i detal linii Xilium w strefach nieformalnych: aneksach, kuchniach biurowych, punktach ad hoc. Regulacja wysokości w zakresie barowym dopasowuje hoker do blatów typu counter.",
+   "miniatura": "nowy-styl-xilium-konf-counter-01.jpg",
+   "rysunek_wymiarowy": null,
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Wysokość siedziska: 595–780 mm (podnośnik wysoki, wersja counter).\nPodstawa pięcioramienna: Ø 710 mm (poliamid, TS25) lub Ø 700 mm (aluminium, ST44).\nKółka barowe (KSH) — do powierzchni miękkich lub twardych.\nPodnóżek (ring) w standardzie (aluminium malowane FB-BL / polerowane FB-POL).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie tapicerowane lub siatkowe. Podnóżek metalowy. Podstawa pięcioramienna metalowa.",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Mechanizm odchylania TILT2; wysoki podnośnik gazowy KSH.",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "znak GS (TÜV SÜD)",
+      "DIN EN 1335-1:2020 (typ A/B)",
+      "DIN EN 1335-2:2019",
+      "AfPS GS 2019:01 PAK"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Podłokietniki opcjonalne, stałe (wersja z podłokietnikami): ARF-BPA (czarny poliamid) lub ARF-WPA (biały poliamid)",
+     "verified": true
+    }
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatka+tapicerka",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "segment": {
+     "wartosc": "hoker",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "nowy-styl-xilium-konf-counter-01.jpg",
+     "nowy-styl-xilium-konf-counter-02.jpg",
+     "nowy-styl-xilium-konf-counter-03.png"
+    ]
+   }
+  },
+  {
+   "kod": "KONF-FRAME-4L",
+   "nazwa": "Xilium — krzesło ramowe na 4 nogach",
+   "klasa": "krzeslo-konferencyjne",
+   "domyslny": false,
+   "wyroznik": "Stelaż na czterech nogach",
+   "opis_db": "Krzesło ramowe na czterech nogach — stała wysokość, konstrukcja do sal konferencyjnych i przestrzeni wspólnych, gdzie liczy się prostota i łatwe ustawianie rzędów. Bez podnośnika i mechanizmu: lekka, trwała sylwetka utrzymująca wspólny charakter z obrotowym Xilium. Wariant „dostawiany\" tam, gdzie obrotowe fotele nie są potrzebne, a wnętrze ma pozostać spójne.",
+   "miniatura": "nowy-styl-xilium-konf-frame4l-01.jpg",
+   "rysunek_wymiarowy": null,
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Stelaż ramowy na czterech nogach: rura stalowa malowana proszkowo (E-③) lub chromowana (E-CR).\nStopki przegubowe (GBP) w standardzie; opcjonalnie kółka Ø 37 mm (RMH).\nSztaplowanie do 4 sztuk.\nKrzesło ramowe — bez podnośnika (wysokość siedziska stała).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie tapicerowane lub siatkowe, siedzisko tapicerowane. Stelaż czteronożny malowany lub chromowany.",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Konstrukcja ramowa (bez regulacji) — krzesło stacjonarne/wizytarskie.",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [],
+     "verified": false
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Podłokietniki opcjonalne, stałe (wersja z podłokietnikami): ARF-BPA (czarny poliamid) lub ARF-WPA (biały poliamid)",
+     "verified": true
+    }
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatka+tapicerka",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "segment": {
+     "wartosc": "pracowniczy",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "nowy-styl-xilium-konf-frame4l-01.jpg",
+     "nowy-styl-xilium-konf-frame4l-02.jpg",
+     "nowy-styl-xilium-konf-frame4l-03.jpg"
+    ]
+   }
+  },
+  {
+   "kod": "KONF-FRAME-CF",
+   "nazwa": "Xilium — krzesło ramowe na płozie (cantilever)",
+   "klasa": "krzeslo-konferencyjne",
+   "domyslny": false,
+   "wyroznik": "Stelaż na płozie (cantilever) — lekkie sprężynowanie",
+   "opis_db": "Krzesło ramowe na płozie (cantilever) — stała wysokość i delikatne, sprężyste odbicie ramy, do sal i stref wspólnych. Płozowa rama daje lżejszy, bardziej „gościnny\" charakter niż wersja na czterech nogach i dobrze sprawdza się przy stołach konferencyjnych oraz w poczekalniach. Domyka rodzinę Xilium od strony miejsc dla gości i uczestników spotkań.",
+   "miniatura": "nowy-styl-xilium-konf-framecf-01.jpg",
+   "rysunek_wymiarowy": null,
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "Stelaż ramowy na płozie (cantilever): rura stalowa malowana proszkowo (E-③) lub chromowana (E-CR).\nMini-stopki (GBM) w standardzie.\nSztaplowanie do 4 sztuk.\nKrzesło ramowe — bez podnośnika (wysokość siedziska stała).",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Oparcie tapicerowane lub siatkowe, siedzisko tapicerowane. Płoza metalowa chromowana lub malowana.",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "Konstrukcja na płozie (cantilever) — delikatne sprężynowanie oparcia.",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [],
+     "verified": false
+    },
+    "projektant": {
+     "wartosc": "Martin Ballendat",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Podłokietniki opcjonalne, stałe (wersja z podłokietnikami): ARF-BPA (czarny poliamid) lub ARF-WPA (biały poliamid)",
+     "verified": true
+    }
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatka+tapicerka",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": false
+    },
+    "segment": {
+     "wartosc": "pracowniczy",
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "nowy-styl-xilium-konf-framecf-01.jpg",
+     "nowy-styl-xilium-konf-framecf-02.jpg"
+    ]
+   }
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "nowy-styl-xilium-konf-conf-01.jpg",
+   "wariant": "KONF-CONF",
+   "zrodlo_nazwa": "xilium-conference-swivel-chair-a-mesh-rn60061000-27887-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-conf-02.jpg",
+   "wariant": "KONF-CONF",
+   "zrodlo_nazwa": "xilium-conference-swivel-chair-a-uph-bn8078000-27889-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-counter-01.jpg",
+   "wariant": "KONF-COUNTER",
+   "zrodlo_nazwa": "xilium-counter-swivel-chair-a-mesh-tilt2-cse19-ts25000-27890-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-counter-02.jpg",
+   "wariant": "KONF-COUNTER",
+   "zrodlo_nazwa": "xilium-counter-swivel-chair-a-mesh-yb093000-27892-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-frame4l-01.jpg",
+   "wariant": "KONF-FRAME-4L",
+   "zrodlo_nazwa": "xilium-frame-chair-4l-mesh-cse01000-27881-0.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-frame4l-02.jpg",
+   "wariant": "KONF-FRAME-4L",
+   "zrodlo_nazwa": "xilium-frame-chair-4l-mesh-cse01000-27903-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-frame4l-03.jpg",
+   "wariant": "KONF-FRAME-4L",
+   "zrodlo_nazwa": "xilium-frame-chair-4l-uph-rx163-rx933000-27891-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-framecf-01.jpg",
+   "wariant": "KONF-FRAME-CF",
+   "zrodlo_nazwa": "xilium-frame-chair-cf-uph-bn8078-bn4007000-27894-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-framecf-02.jpg",
+   "wariant": "KONF-FRAME-CF",
+   "zrodlo_nazwa": "xilium-frame-chair-cfa-mesh-stmg67004000-27893-1.jpg"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-counter-03.png",
+   "wariant": "KONF-COUNTER",
+   "zrodlo_nazwa": "xilium-counter-uph-bl-02-15998.png"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-visitor-01.png",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-visitor-02.png",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-visitor-03.png",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-vdet-01.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-vdet-02.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-vdet-03.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-vdet-04.png",
+   "wariant": null
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-aranz-01.jpg",
+   "wariant": null,
+   "zrodlo_nazwa": "xilium-cx3200-sqart-3609.jpg",
+   "tag": "aranzacja"
+  },
+  {
+   "plik": "nowy-styl-xilium-konf-aranz-02.jpg",
+   "wariant": "",
+   "tag": "aranzacja",
+   "zrodlo_nazwa": "flib-xilium-nowy-styl-arrangement-5-36469.jpg"
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "katalog",
+   "nazwa": "Xilium — broszura produktowa (PDF, PL/EN)",
+   "plik": "nowy-styl-xilium-broszura.pdf",
+   "okladka": "nowy-styl-xilium-broszura-okladka.jpg"
+  },
+  {
+   "typ": "certyfikat",
+   "nazwa": "Xilium — certyfikat GS / DIN EN 1335 (PDF, PL)",
+   "plik": "nowy-styl-xilium-cert-gs.pdf",
+   "okladka": "nowy-styl-xilium-cert-gs-okladka.jpg"
+  },
+  {
+   "typ": "certyfikat",
+   "nazwa": "Xilium — certyfikat środowiskowy NF Environnement – Ameublement (PDF)",
+   "plik": "nowy-styl-xilium-cert-epd.pdf",
+   "okladka": "nowy-styl-xilium-cert-epd-okladka.jpg"
+  }
+ ],
+ "meta": {
+  "sprawdzone_dnia": "2026-08-22",
+  "zdjecia_db": 18
+ },
+ "rodzina": [
+  {
+   "kolekcja": "Xilium",
+   "label": "Cała linia Xilium",
+   "url": "/producenci/nowy-styl/xilium/",
+   "thumb": "nowy-styl-xilium-aranz-01.jpg"
+  },
+  {
+   "kolekcja": "Xilium obrotowe",
+   "label": "Fotele obrotowe (UPH/P, MESH, DUO-BACK, gaming)",
+   "url": "/producenci/nowy-styl/krzesla-obrotowe/nowy-styl-xilium-obrotowe/",
+   "thumb": "nowy-styl-xilium-uphp-01.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "pytanie": "Czym różni się wersja na czterech nogach od płozowej?",
+   "odpowiedz": "Konstrukcją stelaża i charakterem. FRAME 4L na czterech nogach to forma klasyczna, stabilna przy każdym podłożu. FRAME CF na płozie daje lekko sprężynujące siedzenie i nowocześniejszą sylwetkę. Funkcjonalnie oba warianty służą tym samym przestrzeniom.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy hoker ma podnóżek?",
+   "odpowiedz": "Tak, COUNTER ma podnóżek w standardzie, a wysokość siedziska reguluje się w zakresie 595–780 mm — pasuje do stołów wysokich i lad.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy krzesła konferencyjne będą pasować do naszych foteli Xilium?",
+   "odpowiedz": "Tak, to jedna rodzina projektowa Martina Ballendata ze wspólną biblioteką tkanin. Można zestawić fotele obrotowe przy biurkach z krzesłami konferencyjnymi w salach, zachowując jeden charakter całego biura.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie są wymiary poszczególnych wariantów?",
+   "odpowiedz": "Wysokości siedzisk podajemy powyżej. Pełne gabaryty zależą od konfiguracji i potwierdzamy je przy wycenie.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy wersje konferencyjne mają ten sam certyfikat środowiskowy co obrotowe?",
+   "odpowiedz": "Nie. Certyfikat NF Environnement – Ameublement nr 00017766 obejmuje gamę XILIUM OPERATIVE, czyli krzesła robocze obrotowe. Wersje konferencyjne nie są nim objęte, a producent nie wskazuje dla nich innego certyfikatu środowiskowego.",
+   "poziom": "produkt",
+   "faqpage": true
+  }
+ ],
+ "cechy_kolekcji": [
+  {
+   "tytul": "Cztery podstawy",
+   "tekst": "Obrotowa pięcioramienna (KONF-CONF), obrotowa z podnóżkiem w wersji barowej (COUNTER), rama czteronożna (FRAME-4L) i płoza (FRAME-CF)."
+  },
+  {
+   "tytul": "Wersja obrotowa",
+   "tekst": "Mechanizm odchylania TILT2 z blokadą, podnośnik gazowy GL-STD: siedzisko 405–525 mm; wersja barowa 595–780 mm."
+  },
+  {
+   "tytul": "Wersje ramowa i płozowa",
+   "tekst": "Bez podnośnika, stała wysokość — do sal i przestrzeni wspólnych."
+  },
+  {
+   "tytul": "Oparcie tapicerowane lub siatkowe",
+   "tekst": "Siedzisko tapicerowane; podłokietniki opcjonalne."
+  },
+  {
+   "tytul": "Podstawa Ø 710 lub Ø 700",
+   "tekst": "Poliamid (TS25) lub aluminium (ST44); kółka Ø 60 mm (ESH60)."
+  },
+  {
+   "tytul": "Spójne z Xilium obrotowym",
+   "tekst": "Ta sama forma i tkaniny co linia obrotowa: sala spotkań i stanowiska pracy w jednym języku."
+  }
+ ],
+ "opis_wariantow": "CONFERENCE SWIVEL — sale konferencyjne z długimi spotkaniami, gdzie potrzebna jest regulacja jak przy biurku\n\nCOUNTER — stoły wysokie, strefy szybkiej pracy, przestrzenie nieformalne\n\nFRAME 4L — sale spotkań, poczekalnie, ustawienia rzędowe, klasyczne wnętrza\n\nFRAME CF — nowoczesne sale i strefy klienta, tam gdzie płoza dopełnia charakter wnętrza",
+ "termin_realizacji": {
+  "wartosc": "standard",
+  "verified": false
+ },
+ "faqpage": true,
+ "uzupelniajace": [
+  {
+   "url": "/producenci/nowy-styl/stoly-konferencyjne/do-spotkan/nowy-styl-convenio/",
+   "thumb": "nowy-styl-convenio-aranz-01.jpg",
+   "kolekcja": "Convenio",
+   "label": "Stół do spotkań — komplet do sali"
+  },
+  {
+   "url": "/producenci/nowy-styl/stoly-konferencyjne/do-spotkan/nowy-styl-erange/",
+   "thumb": "nowy-styl-erange-aranz-01.jpg",
+   "kolekcja": "eRange",
+   "label": "Stół do spotkań — komplet do sali"
+  },
+  {
+   "url": "/producenci/nowy-styl/stoly-konferencyjne/do-spotkan/nowy-styl-xio-2-0/",
+   "thumb": "nowy-styl-xio-2-0-aranz-01.jpg",
+   "kolekcja": "XIO 2.0",
+   "label": "Stół do spotkań — komplet do sali"
+  }
+ ],
+ "warstwa2_wzornik": {
+  "grupy_cenowe": [
+   {
+    "etykieta": "grupa 1",
+    "grupa": 1,
+    "tkaniny": [
+     {
+      "nazwa": "Bondai",
+      "swatche": [
+       {
+        "kod": "BN1008",
+        "plik": "textures/nowy-styl-ns-bondai-bn1008.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn1008.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN6003",
+        "plik": "textures/nowy-styl-ns-bondai-bn6003.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn6003.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN6006",
+        "plik": "textures/nowy-styl-ns-bondai-bn6006.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn6006.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN6016",
+        "plik": "textures/nowy-styl-ns-bondai-bn6016.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn6016.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN7048",
+        "plik": "textures/nowy-styl-ns-bondai-bn7048.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn7048.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN8010",
+        "plik": "textures/nowy-styl-ns-bondai-bn8010.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn8010.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN8033",
+        "plik": "textures/nowy-styl-ns-bondai-bn8033.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn8033.jpg",
+        "verified": true
+       },
+       {
+        "kod": "BN8078",
+        "plik": "textures/nowy-styl-ns-bondai-bn8078.jpg",
+        "hi": "textures/nowy-styl-ns-bondai-bn8078.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Era",
+      "swatche": [
+       {
+        "kod": "CSE02",
+        "plik": "textures/nowy-styl-ns-era-cse02.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse02.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE11",
+        "plik": "textures/nowy-styl-ns-era-cse11.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse11.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE14",
+        "plik": "textures/nowy-styl-ns-era-cse14.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse14.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE28",
+        "plik": "textures/nowy-styl-ns-era-cse28.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse28.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE29",
+        "plik": "textures/nowy-styl-ns-era-cse29.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse29.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE33",
+        "plik": "textures/nowy-styl-ns-era-cse33.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse33.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE34",
+        "plik": "textures/nowy-styl-ns-era-cse34.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse34.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CSE39",
+        "plik": "textures/nowy-styl-ns-era-cse39.jpg",
+        "hi": "textures/nowy-styl-ns-era-cse39.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Lucia",
+      "swatche": [
+       {
+        "kod": "YB009",
+        "plik": "textures/nowy-styl-ns-lucia-yb009.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb009.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB011",
+        "plik": "textures/nowy-styl-ns-lucia-yb011.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb011.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB046",
+        "plik": "textures/nowy-styl-ns-lucia-yb046.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb046.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB093",
+        "plik": "textures/nowy-styl-ns-lucia-yb093.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb093.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB094",
+        "plik": "textures/nowy-styl-ns-lucia-yb094.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb094.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB130",
+        "plik": "textures/nowy-styl-ns-lucia-yb130.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb130.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB156",
+        "plik": "textures/nowy-styl-ns-lucia-yb156.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb156.jpg",
+        "verified": true
+       },
+       {
+        "kod": "YB200",
+        "plik": "textures/nowy-styl-ns-lucia-yb200.jpg",
+        "hi": "textures/nowy-styl-ns-lucia-yb200.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Oflum",
+      "swatche": [
+       {
+        "kod": "OL01",
+        "plik": "textures/nowy-styl-ns-oflum-ol01.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol01.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL02",
+        "plik": "textures/nowy-styl-ns-oflum-ol02.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol02.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL03",
+        "plik": "textures/nowy-styl-ns-oflum-ol03.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol03.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL05",
+        "plik": "textures/nowy-styl-ns-oflum-ol05.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol05.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL06",
+        "plik": "textures/nowy-styl-ns-oflum-ol06.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol06.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL07",
+        "plik": "textures/nowy-styl-ns-oflum-ol07.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol07.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL08",
+        "plik": "textures/nowy-styl-ns-oflum-ol08.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "OL09",
+        "plik": "textures/nowy-styl-ns-oflum-ol09.jpg",
+        "hi": "textures/nowy-styl-ns-oflum-ol09.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Sempre",
+      "swatche": [
+       {
+        "kod": "SM01",
+        "plik": "textures/nowy-styl-ns-sempre-sm01.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm01.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM02",
+        "plik": "textures/nowy-styl-ns-sempre-sm02.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm02.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM03",
+        "plik": "textures/nowy-styl-ns-sempre-sm03.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm03.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM06",
+        "plik": "textures/nowy-styl-ns-sempre-sm06.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm06.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM07",
+        "plik": "textures/nowy-styl-ns-sempre-sm07.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm07.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM08",
+        "plik": "textures/nowy-styl-ns-sempre-sm08.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SM12",
+        "plik": "textures/nowy-styl-ns-sempre-sm12.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-sm12.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SMM03",
+        "plik": "textures/nowy-styl-ns-sempre-smm03.jpg",
+        "hi": "textures/nowy-styl-ns-sempre-smm03.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "etykieta": "grupa 3",
+    "grupa": 3,
+    "tkaniny": [
+     {
+      "nazwa": "Runner",
+      "swatche": [
+       {
+        "kod": "RN60011",
+        "plik": "textures/nowy-styl-ns-runner-rn60011.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60011.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60025",
+        "plik": "textures/nowy-styl-ns-runner-rn60025.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60025.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60061",
+        "plik": "textures/nowy-styl-ns-runner-rn60061.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60061.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60165",
+        "plik": "textures/nowy-styl-ns-runner-rn60165.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60165.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN60999",
+        "plik": "textures/nowy-styl-ns-runner-rn60999.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn60999.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN63034",
+        "plik": "textures/nowy-styl-ns-runner-rn63034.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn63034.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN64089",
+        "plik": "textures/nowy-styl-ns-runner-rn64089.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn64089.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RN68056",
+        "plik": "textures/nowy-styl-ns-runner-rn68056.jpg",
+        "hi": "textures/nowy-styl-ns-runner-rn68056.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Silvertex",
+      "swatche": [
+       {
+        "kod": "SX2012",
+        "plik": "textures/nowy-styl-ns-silvertex-sx2012.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx2012.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX2016",
+        "plik": "textures/nowy-styl-ns-silvertex-sx2016.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx2016.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX3007",
+        "plik": "textures/nowy-styl-ns-silvertex-sx3007.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx3007.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX3066",
+        "plik": "textures/nowy-styl-ns-silvertex-sx3066.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx3066.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX4001",
+        "plik": "textures/nowy-styl-ns-silvertex-sx4001.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx4001.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX4002",
+        "plik": "textures/nowy-styl-ns-silvertex-sx4002.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx4002.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX5008",
+        "plik": "textures/nowy-styl-ns-silvertex-sx5008.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx5008.jpg",
+        "verified": true
+       },
+       {
+        "kod": "SX5020",
+        "plik": "textures/nowy-styl-ns-silvertex-sx5020.jpg",
+        "hi": "textures/nowy-styl-ns-silvertex-sx5020.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Step / Step Melange",
+      "swatche": [
+       {
+        "kod": "STG63012",
+        "plik": "textures/nowy-styl-ns-step-melange-stg63012.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg63012.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG65011",
+        "plik": "textures/nowy-styl-ns-step-melange-stg65011.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg65011.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG66018",
+        "plik": "textures/nowy-styl-ns-step-melange-stg66018.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg66018.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG67004",
+        "plik": "textures/nowy-styl-ns-step-melange-stg67004.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg67004.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG68119",
+        "plik": "textures/nowy-styl-ns-step-melange-stg68119.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg68119.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STG68120",
+        "plik": "textures/nowy-styl-ns-step-melange-stg68120.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stg68120.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STMG67004",
+        "plik": "textures/nowy-styl-ns-step-melange-stmg67004.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stmg67004.jpg",
+        "verified": true
+       },
+       {
+        "kod": "STMG68119",
+        "plik": "textures/nowy-styl-ns-step-melange-stmg68119.jpg",
+        "hi": "textures/nowy-styl-ns-step-melange-stmg68119.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "etykieta": "grupa 4",
+    "grupa": 4,
+    "tkaniny": [
+     {
+      "nazwa": "Blazer",
+      "swatche": [
+       {
+        "kod": "CUZ08",
+        "plik": "textures/nowy-styl-ns-blazer-cuz08.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ28",
+        "plik": "textures/nowy-styl-ns-blazer-cuz28.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz28.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ33",
+        "plik": "textures/nowy-styl-ns-blazer-cuz33.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz33.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ62",
+        "plik": "textures/nowy-styl-ns-blazer-cuz62.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz62.jpg",
+        "verified": true
+       },
+       {
+        "kod": "CUZ82",
+        "plik": "textures/nowy-styl-ns-blazer-cuz82.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-cuz82.jpg",
+        "verified": true
+       },
+       {
+        "kod": "N2",
+        "plik": "textures/nowy-styl-ns-blazer-n2.jpg",
+        "hi": "textures/nowy-styl-ns-blazer-n2.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Main Line Flax",
+      "swatche": [
+       {
+        "kod": "MLF01",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf01.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf01.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF03",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf03.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf03.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF08",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf08.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf08.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF13",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf13.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf13.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF16",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf16.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf16.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF23",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf23.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf23.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF28",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf28.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf28.jpg",
+        "verified": true
+       },
+       {
+        "kod": "MLF63",
+        "plik": "textures/nowy-styl-ns-main-line-flax-mlf63.jpg",
+        "hi": "textures/nowy-styl-ns-main-line-flax-mlf63.jpg",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS27",
+        "plik": "textures/nowy-styl-ns-synergy-lds27.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds27.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS54",
+        "plik": "textures/nowy-styl-ns-synergy-lds54.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds54.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS56",
+        "plik": "textures/nowy-styl-ns-synergy-lds56.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds56.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS60",
+        "plik": "textures/nowy-styl-ns-synergy-lds60.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds60.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS74",
+        "plik": "textures/nowy-styl-ns-synergy-lds74.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds74.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS76",
+        "plik": "textures/nowy-styl-ns-synergy-lds76.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds76.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS79",
+        "plik": "textures/nowy-styl-ns-synergy-lds79.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds79.jpg",
+        "verified": true
+       },
+       {
+        "kod": "LDS88",
+        "plik": "textures/nowy-styl-ns-synergy-lds88.jpg",
+        "hi": "textures/nowy-styl-ns-synergy-lds88.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "etykieta": "grupa 5",
+    "grupa": 5,
+    "tkaniny": [
+     {
+      "nazwa": "Remix 3",
+      "swatche": [
+       {
+        "kod": "RX123",
+        "plik": "textures/nowy-styl-ns-remix-rx123.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx123.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX163",
+        "plik": "textures/nowy-styl-ns-remix-rx163.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx163.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX612",
+        "plik": "textures/nowy-styl-ns-remix-rx612.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx612.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX662",
+        "plik": "textures/nowy-styl-ns-remix-rx662.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx662.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX743",
+        "plik": "textures/nowy-styl-ns-remix-rx743.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx743.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX866",
+        "plik": "textures/nowy-styl-ns-remix-rx866.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx866.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX933",
+        "plik": "textures/nowy-styl-ns-remix-rx933.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx933.jpg",
+        "verified": true
+       },
+       {
+        "kod": "RX982",
+        "plik": "textures/nowy-styl-ns-remix-rx982.jpg",
+        "hi": "textures/nowy-styl-ns-remix-rx982.jpg",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "osie": [
+   {
+    "nazwa": "Siatka oparcia (MESH — AX / WX)",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "",
+      "nazwa": "",
+      "plik": "textures/nowy-styl-ns-mesh-n0.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-n0.jpg"
+     },
+     {
+      "kod": "",
+      "nazwa": "",
+      "plik": "textures/nowy-styl-ns-mesh-n1.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-n1.jpg"
+     },
+     {
+      "kod": "AX01",
+      "nazwa": "AX01",
+      "plik": "textures/nowy-styl-ns-mesh-ax01.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-ax01.jpg"
+     },
+     {
+      "kod": "AX02",
+      "nazwa": "AX02",
+      "plik": "textures/nowy-styl-ns-mesh-ax02.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-ax02.jpg"
+     },
+     {
+      "kod": "WX01",
+      "nazwa": "WX01",
+      "plik": "textures/nowy-styl-ns-mesh-wx01.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-wx01.jpg"
+     },
+     {
+      "kod": "WX02",
+      "nazwa": "WX02",
+      "plik": "textures/nowy-styl-ns-mesh-wx02.jpg",
+      "hi": "textures/nowy-styl-ns-mesh-wx02.jpg"
+     }
+    ]
+   },
+   {
+    "nazwa": "Podstawa i stelaż",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "TS30",
+      "nazwa": "Poliamid czarny",
+      "hex": "#1A1A1E"
+     },
+     {
+      "kod": "TS30-W",
+      "nazwa": "Poliamid biały",
+      "hex": "#F1F1EE"
+     },
+     {
+      "kod": "ST56-POL",
+      "nazwa": "Aluminium polerowane",
+      "hex": "#C9CBCC"
+     },
+     {
+      "kod": "ST56-DB",
+      "nazwa": "Distant Blue (RAL 5023)",
+      "hex": "#2E5978"
+     },
+     {
+      "kod": "ST56-WA",
+      "nazwa": "White Aluminium (RAL 9006)",
+      "hex": "#A5A5A4"
+     }
+    ]
+   },
+   {
+    "nazwa": "Xilium G — zestawienia kolorystyczne",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "RED",
+      "nazwa": "Xilium G Red",
+      "hex": "#9B2D2D"
+     },
+     {
+      "kod": "BLUE",
+      "nazwa": "Xilium G Blue (Distant Blue RAL 5023)",
+      "hex": "#2E5978"
+     },
+     {
+      "kod": "BLACK",
+      "nazwa": "Xilium G Black",
+      "hex": "#1A1A1E"
+     }
+    ]
+   }
+  ]
+ }
+}
