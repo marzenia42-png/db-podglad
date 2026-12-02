@@ -1,0 +1,1353 @@
+{
+ "schema_version": "1.0",
+ "id": "profim-zoo",
+ "status": "ready",
+ "producent": "Profim",
+ "gwarancja": "5 lat gwarancji",
+ "kolekcja": "Zoo",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "profim",
+   "krzesla-konferencyjne"
+  ],
+  "nazwa_kategorii": "Krzesła konferencyjne",
+  "podkategoria_slug": "do-spotkan",
+  "podkategoria_nazwa": "Do spotkań"
+ },
+ "termin_realizacji": {
+  "orientacyjny_dni_rob": "15–20",
+  "extended_dodatkowo": "ok. 2 tygodnie",
+  "zobowiazujacy": false
+ },
+ "warianty": [
+  {
+   "kod": "500",
+   "nazwa": "Zoo 500",
+   "klasa": "konferencyjne",
+   "wyroznik": "Zoo 500",
+   "wycena_label": "Zoo 500",
+   "domyslny": true,
+   "opis_db": "Wytrzymałe krzesło konferencyjne i audytoryjne do intensywnego użytkowania w salach o dużym przepływie ludzi. Dostępne w wersjach od w pełni plastikowej po w pełni tapicerowaną, na różnych stelażach, ze sztaplowaniem i opcją łączenia w ławki. Do tego dedykowany wózek transportowy — komplet do sali wielofunkcyjnej.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "tapicerowane: pianka wylewana o gęstości 115 kg/m3. Kolory plastików oparcia: czarny (RAL 9005) szary jasnoszary Istnieje możliwość dowolnego łączenia kolorów plastików siedziska, oparcia i podłokietników.",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "tapicerowane: pianka cięta o gęstości 40 kg/m3 Kolory plastików siedziska: czarny (RAL 9005) szary jasnoszary Istnieje możliwość dowolnego łączenia kolorów plastików siedziska, oparcia i podłokietników. Maskownica siedziska: maskownica zawsze czarna (RAL 9005)",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Zoo może występować w wersji z blatem (2PB). Blat jest integralną częścią modeli w wersji 2PB. Brak możliwości zakupu blatu jako osobnego elementu. Blat montowany zawsze z prawej strony. Zawsze w kolorze czarnym (kompozyt).",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Nakładka poliamidowa PA - czarny (RAL 9005), szary jasnoszary Istnieje możliwość dowolnego łączenia kolorów plastików siedziska, oparcia i podłokietników. kółka/stopki Wersja H standard - stopki z wkładką teflonową opcja - stopki z wkładką filcową Wersja HC: kółka uniwersalne",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "waga_netto": {
+     "wartosc": "500H - 7,5 kg 500HC - 8,0 kg 500H 2P - 8,5 kg 500HC 2P - 9,0 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "500H - 11,5kg 500HC - 12,0 kg 500H 2P - 12,5 kg 500HC 2P - 13,0 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "Maksymalna ilość w sztaplu: 500H, 500H 2P, 500H 2PB - 5* szt. Maksymalna ilość w sztaplu na wózku: 500H, 500H 2P, 500H 2PB - 5* szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "- łączenie w rzędy - numeracja krzeseł - numeracja rzędów - łączenie krzeseł i rzędów, system „anti-panic” - wózek do transportu krzeseł",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "520 × 560 × 800 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-zoo-dims-500h-2p-500hc-2p.svg",
+   "zdjecia": {
+    "wzorzec": "profim-zoo-500-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-zoo-500-1.webp",
+     "profim-zoo-500-2.webp",
+     "profim-zoo-500-3.webp",
+     "profim-zoo-500-4.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "500H - 7,5 kg 500HC - 8,0 kg 500H 2P - 8,5 kg 500HC 2P - 9,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "gabinetowy",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "kafel_opis": "Siedzisko i oparcie tapicerowane",
+   "miniatura": "profim-zoo-500-1.webp"
+  },
+  {
+   "kod": "502",
+   "nazwa": "Zoo 502",
+   "klasa": "konferencyjne",
+   "wyroznik": "Zoo 502",
+   "wycena_label": "Zoo 502",
+   "domyslny": false,
+   "opis_db": "Wytrzymałe krzesło konferencyjne i audytoryjne do intensywnego użytkowania w salach o dużym przepływie ludzi. Dostępne w wersjach od w pełni plastikowej po w pełni tapicerowaną, na różnych stelażach, ze sztaplowaniem i opcją łączenia w ławki. Do tego dedykowany wózek transportowy — komplet do sali wielofunkcyjnej.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa Kolory plastików oparcia: czarny (RAL 9005) szary jasnoszary Istnieje możliwość dowolnego łączenia kolorów plastików siedziska, oparcia i podłokietników.",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "tapicerowane: pianka cięta o gęstości 40 kg/m3 Kolory plastików siedziska: czarny (RAL 9005) szary jasnoszary Istnieje możliwość dowolnego łączenia kolorów plastików siedziska, oparcia i podłokietników. Maskownica siedziska: maskownica zawsze czarna (RAL 9005)",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Zoo może występować w wersji z blatem (2PB). Blat jest integralną częścią modeli w wersji 2PB. Brak możliwości zakupu blatu jako osobnego elementu. Blat montowany zawsze z prawej strony. Zawsze w kolorze czarnym (kompozyt).",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Nakładka poliamidowa PA: czarny (RAL 9005) szary jasnoszary Istnieje możliwość dowolnego łączenia kolorów plastików siedziska, oparcia i podłokietników. kółka/stopki Wersja H: standard - stopki z wkładką teflonową opcja - stopki z wkładką filcową Wersja HC: kółka uniwersalne",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "waga_netto": {
+     "wartosc": "502H - 7,0 kg 502HC - 7,5 kg 502H 2P - 8,0 kg 502HC 2P - 8,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "502H - 11,0 kg 502HC - 11,5kg 502H 2P - 12,0 kg 502HC 2P - 12,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "Maksymalna ilość w sztaplu: 502H, 502H 2P, 502H 2PB - 5* szt. Maksymalna ilość w sztaplu na wózku: 502H, 502H 2P, 502H 2PB - 5* szt. *krzesło w tapicerce Valencia: 3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "- łączenie w rzędy - numeracja krzeseł - numeracja rzędów - łączenie krzeseł i rzędów, system „anti-panic” - wózek do transportu krzeseł",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "520 × 550 × 800 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-zoo-dims-502h-2p-502hc-2p-505h-2p-505hc-2p.svg",
+   "zdjecia": {
+    "wzorzec": "profim-zoo-502-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-zoo-502-1.webp",
+     "profim-zoo-502-2.webp",
+     "profim-zoo-502-3.webp",
+     "profim-zoo-502-4.webp",
+     "profim-zoo-502-5.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": "502H - 7,0 kg 502HC - 7,5 kg 502H 2P - 8,0 kg 502HC 2P - 8,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "gabinetowy",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "kafel_opis": "Siedzisko tapicerowane, oparcie z tworzywa",
+   "miniatura": "profim-zoo-502-4.webp"
+  },
+  {
+   "kod": "522",
+   "nazwa": "Zoo 522",
+   "klasa": "konferencyjne",
+   "wyroznik": "Zoo 522",
+   "wycena_label": "Zoo 522",
+   "domyslny": false,
+   "opis_db": "Wytrzymałe krzesło konferencyjne i audytoryjne do intensywnego użytkowania w salach o dużym przepływie ludzi. Dostępne w wersjach od w pełni plastikowej po w pełni tapicerowaną, na różnych stelażach, ze sztaplowaniem i opcją łączenia w ławki. Do tego dedykowany wózek transportowy — komplet do sali wielofunkcyjnej.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa (wersja 522: siedzisko i oparcie plastikowe). Kolory plastików: czarny (RAL 9005), szary, jasnoszary; możliwe dowolne łączenie kolorów plastików siedziska, oparcia i podłokietników.",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "z tworzywa (wersja 522: siedzisko i oparcie plastikowe). Kolory plastików: czarny (RAL 9005), szary, jasnoszary; możliwe dowolne łączenie kolorów plastików siedziska, oparcia i podłokietników. Maskownica siedziska: przy stelażu czarnym zawsze czarna (RAL 9005); przy stelażu metalik lub chrom szara (RAL 7005), a przy czarnym plastiku siedziska czarna.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom, Blat jest integralną częścią modeli w wersji 2PB., Zawsze w kolorze czarnym (kompozyt).",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Wersja z blatem (2PB): blat jest integralną częścią modelu, montowany zawsze z prawej strony, w kolorze czarnym (kompozyt); blatu nie kupuje się osobno.",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "Nakładka poliamidowa PA - czarny (RAL 9005) szary jasnoszary Istnieje możliwość dowolnego łączenia kolorów plastików siedziska, oparcia i podłokietników. kółka/stopki Wersja H: standard - stopki z wkładką teflonową opcja - stopki z wkładką filcową Wersja HC: kółka uniwersalne",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Wersja H: standardowo stopki z wkładką teflonową, opcjonalnie z wkładką filcową. Wersja HC: kółka uniwersalne.",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "522H - 7,0 kg 522HC - 7,5 kg 522H 2P - 8,0 kg 522HC 2P - 8,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "522H - 11,0 kg 522HC - 11,5kg 522H 2P - 12,0 kg 522HC 2P - 12,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "Maksymalna ilość w sztaplu: 522H, 522H 2P - 10 szt. 522H 2PB - 5 szt. Maksymalna ilość w sztaplu na wózku: 522H - 12 szt. 522H 2P - 10 szt. 522H 2PB - 5 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "- łączenie w rzędy - numeracja krzeseł - numeracja rzędów - łączenie krzeseł i rzędów, system „anti-panic” - wózek do transportu krzeseł",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "520 × 550 × 800 mm",
+     "verified": true,
+     "format": "szer. × głęb. × wys."
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-zoo-dims-522h-2p-522hc-2p-525h-2p-525hc-2p.svg",
+   "zdjecia": {
+    "wzorzec": "profim-zoo-522-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-zoo-522-1.webp",
+     "profim-zoo-522-2.webp",
+     "profim-zoo-522-3.webp",
+     "profim-zoo-522-4.webp",
+     "profim-zoo-522-5.webp",
+     "profim-zoo-522-6.webp",
+     "profim-zoo-522-7.webp",
+     "profim-zoo-522-8.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": "522H - 7,0 kg 522HC - 7,5 kg 522H 2P - 8,0 kg 522HC 2P - 8,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "gabinetowy",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "kafel_opis": "Siedzisko i oparcie z tworzywa",
+   "miniatura": "profim-zoo-522-1.webp"
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "profim-zoo-500-g1.webp",
+   "wariant": "500",
+   "rola": "packshot"
+  },
+  {
+   "plik": "profim-zoo-500-g2.webp",
+   "wariant": "500"
+  },
+  {
+   "plik": "profim-zoo-500-g3.webp",
+   "wariant": "500"
+  },
+  {
+   "plik": "profim-zoo-502-g1.webp",
+   "wariant": "502"
+  },
+  {
+   "plik": "profim-zoo-502-g2.webp",
+   "wariant": "502"
+  },
+  {
+   "plik": "profim-zoo-502-g3.webp",
+   "wariant": "502"
+  },
+  {
+   "plik": "profim-zoo-502-g4.webp",
+   "wariant": "502"
+  },
+  {
+   "plik": "profim-zoo-522-g1.webp",
+   "wariant": "522"
+  },
+  {
+   "plik": "profim-zoo-522-g2.webp",
+   "wariant": "522"
+  },
+  {
+   "plik": "profim-zoo-522-g3.webp",
+   "wariant": "522"
+  },
+  {
+   "plik": "profim-zoo-522-g4.webp",
+   "wariant": "522"
+  }
+ ],
+ "cechy_kolekcji": [
+  {
+   "tytul": "Trzy wykończenia",
+   "tekst": "522 — siedzisko i oparcie z tworzywa; 502 — siedzisko tapicerowane, oparcie z tworzywa; 500 — siedzisko i oparcie tapicerowane (pianka 115 / 40 kg/m³)"
+  },
+  {
+   "tytul": "Dwie podstawy na stelażu z rury Ø22 mm",
+   "tekst": "H — nogi na stopkach (teflon lub filc), HC — nogi na kółkach uniwersalnych; wózek transportowy Zoo Trolley"
+  },
+  {
+   "tytul": "Wykończenie",
+   "tekst": "Plastiki czarne lub jasnoszare, łączone dowolnie; opcja blatu do pisania 2PB (czarny kompozyt, po prawej)"
+  },
+  {
+   "tytul": "Normy i atesty",
+   "tekst": "Certyfikaty Möbelfakta, EPD, Greenguard Gold, Greenguard, GS; projekt Paul Brooks"
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "wzornik",
+   "nazwa": "Wzornik tkanin Profim (PDF)",
+   "plik": "profim-wzornik-tkanin.pdf",
+   "okladka": "profim-wzornik-tkanin-okladka.webp"
+  },
+  {
+   "typ": "wzornik",
+   "nazwa": "Karta kolorów standardowych Profim (PDF)",
+   "plik": "profim-karta-kolorow.pdf",
+   "okladka": "profim-karta-kolorow-okladka.webp"
+  },
+  {
+   "typ": "katalog",
+   "nazwa": "Katalog ogólny Profim — Seating Book (PDF)",
+   "plik": "profim-katalog-ogolny.pdf",
+   "okladka": "profim-katalog-ogolny-okladka.webp"
+  }
+ ],
+ "wideo": [],
+ "wybor_klienta": {
+  "produkt": "Xenon",
+  "wariant": "11",
+  "tkanina": null,
+  "ilosc": 1,
+  "konfiguracja": {}
+ },
+ "kontakt": {
+  "telefon": "+48506147435",
+  "telefon_display": "506 147 435",
+  "email": "dbmeble@dbmeble.pl",
+  "cta": "Umów konsultację"
+ },
+ "archetyp": "krzeslo-konferencyjne-stale",
+ "opis_nadrzedny": "Zoo to krzesło Paula Brooksa do sal spotkań, sal konferencyjnych i wykładowych — lekkie, proste w formie i zaprojektowane pod duże ilości: tam, gdzie krzeseł jest kilkadziesiąt, a układ sali zmienia się z tygodnia na tydzień. Konstrukcja opiera się na stelażu z rury o średnicy 22 mm; w standardzie stelaż jest czarny, a plastiki siedziska, oparcia i podłokietników występują w kolorze czarnym lub jasnoszarym i można je dowolnie łączyć.\n\nKolekcja ma trzy wersje wykończenia, które różnią się tym, co jest tapicerowane. Zoo 522 ma siedzisko i oparcie z tworzywa — najprostsze w utrzymaniu, do sal szkoleniowych i stołówek, gdzie krzesło ma znosić codzienne czyszczenie. Zoo 502 łączy tapicerowane siedzisko z oparciem z tworzywa — kompromis między komfortem dłuższego siedzenia a łatwością utrzymania. Zoo 500 ma tapicerowane siedzisko i oparcie — do sal konferencyjnych, w których liczy się wygoda i wygląd. W wersjach tapicerowanych oparcie wypełnia pianka wylewana o gęstości 115 kg/m³, a siedzisko — pianka cięta 40 kg/m³; gęsta pianka oparcia nie odgniata się przy intensywnym użytkowaniu.\n\nKażda wersja występuje na dwóch podstawach. Oznaczenie H to cztery nogi na stopkach — z wkładką teflonową w standardzie lub filcową w opcji, dobieranymi do posadzki. Oznaczenie HC to cztery nogi na kółkach uniwersalnych — do sal, w których krzesła są często dosuwane, odsuwane i przestawiane. Do kolekcji należy też wózek transportowy Zoo Trolley, którym przewozi się krzesła między salami i do magazynu.\n\nOpcjonalnie krzesło ma blat do pisania: wersja 2PB, z blatem z czarnego kompozytu po prawej stronie. Blat jest integralną częścią krzesła, nie da się go dokupić osobno — trzeba go wybrać przy zamówieniu. Podłokietniki mają nakładkę poliamidową, czarną lub jasnoszarą. Tkaniny dobiera się z wzornika Profim, m.in. Alba, Evo, Next, Cura Loop, Medley, Oceanic, Steelcut; próbki pokazujemy przy wycenie.\n\nZoo ma certyfikaty Möbelfakta, EPD, Greenguard Gold, Greenguard i GS — komplet wymagany w przetargach publicznych, na uczelniach i w instytucjach. W ofercie DB Concept Space kolekcja obejmuje kody 500, 502 i 522 w wersjach H i HC oraz wózek Zoo Trolley. Wymiary z rysunku producenta przekazujemy z ofertą; warunki gwarancji Profim — również z ofertą.\n\nPrzy wycenie ustalamy liczbę krzeseł, wersję wykończenia pod sposób użytkowania sali (tworzywo do sal o dużej rotacji, tapicerka do sal konferencyjnych), podstawę H lub HC, kolor plastików oraz liczbę wózków — jeden wózek obsługuje zwykle jedną salę. Dla auli proponujemy wersję 522 H z blatem 2PB, dla sal zarządu — 500 H w tkaninie z wzornika.",
+ "kategorie": [
+  "krzesla-konferencyjne"
+ ],
+ "segmenty": [
+  "gabinetowy"
+ ],
+ "uzupelniajace": [],
+ "faqpage": true,
+ "faq": [
+  {
+   "pytanie": "Czym różnią się kody 500, 502 i 522?",
+   "odpowiedz": "Wykończeniem. 522 — siedzisko i oparcie z tworzywa; 502 — siedzisko tapicerowane, oparcie z tworzywa; 500 — siedzisko i oparcie tapicerowane. Każdy z nich w wersji H (na nogach, stelaż czarny) lub HC (na kółkach).",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaka pianka w wersjach tapicerowanych?",
+   "odpowiedz": "Oparcie — pianka wylewana 115 kg/m³; siedzisko — pianka cięta 40 kg/m³. Plastiki siedziska, oparcia i podłokietników w czarnym lub jasnoszarym, można je dowolnie łączyć.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy Zoo ma blat do pisania?",
+   "odpowiedz": "Tak — wersja 2PB z blatem po prawej stronie. Blat jest integralną częścią krzesła (nie do dokupienia osobno), zawsze czarny, z kompozytu.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Stopki, kółka, transport?",
+   "odpowiedz": "Wersja H: stopki z wkładką teflonową (standard) lub filcową (opcja). Wersja HC: kółka uniwersalne. Do przewożenia krzeseł między salami służy wózek transportowy Zoo Trolley z tej samej kolekcji.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie tkaniny i podłokietniki?",
+   "odpowiedz": "Tkaniny z wzornika Profim (m.in. Alba, Evo, Next, Cura Loop, Medley, Oceanic, Steelcut). Podłokietniki z nakładką poliamidową, czarną lub jasnoszarą.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaka jest gwarancja?",
+   "odpowiedz": "Profim udziela na Zoo 5 lat gwarancji.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaki jest termin realizacji?",
+   "odpowiedz": "Termin realizacji Zoo wynosi zwykle 15–20 dni roboczych; dokładny termin potwierdzamy przy zamówieniu.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie certyfikaty ma Zoo?",
+   "odpowiedz": "Zoo ma certyfikaty: Möbelfakta, EPD, Greenguard Gold, GS.",
+   "faqpage": true
+  }
+ ],
+ "opis_krotki": "Zoo to lekkie krzesło Profim projektu Paula Brooksa na stelażu Ø22 mm: wersje 522 (tworzywo), 502 (siedzisko tapicerowane) i 500 (całość tapicerowana), na nogach (H) lub kółkach (HC), z opcją blatu 2PB i wózkiem Zoo Trolley. Möbelfakta, EPD, Greenguard, GS.",
+ "seo": {
+  "title": "Zoo Profim — krzesła do sal spotkań i wykładowych | DB Meble",
+  "meta": "Krzesła Zoo Profim: stelaż Ø22 mm, wersje z tworzywa (522), tapicerowane (502, 500), na nogach lub kółkach, blat 2PB, wózek Zoo Trolley. Möbelfakta, GS."
+ },
+ "pokrycie_galerii": {
+  "na_karcie": 15,
+  "u_producenta": "main_photo/wariant (API 500 dla pelnej galerii)",
+  "roznica": null
+ },
+ "warstwa2_wzornik": {
+  "render": false,
+  "grupy_cenowe": [
+   {
+    "grupa": 0,
+    "etykieta": "grupa 0 — podstawowa",
+    "tkaniny": [
+     {
+      "nazwa": "Alba",
+      "swatche": [
+       {
+        "kod": "3005",
+        "plik": "profim-tk-alba-01.webp"
+       },
+       {
+        "kod": "6005",
+        "plik": "profim-tk-alba-02.webp"
+       },
+       {
+        "kod": "6026",
+        "plik": "profim-tk-alba-03.webp"
+       },
+       {
+        "kod": "6031",
+        "plik": "profim-tk-alba-04.webp"
+       },
+       {
+        "kod": "7026",
+        "plik": "profim-tk-alba-05.webp"
+       },
+       {
+        "kod": "8003",
+        "plik": "profim-tk-alba-06.webp"
+       },
+       {
+        "kod": "8010",
+        "plik": "profim-tk-alba-07.webp"
+       },
+       {
+        "kod": "8078",
+        "plik": "profim-tk-alba-08.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Evo",
+      "swatche": [
+       {
+        "kod": "EV1",
+        "plik": "profim-tk-evo-01.webp",
+        "hi": "textures/hi-evo-EV1.webp"
+       },
+       {
+        "kod": "EV14",
+        "plik": "profim-tk-evo-02.webp",
+        "hi": "textures/hi-evo-EV14.webp"
+       },
+       {
+        "kod": "EV11",
+        "plik": "profim-tk-evo-03.webp",
+        "hi": "textures/hi-evo-EV11.webp"
+       },
+       {
+        "kod": "EV25",
+        "plik": "profim-tk-evo-04.webp",
+        "hi": "textures/hi-evo-EV25.webp"
+       },
+       {
+        "kod": "EV10",
+        "plik": "profim-tk-evo-05.webp"
+       },
+       {
+        "kod": "EV2",
+        "plik": "profim-tk-evo-06.webp"
+       },
+       {
+        "kod": "EV24",
+        "plik": "profim-tk-evo-07.webp"
+       },
+       {
+        "kod": "EV5",
+        "plik": "profim-tk-evo-08.webp",
+        "hi": "textures/hi-evo-EV5.webp"
+       }
+      ],
+      "duza": "profim-tk-evo-duza.webp"
+     },
+     {
+      "nazwa": "Next",
+      "swatche": [
+       {
+        "kod": "NX10",
+        "plik": "profim-tk-next-01.webp"
+       },
+       {
+        "kod": "NX12",
+        "plik": "profim-tk-next-02.webp"
+       },
+       {
+        "kod": "NX14",
+        "plik": "profim-tk-next-03.webp"
+       },
+       {
+        "kod": "NX16",
+        "plik": "profim-tk-next-04.webp"
+       },
+       {
+        "kod": "NX15",
+        "plik": "profim-tk-next-05.webp"
+       },
+       {
+        "kod": "NX11",
+        "plik": "profim-tk-next-06.webp"
+       },
+       {
+        "kod": "NX1",
+        "plik": "profim-tk-next-07.webp"
+       },
+       {
+        "kod": "NX7",
+        "plik": "profim-tk-next-08.webp"
+       }
+      ],
+      "duza": "profim-tk-next-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Alba",
+     "Evo",
+     "Next"
+    ]
+   },
+   {
+    "grupa": 1,
+    "etykieta": "grupa 1",
+    "tkaniny": [
+     {
+      "nazwa": "Cura Loop",
+      "swatche": [
+       {
+        "kod": "Cura-60999",
+        "plik": "profim-tk-cura-01.webp",
+        "hi": "textures/hi-cura-loop-Cura60999.webp"
+       },
+       {
+        "kod": "Cura-60109",
+        "plik": "profim-tk-cura-02.webp"
+       },
+       {
+        "kod": "Cura-60110",
+        "plik": "profim-tk-cura-03.webp",
+        "hi": "textures/hi-cura-loop-Cura60110.webp"
+       },
+       {
+        "kod": "Cura-61168",
+        "plik": "profim-tk-cura-04.webp",
+        "hi": "textures/hi-cura-loop-Cura61168.webp"
+       },
+       {
+        "kod": "Cura-66165",
+        "plik": "profim-tk-cura-05.webp"
+       },
+       {
+        "kod": "Cura-66170",
+        "plik": "profim-tk-cura-06.webp",
+        "hi": "textures/hi-cura-loop-Cura66170.webp"
+       },
+       {
+        "kod": "Cura-66167",
+        "plik": "profim-tk-cura-07.webp",
+        "hi": "textures/hi-cura-loop-Cura66167.webp"
+       },
+       {
+        "kod": "Cura-68182",
+        "plik": "profim-tk-cura-08.webp",
+        "hi": "textures/hi-cura-loop-Cura68182.webp"
+       },
+       {
+        "kod": "Cura-68186",
+        "plik": "profim-tk-cura-09.webp",
+        "hi": "textures/hi-cura-loop-Cura68186.webp"
+       },
+       {
+        "kod": "Cura-62083",
+        "plik": "profim-tk-cura-10.webp",
+        "hi": "textures/hi-cura-loop-Cura62083.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Medley",
+      "swatche": [
+       {
+        "kod": "60003_ME14",
+        "plik": "profim-tk-medley-01.webp"
+       },
+       {
+        "kod": "60999_ME16",
+        "plik": "profim-tk-medley-02.webp"
+       },
+       {
+        "kod": "67006_ME9",
+        "plik": "profim-tk-medley-03.webp"
+       },
+       {
+        "kod": "66007_ME10",
+        "plik": "profim-tk-medley-04.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Sprint",
+      "swatche": [
+       {
+        "kod": "PS030",
+        "plik": "profim-tk-sprint-01.webp",
+        "hi": "textures/hi-sprint-PS030.webp"
+       },
+       {
+        "kod": "PS004",
+        "plik": "profim-tk-sprint-02.webp",
+        "hi": "textures/hi-sprint-PS004.webp"
+       },
+       {
+        "kod": "PS039",
+        "plik": "profim-tk-sprint-03.webp",
+        "hi": "textures/hi-sprint-PS039.webp"
+       },
+       {
+        "kod": "PS040",
+        "plik": "profim-tk-sprint-04.webp",
+        "hi": "textures/hi-sprint-PS040.webp"
+       },
+       {
+        "kod": "PS041",
+        "plik": "profim-tk-sprint-05.webp"
+       },
+       {
+        "kod": "PS033",
+        "plik": "profim-tk-sprint-06.webp"
+       },
+       {
+        "kod": "PS028",
+        "plik": "profim-tk-sprint-07.webp"
+       },
+       {
+        "kod": "07PS010",
+        "plik": "profim-tk-sprint-08.webp",
+        "hi": "textures/hi-sprint-07PS010.webp"
+       }
+      ],
+      "duza": "profim-tk-sprint-duza.webp"
+     },
+     {
+      "nazwa": "Valencia",
+      "swatche": [
+       {
+        "kod": "107-4045",
+        "plik": "profim-tk-valencia-01.webp",
+        "hi": "textures/hi-valencia-1074045.webp"
+       },
+       {
+        "kod": "107-4003",
+        "plik": "profim-tk-valencia-02.webp",
+        "hi": "textures/hi-valencia-1074003.webp"
+       },
+       {
+        "kod": "107-9035",
+        "plik": "profim-tk-valencia-03.webp",
+        "hi": "textures/hi-valencia-1079035.webp"
+       },
+       {
+        "kod": "107-4042",
+        "plik": "profim-tk-valencia-04.webp"
+       },
+       {
+        "kod": "107-2116",
+        "plik": "profim-tk-valencia-05.webp"
+       },
+       {
+        "kod": "107-0002",
+        "plik": "profim-tk-valencia-06.webp"
+       },
+       {
+        "kod": "107-2107",
+        "plik": "profim-tk-valencia-07.webp"
+       },
+       {
+        "kod": "107-0034",
+        "plik": "profim-tk-valencia-08.webp",
+        "hi": "textures/hi-valencia-1070034.webp"
+       }
+      ],
+      "duza": "profim-tk-valencia-duza.webp"
+     },
+     {
+      "nazwa": "Xtreme",
+      "swatche": [
+       {
+        "kod": "YS009",
+        "plik": "profim-tk-xtreme-01.webp"
+       },
+       {
+        "kod": "YS145",
+        "plik": "profim-tk-xtreme-02.webp"
+       },
+       {
+        "kod": "YS081",
+        "plik": "profim-tk-xtreme-03.webp"
+       },
+       {
+        "kod": "YS094",
+        "plik": "profim-tk-xtreme-04.webp"
+       },
+       {
+        "kod": "YS026",
+        "plik": "profim-tk-xtreme-05.webp"
+       },
+       {
+        "kod": "YS047",
+        "plik": "profim-tk-xtreme-06.webp"
+       },
+       {
+        "kod": "YS096",
+        "plik": "profim-tk-xtreme-07.webp"
+       },
+       {
+        "kod": "YS136",
+        "plik": "profim-tk-xtreme-08.webp"
+       },
+       {
+        "kod": "YS079",
+        "plik": "profim-tk-xtreme-09.webp"
+       }
+      ],
+      "duza": "profim-tk-xtreme-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Cura Loop",
+     "Medley",
+     "Sprint",
+     "Valencia",
+     "Xtreme"
+    ]
+   },
+   {
+    "grupa": 2,
+    "etykieta": "grupa 2",
+    "tkaniny": [
+     {
+      "nazwa": "Select",
+      "swatche": [
+       {
+        "kod": "Select_60999",
+        "plik": "profim-tk-select-01.webp"
+       },
+       {
+        "kod": "Select_60051",
+        "plik": "profim-tk-select-02.webp"
+       },
+       {
+        "kod": "Select_60134",
+        "plik": "profim-tk-select-03.webp"
+       },
+       {
+        "kod": "Select_60003",
+        "plik": "profim-tk-select-04.webp"
+       },
+       {
+        "kod": "Select_60139",
+        "plik": "profim-tk-select-05.webp"
+       },
+       {
+        "kod": "Select_66194",
+        "plik": "profim-tk-select-06.webp"
+       },
+       {
+        "kod": "Select_66071",
+        "plik": "profim-tk-select-07.webp"
+       },
+       {
+        "kod": "Select_67097",
+        "plik": "profim-tk-select-08.webp"
+       },
+       {
+        "kod": "Select_67098",
+        "plik": "profim-tk-select-09.webp"
+       },
+       {
+        "kod": "Select_68209",
+        "plik": "profim-tk-select-10.webp"
+       },
+       {
+        "kod": "Select_68210",
+        "plik": "profim-tk-select-11.webp"
+       },
+       {
+        "kod": "Select_60132",
+        "plik": "profim-tk-select-12.webp"
+       },
+       {
+        "kod": "Select_61186",
+        "plik": "profim-tk-select-13.webp"
+       },
+       {
+        "kod": "Select_65117",
+        "plik": "profim-tk-select-14.webp"
+       },
+       {
+        "kod": "Select_61184",
+        "plik": "profim-tk-select-15.webp"
+       },
+       {
+        "kod": "Select_62097",
+        "plik": "profim-tk-select-16.webp"
+       }
+      ],
+      "duza": "profim-tk-select-duza.webp"
+     },
+     {
+      "nazwa": "Tonal",
+      "swatche": [
+       {
+        "kod": "60122",
+        "plik": "profim-tk-tonal-01.webp"
+       },
+       {
+        "kod": "60124",
+        "plik": "profim-tk-tonal-02.webp"
+       },
+       {
+        "kod": "60999",
+        "plik": "profim-tk-tonal-03.webp"
+       },
+       {
+        "kod": "61180",
+        "plik": "profim-tk-tonal-04.webp"
+       },
+       {
+        "kod": "64210",
+        "plik": "profim-tk-tonal-05.webp"
+       },
+       {
+        "kod": "64211",
+        "plik": "profim-tk-tonal-06.webp"
+       },
+       {
+        "kod": "67089",
+        "plik": "profim-tk-tonal-07.webp"
+       },
+       {
+        "kod": "67090",
+        "plik": "profim-tk-tonal-08.webp"
+       }
+      ],
+      "extended": true
+     }
+    ],
+    "sklad": [
+     "Select",
+     "Tonal"
+    ]
+   },
+   {
+    "grupa": 3,
+    "etykieta": "grupa 3",
+    "tkaniny": [
+     {
+      "nazwa": "Capture",
+      "swatche": [
+       {
+        "kod": "4102",
+        "plik": "profim-tk-capture-01.webp"
+       },
+       {
+        "kod": "4301",
+        "plik": "profim-tk-capture-02.webp"
+       },
+       {
+        "kod": "4401",
+        "plik": "profim-tk-capture-03.webp"
+       },
+       {
+        "kod": "4601",
+        "plik": "profim-tk-capture-04.webp"
+       },
+       {
+        "kod": "5101",
+        "plik": "profim-tk-capture-05.webp"
+       },
+       {
+        "kod": "5103",
+        "plik": "profim-tk-capture-06.webp"
+       },
+       {
+        "kod": "5501",
+        "plik": "profim-tk-capture-07.webp"
+       },
+       {
+        "kod": "6001",
+        "plik": "profim-tk-capture-08.webp"
+       },
+       {
+        "kod": "6401",
+        "plik": "profim-tk-capture-09.webp"
+       },
+       {
+        "kod": "6601",
+        "plik": "profim-tk-capture-10.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Mainline Flax",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     },
+     {
+      "nazwa": "Oceanic",
+      "swatche": [
+       {
+        "kod": "OOC01-Flotsam",
+        "plik": "profim-tk-oceanic-01.webp"
+       },
+       {
+        "kod": "OOC08-Bay",
+        "plik": "profim-tk-oceanic-02.webp"
+       },
+       {
+        "kod": "OOC14-Riptide",
+        "plik": "profim-tk-oceanic-03.webp"
+       },
+       {
+        "kod": "OOC13-Paddle",
+        "plik": "profim-tk-oceanic-04.webp"
+       },
+       {
+        "kod": "OOC06-Atoll",
+        "plik": "profim-tk-oceanic-05.webp"
+       },
+       {
+        "kod": "OOC11-Neptune",
+        "plik": "profim-tk-oceanic-06.webp"
+       },
+       {
+        "kod": "OOC04-Sea",
+        "plik": "profim-tk-oceanic-07.webp"
+       },
+       {
+        "kod": "OOC12-Aquatic",
+        "plik": "profim-tk-oceanic-08.webp"
+       },
+       {
+        "kod": "OOC16-Seafarer",
+        "plik": "profim-tk-oceanic-09.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Parcel Loop",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     },
+     {
+      "nazwa": "Step",
+      "swatche": [
+       {
+        "kod": "60091",
+        "plik": "profim-tk-step-01.webp",
+        "hi": "textures/hi-step-60091.webp"
+       },
+       {
+        "kod": "60999_ST16",
+        "plik": "profim-tk-step-02.webp",
+        "hi": "textures/hi-step-60999ST16.webp"
+       },
+       {
+        "kod": "62057",
+        "plik": "profim-tk-step-03.webp"
+       },
+       {
+        "kod": "67004",
+        "plik": "profim-tk-step-04.webp",
+        "hi": "textures/hi-step-67004.webp"
+       },
+       {
+        "kod": "66152",
+        "plik": "profim-tk-step-05.webp"
+       },
+       {
+        "kod": "68161",
+        "plik": "profim-tk-step-06.webp"
+       },
+       {
+        "kod": "60090",
+        "plik": "profim-tk-step-07.webp",
+        "hi": "textures/hi-step-60090.webp"
+       },
+       {
+        "kod": "63075",
+        "plik": "profim-tk-step-08.webp"
+       }
+      ],
+      "duza": "profim-tk-step-duza.webp"
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS08",
+        "plik": "profim-tk-synergy-01.webp",
+        "hi": "textures/hi-synergy-LDS08.webp"
+       },
+       {
+        "kod": "LDS16",
+        "plik": "profim-tk-synergy-02.webp"
+       },
+       {
+        "kod": "LDS17_SY15",
+        "plik": "profim-tk-synergy-03.webp",
+        "hi": "textures/hi-synergy-LDS17SY15.webp"
+       },
+       {
+        "kod": "LDS62",
+        "plik": "profim-tk-synergy-04.webp"
+       },
+       {
+        "kod": "LDS56",
+        "plik": "profim-tk-synergy-05.webp",
+        "hi": "textures/hi-synergy-LDS56.webp"
+       },
+       {
+        "kod": "LDS49",
+        "plik": "profim-tk-synergy-06.webp",
+        "hi": "textures/hi-synergy-LDS49.webp"
+       },
+       {
+        "kod": "LDS74",
+        "plik": "profim-tk-synergy-07.webp"
+       },
+       {
+        "kod": "LDS73_SY3",
+        "plik": "profim-tk-synergy-08.webp",
+        "hi": "textures/hi-synergy-LDS73SY3.webp"
+       }
+      ],
+      "duza": "profim-tk-synergy-duza.webp"
+     },
+     {
+      "nazwa": "Technicolour",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     }
+    ],
+    "sklad": [
+     "Capture",
+     "Mainline Flax",
+     "Oceanic",
+     "Parcel Loop",
+     "Step",
+     "Synergy",
+     "Technicolour"
+    ]
+   },
+   {
+    "grupa": 4,
+    "etykieta": "grupa 4",
+    "tkaniny": [
+     {
+      "nazwa": "Steelcut 3",
+      "swatche": [
+       {
+        "kod": "0190",
+        "plik": "profim-tk-steelcut-3-01.webp"
+       },
+       {
+        "kod": "0655",
+        "plik": "profim-tk-steelcut-3-02.webp"
+       }
+      ],
+      "extended": true
+     },
+     {
+      "nazwa": "Steelcut Trio 3",
+      "swatche": [
+       {
+        "kod": "0133",
+        "plik": "profim-tk-steelcut-trio-3-01.webp"
+       },
+       {
+        "kod": "0153",
+        "plik": "profim-tk-steelcut-trio-3-02.webp"
+       },
+       {
+        "kod": "0213",
+        "plik": "profim-tk-steelcut-trio-3-03.webp"
+       },
+       {
+        "kod": "0253",
+        "plik": "profim-tk-steelcut-trio-3-04.webp"
+       },
+       {
+        "kod": "0276",
+        "plik": "profim-tk-steelcut-trio-3-05.webp"
+       },
+       {
+        "kod": "0383",
+        "plik": "profim-tk-steelcut-trio-3-06.webp"
+       },
+       {
+        "kod": "0645",
+        "plik": "profim-tk-steelcut-trio-3-07.webp"
+       },
+       {
+        "kod": "0796",
+        "plik": "profim-tk-steelcut-trio-3-08.webp"
+       }
+      ],
+      "extended": true
+     }
+    ],
+    "sklad": [
+     "Steelcut 3",
+     "Steelcut Trio 3"
+    ]
+   }
+  ],
+  "extended_info": "Tkaniny Extended (Tonal, Steelcut 3, Steelcut Trio 3) wydłużają termin o ok. 2 tygodnie — bez dopłaty.",
+  "osie": [
+   {
+    "typ": "stelaz",
+    "nazwa": "Rodzaj stelaża",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "Wersja stelaża",
+      "probki": [
+       {
+        "kod": "",
+        "nazwa": "czarny (standard)",
+        "hex": "#1c1c1c",
+        "verified": false
+       },
+       {
+        "kod": "",
+        "nazwa": "HC — na nogach, z kółkami",
+        "verified": false
+       },
+       {
+        "kod": "7CFRA001",
+        "nazwa": "chrom",
+        "hex": "#cbd0d3",
+        "verified": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "typ": "stelaz",
+    "nazwa": "Wykończenie bazy / stelaża",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "Kolor lakieru (RAL)",
+      "probki": [
+       {
+        "kod": "7COPR002",
+        "nazwa": "MetallicPro",
+        "hex": "#34363a",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Biały RAL 9016",
+        "hex": "#f1f0ea",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Ciemnozielony RAL 6004",
+        "hex": "#1f3a3d",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Granatowy RAL 5003",
+        "hex": "#1f3149",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Burgund RAL 3005",
+        "hex": "#4e1c1b",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Salvia/Zielony RAL 6021",
+        "hex": "#89ac76",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Niebieski RAL 5014",
+        "hex": "#637293",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Terakota RAL 3012",
+        "hex": "#c6846d",
+        "verified": false
+       },
+       {
+        "kod": "7COPR003",
+        "nazwa": "Jasnoszary",
+        "hex": "#c9c9c9",
+        "verified": false
+       },
+       {
+        "kod": "7COPR003",
+        "nazwa": "Szary",
+        "hex": "#8a8a8a",
+        "verified": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

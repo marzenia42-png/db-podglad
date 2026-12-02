@@ -1,0 +1,1944 @@
+{
+ "schema_version": "1.0",
+ "id": "profim-lunea",
+ "status": "ready",
+ "producent": "Profim",
+ "gwarancja": "5 lat gwarancji",
+ "kolekcja": "Lunea",
+ "h1": "Lunea",
+ "typ": "system_modulowy",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "profim",
+   "soft-seating"
+  ],
+  "nazwa_kategorii": "Siedziska miękkie",
+  "podkategoria_slug": "sofy",
+  "podkategoria_nazwa": "Sofy modułowe"
+ },
+ "termin_realizacji": {
+  "orientacyjny_dni_rob": null,
+  "zobowiazujacy": false
+ },
+ "opis_krotki": "Lunea to modułowy system sof Profim, który rośnie co 10 cm — od kompaktowego narożnika po długie strefy siedzisk w open space. Smukłe aluminiowe nogi, miękko zaokrąglona bryła i możliwość połączenia dwóch kolorów tej samej tkaniny na siedzisku i oparciu.",
+ "opis_nadrzedny": "Lunea powstała na platformie opracowanej w Grupie Flokk dla marki Stylex i została dostosowana do rynku europejskiego. W ofercie Profim jest od 5 października 2026 roku.\n\nSystem składa się z modułów, z których budujesz układ pod konkretne miejsce: moduły standardowe, moduły z podłokietnikiem lewym lub prawym, wolnostojący moduł z dwoma podłokietnikami, moduły końcowe bez podłokietników, narożniki wewnętrzne — zaokrąglony i kwadratowy — narożnik zewnętrzny oraz zaokrąglone zakończenie. Szerokość większości modułów zwiększysz przedłużeniem od +10 do +80 cm, co 10 cm.\n\nModuły można ustawić plecami do siebie (back-to-back), żeby podzielić otwartą przestrzeń bez ścianek. Do układu dobierasz stolik LN78 montowany na środku siedziska, mediaport z gniazdem 230 V i USB-C oraz donice z okleiną naturalną lub HPL.\n\nSiedzisko wypełnia pianka HR o gęstości 44 kg/m³, oparcie — pianka HR 35 kg/m³. Wysokość siedziska to 500 mm, głębokość siedziska 470 mm. Aluminiowe nogi o trójkątnym profilu mają 306 mm wysokości; w standardzie są czarne (RAL 9005), opcjonalnie w innych kolorach RAL, MetallicPro albo z polerowanego aluminium.\n\nLunea sprawdza się w biurach, strefach współpracy i lounge, na uczelniach, w hotelach, kawiarniach, restauracjach i przestrzeniach publicznych.",
+ "archetyp": "soft-seating-modulowy",
+ "kategorie": [
+  "soft-seating",
+  "sofy-fotele-lounge",
+  "siedziska-modulowe"
+ ],
+ "segmenty": [],
+ "warianty": [
+  {
+   "kod": "U11",
+   "nazwa": "Lunea U11",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Moduł standardowy, bez podłokietników",
+   "wycena_label": "Lunea U11",
+   "domyslny": true,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "bez podłokietników",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 640 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "16,0 kg",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u11.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u11-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u11-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "640 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "16,0 kg",
+     "verified": true
+    }
+   }
+  },
+  {
+   "kod": "U21",
+   "nazwa": "Lunea U21",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Moduł z podłokietnikiem lewym",
+   "wycena_label": "Lunea U21",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "lewy",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 640 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u21.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u21-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u21-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "640 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "stale",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U22",
+   "nazwa": "Lunea U22",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Moduł z podłokietnikiem prawym",
+   "wycena_label": "Lunea U22",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "prawy",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 640 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u21.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u22-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u22-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "640 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "stale",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U23",
+   "nazwa": "Lunea U23",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Moduł z dwoma podłokietnikami",
+   "wycena_label": "Lunea U23",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "lewy i prawy",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 840 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u23.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u23-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u23-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "840 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "stale",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U31",
+   "nazwa": "Lunea U31",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Lewy moduł końcowy bez podłokietników",
+   "wycena_label": "Lunea U31",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "bez podłokietników (lewy moduł końcowy)",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 640 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u11.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u31-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u31-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "640 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U32",
+   "nazwa": "Lunea U32",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Prawy moduł końcowy bez podłokietników",
+   "wycena_label": "Lunea U32",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "bez podłokietników (prawy moduł końcowy)",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 640 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u11.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u32-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u32-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "640 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U41",
+   "nazwa": "Lunea U41",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Zaokrąglony narożnik wewnętrzny",
+   "wycena_label": "Lunea U41",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "bez podłokietników",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 650 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Narożnik wewnętrzny zaokrąglony (moduł środkowy)",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u41.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u41-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u41-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U42",
+   "nazwa": "Lunea U42",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Kwadratowy narożnik wewnętrzny",
+   "wycena_label": "Lunea U42",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "bez podłokietników",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 650 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Narożnik wewnętrzny kwadratowy (moduł środkowy)",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u41.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u42-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u42-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U51",
+   "nazwa": "Lunea U51",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Zaokrąglony narożnik zewnętrzny",
+   "wycena_label": "Lunea U51",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "bez podłokietników",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 880 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u51.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u51-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u51-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "880 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  },
+  {
+   "kod": "U52",
+   "nazwa": "Lunea U52",
+   "klasa": "soft-seating-modulowy",
+   "wyroznik": "Zaokrąglone zakończenie",
+   "wycena_label": "Lunea U52",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "siedzisko": {
+     "wartosc": "Pianka HR, gęstość 44 kg/m³",
+     "verified": true
+    },
+    "oparcie": {
+     "wartosc": "Pianka HR, gęstość 35 kg/m³",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Nogi aluminiowe, profil trójkątny 27 mm, wysokość 306 mm; malowane proszkowo lub polerowane",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "bez podłokietników",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "Regulowane: teflonowe (standard, uniwersalne), filcowe do podłóg twardych",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "szer. 1275 × głęb. 650 × wys. 800 mm",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EPD",
+      "Greenguard Gold"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-lunea-dims-u52.svg",
+   "zdjecia": {
+    "wzorzec": "profim-lunea-u52-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-lunea-u52-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "szerokosc": {
+     "wartosc": "1275 mm",
+     "verified": true
+    },
+    "glebokosc": {
+     "wartosc": "650 mm",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "800 mm",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "brak",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    }
+   }
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "profim-lunea-aranz-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-2.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-3.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-4.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-5.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-6.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-7.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-8.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-9.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-10.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-11.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-12.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-13.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-14.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-15.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-16.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-17.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-18.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-19.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-20.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-21.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-22.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-23.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-24.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-25.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-aranz-26.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u11-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u21-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u22-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u23-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u31-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u32-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u41-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u42-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u51-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-u52-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-p1-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  },
+  {
+   "plik": "profim-lunea-p2-1.webp",
+   "wariant": "wspolne",
+   "rola": ""
+  }
+ ],
+ "cechy_kolekcji": [
+  {
+   "tytul": "Moduły co 10 cm",
+   "tekst": "Szerokość większości modułów zwiększysz przedłużeniem od +10 do +80 cm, co 10 cm."
+  },
+  {
+   "tytul": "Układ pod rzut pomieszczenia",
+   "tekst": "Moduły proste, z podłokietnikiem lewym lub prawym, narożniki wewnętrzne i zewnętrzny oraz zaokrąglone zakończenie."
+  },
+  {
+   "tytul": "Back-to-back",
+   "tekst": "Moduły ustawione plecami do siebie dzielą open space bez ścianek."
+  },
+  {
+   "tytul": "Dual fabric",
+   "tekst": "Dwa kolory tej samej tkaniny na siedzisku i oparciu."
+  },
+  {
+   "tytul": "Pianka HR",
+   "tekst": "Siedzisko 44 kg/m³, oparcie 35 kg/m³; wysokość siedziska 500 mm, głębokość 470 mm."
+  },
+  {
+   "tytul": "Aluminiowe nogi",
+   "tekst": "Profil trójkątny, 306 mm; czarne RAL 9005 w standardzie, opcjonalnie inne kolory RAL, MetallicPro lub polerowane aluminium."
+  },
+  {
+   "tytul": "Stolik i zasilanie",
+   "tekst": "Stolik LN78 na siedzisku, mediaport 230 V + USB-C oraz donice z okleiną lub HPL."
+  }
+ ],
+ "dane_techniczne": {
+  "pozycje": [
+   {
+    "etykieta": "Wymiary siedziska",
+    "wartosc": "Wysokość siedziska 500 mm, głębokość siedziska 470 mm (wspólne dla wszystkich modułów)"
+   },
+   {
+    "etykieta": "Pianki (trudnopalność)",
+    "wartosc": "Opcje trudnopalne: 1IM, Paper cushion / dufelt."
+   },
+   {
+    "etykieta": "Kolory nóg",
+    "wartosc": "Czarny RAL 9005 (standard), biały RAL 9016, jasnoszary, szary, ciemnozielony RAL 6004, granatowy RAL 5003, burgund RAL 3005, zielony RAL 6021, niebieski RAL 5014, terakota RAL 3012, MetallicPro, polerowane aluminium."
+   },
+   {
+    "etykieta": "Tapicerka",
+    "wartosc": "Tkaniny Profim z grup cenowych 0–6. Dual fabric — dwa kolory tej samej tkaniny na siedzisku i oparciu."
+   },
+   {
+    "etykieta": "Przedłużenia (skalowanie szerokości)",
+    "wartosc": "Co 10 cm. +10…+60 cm: U11, U21, U22, U23, U31, U32. +70 i +80 cm: U11, U21, U22, U31, U32. Narożniki U41, U42, U51 oraz zakończenie U52 — bez przedłużeń."
+   },
+   {
+    "etykieta": "Stół LN78",
+    "wartosc": "Obrotowy blat Ø 35,5 cm, montowany na środku siedziska. Stelaż malowany proszkowo: czarny RAL 9005, MetallicPro, biały RAL 9016, jasnoszary, szary, ciemnozielony RAL 6004, granatowy RAL 5003, burgund RAL 3005, zielony RAL 6021, niebieski RAL 5014, terakota RAL 3012. Blat: okleiny naturalne (jesion, buk, dąb, orzech), okleiny barwione lub HPL."
+   },
+   {
+    "etykieta": "Mediaport",
+    "wartosc": "Gniazdo 230 V + USB-C (5 V, 2 A), czarny. Stopień ochrony IP20. Do samodzielnego montażu."
+   },
+   {
+    "etykieta": "Donice",
+    "wartosc": "Okleina naturalna (jesion, buk, dąb, orzech) lub HPL (biały RAL 9016, czarny RAL 9011), z plastikowym wkładem. P1: 380 × 380 × 775 mm, jeden wkład. P2: 760 × 380 × 775 mm, dwa wkłady."
+   },
+   {
+    "etykieta": "Certyfikaty i normy",
+    "wartosc": "Möbelfakta, Greenguard Gold, deklaracja środowiskowa EPD. Normy: EN 16139, EN 1021-1 i 2, BS 5852 Crib 5."
+   },
+   {
+    "etykieta": "Pochodzenie",
+    "wartosc": "Platforma opracowana w Grupie Flokk dla marki Stylex, dostosowana do rynku europejskiego. W ofercie Profim od 5 października 2026."
+   },
+   {
+    "etykieta": "Gwarancja",
+    "wartosc": "5 lat przy pracy jednozmianowej (8 godzin, 5 dni w tygodniu)."
+   }
+  ]
+ },
+ "akcesoria_dodatkowe": [
+  {
+   "nazwa": "Stół LN78",
+   "kod": "MLU00000B0",
+   "wymiary": "Ø 35,5 cm",
+   "dedykowane_do": "U11, U21, U22, U23, U31, U32, U51 (U52 — dwa stoliki)"
+  },
+  {
+   "nazwa": "Mediaport",
+   "kod": "MLU00000E0",
+   "wymiary": "230 V + USB-C, IP20",
+   "dedykowane_do": "U11, U21, U22, U23, U31, U32, U51"
+  },
+  {
+   "nazwa": "Donica P1",
+   "kod": "MLU000P100",
+   "wymiary": "38 × 38 × 78 cm",
+   "dedykowane_do": "moduł wolnostojący",
+   "packshot": "profim-lunea-p1-1.webp"
+  },
+  {
+   "nazwa": "Donica P2",
+   "kod": "MLU000P200",
+   "wymiary": "38 × 76 × 78 cm",
+   "dedykowane_do": "moduł wolnostojący",
+   "packshot": "profim-lunea-p2-1.webp"
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "wzornik",
+   "nazwa": "Wzornik tkanin Profim (PDF)",
+   "plik": "profim-wzornik-tkanin.pdf",
+   "okladka": "profim-wzornik-tkanin-okladka.webp"
+  },
+  {
+   "typ": "wzornik",
+   "nazwa": "Karta kolorów standardowych Profim (PDF)",
+   "plik": "profim-karta-kolorow.pdf",
+   "okladka": "profim-karta-kolorow-okladka.webp"
+  },
+  {
+   "typ": "katalog",
+   "nazwa": "Katalog ogólny Profim — Seating Book (PDF)",
+   "plik": "profim-katalog-ogolny.pdf",
+   "okladka": "profim-katalog-ogolny-okladka.webp"
+  }
+ ],
+ "wideo": [],
+ "faqpage": true,
+ "faq": [
+  {
+   "pytanie": "Do jakich przestrzeni pasuje Lunea?",
+   "odpowiedz": "Do biur, stref współpracy i lounge, recepcji, uczelni, hoteli, kawiarni, restauracji i przestrzeni publicznych. Ustawienie back-to-back pozwala wydzielić strefy w open space bez stawiania ścianek.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jak zbudować układ z modułów?",
+   "odpowiedz": "Zaczynasz od modułów początkowych i końcowych (z podłokietnikiem lewym lub prawym albo bez podłokietników), w środek wstawiasz moduły standardowe, a kierunek zmieniasz narożnikami: wewnętrznym zaokrąglonym, wewnętrznym kwadratowym lub zewnętrznym zaokrąglonym. Układ można zamknąć zaokrąglonym zakończeniem. Moduł z dwoma podłokietnikami działa samodzielnie jako fotel lub mała sofa. Pomożemy dobrać konfigurację do rzutu pomieszczenia.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie są wymiary modułów?",
+   "odpowiedz": "Wszystkie moduły mają głębokość 650 mm i wysokość 800 mm, wysokość siedziska 500 mm i głębokość siedziska 470 mm. Szerokości: moduły standardowe, z jednym podłokietnikiem i końcowe — 640 mm, narożniki wewnętrzne — 650 mm, moduł z dwoma podłokietnikami — 840 mm, narożnik zewnętrzny — 880 mm, zaokrąglone zakończenie — 1275 mm. Moduł standardowy U11 waży 16 kg.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy można wydłużyć sofę?",
+   "odpowiedz": "Tak. Przedłużenia od +10 do +60 cm są dostępne dla modułów U11, U21, U22, U23, U31 i U32. Przedłużenia +70 i +80 cm — dla U11, U21, U22, U31 i U32. Narożniki (U41, U42, U51) i zakończenie U52 nie mają przedłużeń.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Z jakich materiałów jest wykonana i jakie ma certyfikaty?",
+   "odpowiedz": "Siedzisko wypełnia pianka HR 44 kg/m³, oparcie pianka HR 35 kg/m³. Nogi są aluminiowe, malowane proszkowo lub polerowane. Dostępne są opcje trudnopalne: 1IM oraz Paper cushion / dufelt. Lunea ma certyfikaty Möbelfakta, Greenguard Gold i deklarację EPD, spełnia normy EN 16139, EN 1021-1 i 2 oraz BS 5852 Crib 5.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie wykończenia mogę wybrać?",
+   "odpowiedz": "Tapicerkę w tkaninach Profim z grup cenowych 0–6, także w wersji dual fabric (dwa kolory tej samej tkaniny). Nogi: czarne RAL 9005 w standardzie, opcjonalnie biały RAL 9016, jasnoszary, szary, ciemnozielony RAL 6004, granatowy RAL 5003, burgund RAL 3005, zielony RAL 6021, niebieski RAL 5014, terakota RAL 3012, MetallicPro albo polerowane aluminium. Blat stolika LN78: okleiny naturalne (jesion, buk, dąb, orzech), okleiny barwione lub HPL. Donice: okleina naturalna lub HPL biały / czarny. Stopki regulowane: teflonowe (standard) lub filcowe do twardych podłóg.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy do sofy da się dodać stolik i zasilanie?",
+   "odpowiedz": "Tak. Stolik LN78 ma obrotowy blat o średnicy 35,5 cm i montuje się go na środku siedziska — pasuje do modułów U11, U21, U22, U23, U31, U32 i U51; zakończenie U52 mieści dwa stoliki. Mediaport ma gniazdo 230 V i USB-C (5 V, 2 A), stopień ochrony IP20. Oba elementy są do samodzielnego montażu.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaka jest gwarancja i termin realizacji?",
+   "odpowiedz": "Gwarancja wynosi 5 lat przy pracy jednozmianowej (8 godzin, 5 dni w tygodniu). Termin realizacji potwierdzamy w ofercie — zależy od wybranych modułów i tkaniny.",
+   "faqpage": true
+  }
+ ],
+ "kontakt": {
+  "telefon": "+48506147435",
+  "telefon_display": "506 147 435",
+  "email": "dbmeble@dbmeble.pl",
+  "cta": "Umów konsultację"
+ },
+ "pokaz_cene": false,
+ "nazwa": "Lunea",
+ "warstwa2_wzornik": {
+  "render": false,
+  "grupy_cenowe": [
+   {
+    "grupa": 0,
+    "etykieta": "grupa 0 — podstawowa",
+    "tkaniny": [
+     {
+      "nazwa": "Alba",
+      "swatche": [
+       {
+        "kod": "3005",
+        "plik": "profim-tk-alba-01.webp"
+       },
+       {
+        "kod": "6005",
+        "plik": "profim-tk-alba-02.webp"
+       },
+       {
+        "kod": "6026",
+        "plik": "profim-tk-alba-03.webp"
+       },
+       {
+        "kod": "6031",
+        "plik": "profim-tk-alba-04.webp"
+       },
+       {
+        "kod": "7026",
+        "plik": "profim-tk-alba-05.webp"
+       },
+       {
+        "kod": "8003",
+        "plik": "profim-tk-alba-06.webp"
+       },
+       {
+        "kod": "8010",
+        "plik": "profim-tk-alba-07.webp"
+       },
+       {
+        "kod": "8078",
+        "plik": "profim-tk-alba-08.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Evo",
+      "swatche": [
+       {
+        "kod": "EV1",
+        "plik": "profim-tk-evo-01.webp",
+        "hi": "textures/hi-evo-EV1.webp"
+       },
+       {
+        "kod": "EV14",
+        "plik": "profim-tk-evo-02.webp",
+        "hi": "textures/hi-evo-EV14.webp"
+       },
+       {
+        "kod": "EV11",
+        "plik": "profim-tk-evo-03.webp",
+        "hi": "textures/hi-evo-EV11.webp"
+       },
+       {
+        "kod": "EV25",
+        "plik": "profim-tk-evo-04.webp",
+        "hi": "textures/hi-evo-EV25.webp"
+       },
+       {
+        "kod": "EV10",
+        "plik": "profim-tk-evo-05.webp"
+       },
+       {
+        "kod": "EV2",
+        "plik": "profim-tk-evo-06.webp"
+       },
+       {
+        "kod": "EV24",
+        "plik": "profim-tk-evo-07.webp"
+       },
+       {
+        "kod": "EV5",
+        "plik": "profim-tk-evo-08.webp",
+        "hi": "textures/hi-evo-EV5.webp"
+       }
+      ],
+      "duza": "profim-tk-evo-duza.webp"
+     },
+     {
+      "nazwa": "Next",
+      "swatche": [
+       {
+        "kod": "NX10",
+        "plik": "profim-tk-next-01.webp"
+       },
+       {
+        "kod": "NX12",
+        "plik": "profim-tk-next-02.webp"
+       },
+       {
+        "kod": "NX14",
+        "plik": "profim-tk-next-03.webp"
+       },
+       {
+        "kod": "NX16",
+        "plik": "profim-tk-next-04.webp"
+       },
+       {
+        "kod": "NX15",
+        "plik": "profim-tk-next-05.webp"
+       },
+       {
+        "kod": "NX11",
+        "plik": "profim-tk-next-06.webp"
+       },
+       {
+        "kod": "NX1",
+        "plik": "profim-tk-next-07.webp"
+       },
+       {
+        "kod": "NX7",
+        "plik": "profim-tk-next-08.webp"
+       }
+      ],
+      "duza": "profim-tk-next-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Alba",
+     "Evo",
+     "Next"
+    ]
+   },
+   {
+    "grupa": 1,
+    "etykieta": "grupa 1",
+    "tkaniny": [
+     {
+      "nazwa": "Cura Loop",
+      "swatche": [
+       {
+        "kod": "Cura-60999",
+        "plik": "profim-tk-cura-01.webp",
+        "hi": "textures/hi-cura-loop-Cura60999.webp"
+       },
+       {
+        "kod": "Cura-60109",
+        "plik": "profim-tk-cura-02.webp"
+       },
+       {
+        "kod": "Cura-60110",
+        "plik": "profim-tk-cura-03.webp",
+        "hi": "textures/hi-cura-loop-Cura60110.webp"
+       },
+       {
+        "kod": "Cura-61168",
+        "plik": "profim-tk-cura-04.webp",
+        "hi": "textures/hi-cura-loop-Cura61168.webp"
+       },
+       {
+        "kod": "Cura-66165",
+        "plik": "profim-tk-cura-05.webp"
+       },
+       {
+        "kod": "Cura-66170",
+        "plik": "profim-tk-cura-06.webp",
+        "hi": "textures/hi-cura-loop-Cura66170.webp"
+       },
+       {
+        "kod": "Cura-66167",
+        "plik": "profim-tk-cura-07.webp",
+        "hi": "textures/hi-cura-loop-Cura66167.webp"
+       },
+       {
+        "kod": "Cura-68182",
+        "plik": "profim-tk-cura-08.webp",
+        "hi": "textures/hi-cura-loop-Cura68182.webp"
+       },
+       {
+        "kod": "Cura-68186",
+        "plik": "profim-tk-cura-09.webp",
+        "hi": "textures/hi-cura-loop-Cura68186.webp"
+       },
+       {
+        "kod": "Cura-62083",
+        "plik": "profim-tk-cura-10.webp",
+        "hi": "textures/hi-cura-loop-Cura62083.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Medley",
+      "swatche": [
+       {
+        "kod": "60003_ME14",
+        "plik": "profim-tk-medley-01.webp"
+       },
+       {
+        "kod": "60999_ME16",
+        "plik": "profim-tk-medley-02.webp"
+       },
+       {
+        "kod": "67006_ME9",
+        "plik": "profim-tk-medley-03.webp"
+       },
+       {
+        "kod": "66007_ME10",
+        "plik": "profim-tk-medley-04.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Sprint",
+      "swatche": [
+       {
+        "kod": "PS030",
+        "plik": "profim-tk-sprint-01.webp",
+        "hi": "textures/hi-sprint-PS030.webp"
+       },
+       {
+        "kod": "PS004",
+        "plik": "profim-tk-sprint-02.webp",
+        "hi": "textures/hi-sprint-PS004.webp"
+       },
+       {
+        "kod": "PS039",
+        "plik": "profim-tk-sprint-03.webp",
+        "hi": "textures/hi-sprint-PS039.webp"
+       },
+       {
+        "kod": "PS040",
+        "plik": "profim-tk-sprint-04.webp",
+        "hi": "textures/hi-sprint-PS040.webp"
+       },
+       {
+        "kod": "PS041",
+        "plik": "profim-tk-sprint-05.webp"
+       },
+       {
+        "kod": "PS033",
+        "plik": "profim-tk-sprint-06.webp"
+       },
+       {
+        "kod": "PS028",
+        "plik": "profim-tk-sprint-07.webp"
+       },
+       {
+        "kod": "07PS010",
+        "plik": "profim-tk-sprint-08.webp",
+        "hi": "textures/hi-sprint-07PS010.webp"
+       }
+      ],
+      "duza": "profim-tk-sprint-duza.webp"
+     },
+     {
+      "nazwa": "Valencia",
+      "swatche": [
+       {
+        "kod": "107-4045",
+        "plik": "profim-tk-valencia-01.webp",
+        "hi": "textures/hi-valencia-1074045.webp"
+       },
+       {
+        "kod": "107-4003",
+        "plik": "profim-tk-valencia-02.webp",
+        "hi": "textures/hi-valencia-1074003.webp"
+       },
+       {
+        "kod": "107-9035",
+        "plik": "profim-tk-valencia-03.webp",
+        "hi": "textures/hi-valencia-1079035.webp"
+       },
+       {
+        "kod": "107-4042",
+        "plik": "profim-tk-valencia-04.webp"
+       },
+       {
+        "kod": "107-2116",
+        "plik": "profim-tk-valencia-05.webp"
+       },
+       {
+        "kod": "107-0002",
+        "plik": "profim-tk-valencia-06.webp"
+       },
+       {
+        "kod": "107-2107",
+        "plik": "profim-tk-valencia-07.webp"
+       },
+       {
+        "kod": "107-0034",
+        "plik": "profim-tk-valencia-08.webp",
+        "hi": "textures/hi-valencia-1070034.webp"
+       }
+      ],
+      "duza": "profim-tk-valencia-duza.webp"
+     },
+     {
+      "nazwa": "Xtreme",
+      "swatche": [
+       {
+        "kod": "YS009",
+        "plik": "profim-tk-xtreme-01.webp"
+       },
+       {
+        "kod": "YS145",
+        "plik": "profim-tk-xtreme-02.webp"
+       },
+       {
+        "kod": "YS081",
+        "plik": "profim-tk-xtreme-03.webp"
+       },
+       {
+        "kod": "YS094",
+        "plik": "profim-tk-xtreme-04.webp"
+       },
+       {
+        "kod": "YS026",
+        "plik": "profim-tk-xtreme-05.webp"
+       },
+       {
+        "kod": "YS047",
+        "plik": "profim-tk-xtreme-06.webp"
+       },
+       {
+        "kod": "YS096",
+        "plik": "profim-tk-xtreme-07.webp"
+       },
+       {
+        "kod": "YS136",
+        "plik": "profim-tk-xtreme-08.webp"
+       },
+       {
+        "kod": "YS079",
+        "plik": "profim-tk-xtreme-09.webp"
+       }
+      ],
+      "duza": "profim-tk-xtreme-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Cura Loop",
+     "Medley",
+     "Sprint",
+     "Valencia",
+     "Xtreme"
+    ]
+   },
+   {
+    "grupa": 2,
+    "etykieta": "grupa 2",
+    "tkaniny": [
+     {
+      "nazwa": "Select",
+      "swatche": [
+       {
+        "kod": "Select_60999",
+        "plik": "profim-tk-select-01.webp"
+       },
+       {
+        "kod": "Select_60051",
+        "plik": "profim-tk-select-02.webp"
+       },
+       {
+        "kod": "Select_60134",
+        "plik": "profim-tk-select-03.webp"
+       },
+       {
+        "kod": "Select_60003",
+        "plik": "profim-tk-select-04.webp"
+       },
+       {
+        "kod": "Select_60139",
+        "plik": "profim-tk-select-05.webp"
+       },
+       {
+        "kod": "Select_66194",
+        "plik": "profim-tk-select-06.webp"
+       },
+       {
+        "kod": "Select_66071",
+        "plik": "profim-tk-select-07.webp"
+       },
+       {
+        "kod": "Select_67097",
+        "plik": "profim-tk-select-08.webp"
+       },
+       {
+        "kod": "Select_67098",
+        "plik": "profim-tk-select-09.webp"
+       },
+       {
+        "kod": "Select_68209",
+        "plik": "profim-tk-select-10.webp"
+       },
+       {
+        "kod": "Select_68210",
+        "plik": "profim-tk-select-11.webp"
+       },
+       {
+        "kod": "Select_60132",
+        "plik": "profim-tk-select-12.webp"
+       },
+       {
+        "kod": "Select_61186",
+        "plik": "profim-tk-select-13.webp"
+       },
+       {
+        "kod": "Select_65117",
+        "plik": "profim-tk-select-14.webp"
+       },
+       {
+        "kod": "Select_61184",
+        "plik": "profim-tk-select-15.webp"
+       },
+       {
+        "kod": "Select_62097",
+        "plik": "profim-tk-select-16.webp"
+       }
+      ],
+      "duza": "profim-tk-select-duza.webp"
+     },
+     {
+      "nazwa": "Tonal",
+      "swatche": [
+       {
+        "kod": "60122",
+        "plik": "profim-tk-tonal-01.webp"
+       },
+       {
+        "kod": "60124",
+        "plik": "profim-tk-tonal-02.webp"
+       },
+       {
+        "kod": "60999",
+        "plik": "profim-tk-tonal-03.webp"
+       },
+       {
+        "kod": "61180",
+        "plik": "profim-tk-tonal-04.webp"
+       },
+       {
+        "kod": "64210",
+        "plik": "profim-tk-tonal-05.webp"
+       },
+       {
+        "kod": "64211",
+        "plik": "profim-tk-tonal-06.webp"
+       },
+       {
+        "kod": "67089",
+        "plik": "profim-tk-tonal-07.webp"
+       },
+       {
+        "kod": "67090",
+        "plik": "profim-tk-tonal-08.webp"
+       }
+      ],
+      "extended": true
+     }
+    ],
+    "sklad": [
+     "Select",
+     "Tonal"
+    ]
+   },
+   {
+    "grupa": 3,
+    "etykieta": "grupa 3",
+    "tkaniny": [
+     {
+      "nazwa": "Capture",
+      "swatche": [
+       {
+        "kod": "4102",
+        "plik": "profim-tk-capture-01.webp"
+       },
+       {
+        "kod": "4301",
+        "plik": "profim-tk-capture-02.webp"
+       },
+       {
+        "kod": "4401",
+        "plik": "profim-tk-capture-03.webp"
+       },
+       {
+        "kod": "4601",
+        "plik": "profim-tk-capture-04.webp"
+       },
+       {
+        "kod": "5101",
+        "plik": "profim-tk-capture-05.webp"
+       },
+       {
+        "kod": "5103",
+        "plik": "profim-tk-capture-06.webp"
+       },
+       {
+        "kod": "5501",
+        "plik": "profim-tk-capture-07.webp"
+       },
+       {
+        "kod": "6001",
+        "plik": "profim-tk-capture-08.webp"
+       },
+       {
+        "kod": "6401",
+        "plik": "profim-tk-capture-09.webp"
+       },
+       {
+        "kod": "6601",
+        "plik": "profim-tk-capture-10.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Mainline Flax",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     },
+     {
+      "nazwa": "Oceanic",
+      "swatche": [
+       {
+        "kod": "OOC01-Flotsam",
+        "plik": "profim-tk-oceanic-01.webp"
+       },
+       {
+        "kod": "OOC08-Bay",
+        "plik": "profim-tk-oceanic-02.webp"
+       },
+       {
+        "kod": "OOC14-Riptide",
+        "plik": "profim-tk-oceanic-03.webp"
+       },
+       {
+        "kod": "OOC13-Paddle",
+        "plik": "profim-tk-oceanic-04.webp"
+       },
+       {
+        "kod": "OOC06-Atoll",
+        "plik": "profim-tk-oceanic-05.webp"
+       },
+       {
+        "kod": "OOC11-Neptune",
+        "plik": "profim-tk-oceanic-06.webp"
+       },
+       {
+        "kod": "OOC04-Sea",
+        "plik": "profim-tk-oceanic-07.webp"
+       },
+       {
+        "kod": "OOC12-Aquatic",
+        "plik": "profim-tk-oceanic-08.webp"
+       },
+       {
+        "kod": "OOC16-Seafarer",
+        "plik": "profim-tk-oceanic-09.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Parcel Loop",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     },
+     {
+      "nazwa": "Step",
+      "swatche": [
+       {
+        "kod": "60091",
+        "plik": "profim-tk-step-01.webp",
+        "hi": "textures/hi-step-60091.webp"
+       },
+       {
+        "kod": "60999_ST16",
+        "plik": "profim-tk-step-02.webp",
+        "hi": "textures/hi-step-60999ST16.webp"
+       },
+       {
+        "kod": "62057",
+        "plik": "profim-tk-step-03.webp"
+       },
+       {
+        "kod": "67004",
+        "plik": "profim-tk-step-04.webp",
+        "hi": "textures/hi-step-67004.webp"
+       },
+       {
+        "kod": "66152",
+        "plik": "profim-tk-step-05.webp"
+       },
+       {
+        "kod": "68161",
+        "plik": "profim-tk-step-06.webp"
+       },
+       {
+        "kod": "60090",
+        "plik": "profim-tk-step-07.webp",
+        "hi": "textures/hi-step-60090.webp"
+       },
+       {
+        "kod": "63075",
+        "plik": "profim-tk-step-08.webp"
+       }
+      ],
+      "duza": "profim-tk-step-duza.webp"
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS08",
+        "plik": "profim-tk-synergy-01.webp",
+        "hi": "textures/hi-synergy-LDS08.webp"
+       },
+       {
+        "kod": "LDS16",
+        "plik": "profim-tk-synergy-02.webp"
+       },
+       {
+        "kod": "LDS17_SY15",
+        "plik": "profim-tk-synergy-03.webp",
+        "hi": "textures/hi-synergy-LDS17SY15.webp"
+       },
+       {
+        "kod": "LDS62",
+        "plik": "profim-tk-synergy-04.webp"
+       },
+       {
+        "kod": "LDS56",
+        "plik": "profim-tk-synergy-05.webp",
+        "hi": "textures/hi-synergy-LDS56.webp"
+       },
+       {
+        "kod": "LDS49",
+        "plik": "profim-tk-synergy-06.webp",
+        "hi": "textures/hi-synergy-LDS49.webp"
+       },
+       {
+        "kod": "LDS74",
+        "plik": "profim-tk-synergy-07.webp"
+       },
+       {
+        "kod": "LDS73_SY3",
+        "plik": "profim-tk-synergy-08.webp",
+        "hi": "textures/hi-synergy-LDS73SY3.webp"
+       }
+      ],
+      "duza": "profim-tk-synergy-duza.webp"
+     },
+     {
+      "nazwa": "Technicolour",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     }
+    ],
+    "sklad": [
+     "Capture",
+     "Mainline Flax",
+     "Oceanic",
+     "Parcel Loop",
+     "Step",
+     "Synergy",
+     "Technicolour"
+    ]
+   },
+   {
+    "grupa": 4,
+    "etykieta": "grupa 4",
+    "tkaniny": [
+     {
+      "nazwa": "Steelcut 3",
+      "swatche": [
+       {
+        "kod": "0190",
+        "plik": "profim-tk-steelcut-3-01.webp"
+       },
+       {
+        "kod": "0655",
+        "plik": "profim-tk-steelcut-3-02.webp"
+       }
+      ],
+      "extended": true
+     },
+     {
+      "nazwa": "Steelcut Trio 3",
+      "swatche": [
+       {
+        "kod": "0133",
+        "plik": "profim-tk-steelcut-trio-3-01.webp"
+       },
+       {
+        "kod": "0153",
+        "plik": "profim-tk-steelcut-trio-3-02.webp"
+       },
+       {
+        "kod": "0213",
+        "plik": "profim-tk-steelcut-trio-3-03.webp"
+       },
+       {
+        "kod": "0253",
+        "plik": "profim-tk-steelcut-trio-3-04.webp"
+       },
+       {
+        "kod": "0276",
+        "plik": "profim-tk-steelcut-trio-3-05.webp"
+       },
+       {
+        "kod": "0383",
+        "plik": "profim-tk-steelcut-trio-3-06.webp"
+       },
+       {
+        "kod": "0645",
+        "plik": "profim-tk-steelcut-trio-3-07.webp"
+       },
+       {
+        "kod": "0796",
+        "plik": "profim-tk-steelcut-trio-3-08.webp"
+       }
+      ],
+      "extended": true
+     }
+    ],
+    "sklad": [
+     "Steelcut 3",
+     "Steelcut Trio 3"
+    ]
+   },
+   {
+    "grupa": 5,
+    "etykieta": "grupa 5 — skóra",
+    "tkaniny": [
+     {
+      "nazwa": "Skóra",
+      "swatche": [
+       {
+        "kod": "S-28",
+        "plik": "profim-tk-skora-01.webp"
+       },
+       {
+        "kod": "S-16",
+        "plik": "profim-tk-skora-02.webp"
+       },
+       {
+        "kod": "S-18",
+        "plik": "profim-tk-skora-03.webp"
+       },
+       {
+        "kod": "S-27",
+        "plik": "profim-tk-skora-04.webp"
+       },
+       {
+        "kod": "S-10",
+        "plik": "profim-tk-skora-05.webp"
+       },
+       {
+        "kod": "S-21",
+        "plik": "profim-tk-skora-06.webp"
+       },
+       {
+        "kod": "S-19",
+        "plik": "profim-tk-skora-07.webp"
+       }
+      ],
+      "duza": "profim-tk-skora-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Skóra"
+    ]
+   },
+   {
+    "grupa": 6,
+    "etykieta": "grupa 6",
+    "tkaniny": [
+     {
+      "nazwa": "Paloma",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     }
+    ],
+    "sklad": [
+     "Paloma"
+    ]
+   }
+  ],
+  "extended_info": "Tkaniny Extended (Tonal, Steelcut 3, Steelcut Trio 3) wydłużają termin o ok. 2 tygodnie — bez dopłaty.",
+  "osie": []
+ }
+}

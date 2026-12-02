@@ -1,0 +1,1173 @@
+{
+ "schema_version": "1.0",
+ "id": "profim-classic-sun",
+ "status": "ready",
+ "producent": "Profim",
+ "gwarancja": "5 lat gwarancji",
+ "kolekcja": "Classic Sun",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "profim",
+   "krzesla-konferencyjne"
+  ],
+  "nazwa_kategorii": "Krzesła konferencyjne",
+  "podkategoria_slug": "gabinetowe",
+  "podkategoria_nazwa": "Gabinetowe"
+ },
+ "termin_realizacji": {
+  "orientacyjny_dni_rob": "15–20",
+  "extended_dodatkowo": "ok. 2 tygodnie",
+  "zobowiazujacy": false
+ },
+ "warianty": [
+  {
+   "kod": "H",
+   "nazwa": "Classic Sun H",
+   "klasa": "konferencyjne",
+   "wyroznik": "Classic Sun H (rura fi 19mm)",
+   "wycena_label": "Classic Sun H",
+   "domyslny": true,
+   "opis_db": "Krzesło z linii Classic o uporządkowanej geometrii i klasycznych liniach. Szerokie, wygodne siedzisko i wyprofilowane oparcie dają stabilność i komfort. Dostępne w wersji konferencyjnej i obrotowej, co pozwala spójnie wyposażyć całą przestrzeń jednym charakterem. Certyfikat Greenguard Gold potwierdza niską emisję lotnych związków organicznych.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "Metalowy stelaż pokryty transparentną siatką lub tkaniną.",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "Sklejka liściasta; pianka cięta - gęstość 35 kg/m3.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 19 mm (wersja H) oraz fi 22 mm (wersja V). — wariant H (fi 19 mm)",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "waga_netto": {
+     "wartosc": "5,0 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "5 szt.",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "500 × 580 × 880 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Greenguard Gold"
+     ],
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "9,0 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-classic-sun-dims-h.svg",
+   "zdjecia": {
+    "od": 1,
+    "lista": [
+     "profim-classic-sun-h-4.webp",
+     "profim-classic-sun-h-5.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatka+tapicerka",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "5,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "gabinetowy",
+     "verified": true
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "miniatura": "profim-classic-sun-h-4.webp"
+  },
+  {
+   "kod": "H-2P",
+   "nazwa": "Classic Sun H-2P",
+   "klasa": "konferencyjne",
+   "wyroznik": "Classic Sun H-2P",
+   "wycena_label": "Classic Sun H-2P",
+   "domyslny": false,
+   "opis_db": "Krzesło z linii Classic o uporządkowanej geometrii i klasycznych liniach. Szerokie, wygodne siedzisko i wyprofilowane oparcie dają stabilność i komfort. Dostępne w wersji konferencyjnej i obrotowej, co pozwala spójnie wyposażyć całą przestrzeń jednym charakterem. Certyfikat Greenguard Gold potwierdza niską emisję lotnych związków organicznych.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "Metalowy stelaż pokryty transparentną siatką lub tkaniną.",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "Sklejka liściasta; pianka cięta - gęstość 35 kg/m3.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 19 mm (wersja H) oraz fi 22 mm (wersja V). — wariant H (fi 19 mm)",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "waga_netto": {
+     "wartosc": "6,0 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "5 szt.",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 580 × 880 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Greenguard Gold"
+     ],
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "10,0 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-classic-sun-dims-h-2p.svg",
+   "zdjecia": {
+    "od": 1,
+    "lista": [
+     "profim-classic-sun-h-3.webp",
+     "profim-classic-sun-h-6.webp",
+     "profim-classic-sun-h-1.webp",
+     "profim-classic-sun-h-2.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatka+tapicerka",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "6,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "gabinetowy",
+     "verified": true
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "miniatura": "profim-classic-sun-h-3.webp"
+  },
+  {
+   "kod": "V-2P",
+   "nazwa": "Classic Sun V-2P",
+   "klasa": "konferencyjne",
+   "wyroznik": "Classic Sun V-2P",
+   "wycena_label": "Classic Sun V-2P",
+   "domyslny": false,
+   "opis_db": "Krzesło z linii Classic o uporządkowanej geometrii i klasycznych liniach. Szerokie, wygodne siedzisko i wyprofilowane oparcie dają stabilność i komfort. Dostępne w wersji konferencyjnej i obrotowej, co pozwala spójnie wyposażyć całą przestrzeń jednym charakterem. Certyfikat Greenguard Gold potwierdza niską emisję lotnych związków organicznych.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "Metalowy stelaż pokryty transparentną siatką lub tkaniną.",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "Sklejka liściasta; pianka cięta - gęstość 35 kg/m3.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 19 mm (wersja H) oraz fi 22 mm (wersja V). — wariant V (fi 22 mm)",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "waga_netto": {
+     "wartosc": "9,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "5 szt.",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 580 × 860 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Greenguard Gold"
+     ],
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "14,5 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-classic-sun-dims-v-2p.svg",
+   "zdjecia": {
+    "od": 1,
+    "lista": [
+     "profim-classic-sun-v-1.webp",
+     "profim-classic-sun-v-2.webp",
+     "profim-classic-sun-v-3.webp",
+     "profim-classic-sun-v-4.webp",
+     "profim-classic-sun-v-5.webp",
+     "profim-classic-sun-v-6.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatka+tapicerka",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "9,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "gabinetowy",
+     "verified": true
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "miniatura": "profim-classic-sun-v-1.webp"
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "profim-classic-sun-h-1.webp",
+   "wariant": "H-2P",
+   "rola": "packshot"
+  },
+  {
+   "plik": "profim-classic-sun-h-2.webp",
+   "wariant": "H-2P"
+  },
+  {
+   "plik": "profim-classic-sun-h-3.webp",
+   "wariant": "H-2P"
+  },
+  {
+   "plik": "profim-classic-sun-h-4.webp",
+   "wariant": "H"
+  },
+  {
+   "plik": "profim-classic-sun-h-5.webp",
+   "wariant": "H"
+  },
+  {
+   "plik": "profim-classic-sun-h-6.webp",
+   "wariant": "H-2P"
+  },
+  {
+   "plik": "profim-classic-sun-v-1.webp",
+   "wariant": "V-2P"
+  },
+  {
+   "plik": "profim-classic-sun-v-2.webp",
+   "wariant": "V-2P"
+  },
+  {
+   "plik": "profim-classic-sun-v-3.webp",
+   "wariant": "V-2P"
+  },
+  {
+   "plik": "profim-classic-sun-v-4.webp",
+   "wariant": "V-2P"
+  },
+  {
+   "plik": "profim-classic-sun-v-5.webp",
+   "wariant": "V-2P"
+  },
+  {
+   "plik": "profim-classic-sun-v-6.webp",
+   "wariant": "V-2P"
+  }
+ ],
+ "cechy_kolekcji": [
+  {
+   "tytul": "Oparcie",
+   "tekst": "metalowy stelaż z transparentną siatką lub tkaniną; siedzisko: sklejka liściasta + pianka cięta 35 kg/m³"
+  },
+  {
+   "tytul": "Konstrukcja",
+   "tekst": "Stelaż H (cztery nogi, rura Ø19 mm) lub V (płoza, rura Ø22 mm); sztaplowanie po 5 sztuk"
+  },
+  {
+   "tytul": "Wykończenie",
+   "tekst": "12 wykończeń stelaża, m.in. MetallicPro, czarny, biały, ciemnozielony, granatowy, burgund, salvia, chrom"
+  },
+  {
+   "tytul": "Warianty i kody",
+   "tekst": "Kody H, H-2P, V-2P; rysunek wymiarowy per wariant; wersja obrotowa w osobnej karcie"
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "wzornik",
+   "nazwa": "Wzornik tkanin Profim (PDF)",
+   "plik": "profim-wzornik-tkanin.pdf",
+   "okladka": "profim-wzornik-tkanin-okladka.webp"
+  },
+  {
+   "typ": "wzornik",
+   "nazwa": "Karta kolorów standardowych Profim (PDF)",
+   "plik": "profim-karta-kolorow.pdf",
+   "okladka": "profim-karta-kolorow-okladka.webp"
+  },
+  {
+   "typ": "katalog",
+   "nazwa": "Katalog ogólny Profim — Seating Book (PDF)",
+   "plik": "profim-katalog-ogolny.pdf",
+   "okladka": "profim-katalog-ogolny-okladka.webp"
+  }
+ ],
+ "wideo": [],
+ "wybor_klienta": {
+  "produkt": "Xenon",
+  "wariant": "11",
+  "tkanina": null,
+  "ilosc": 1,
+  "konfiguracja": {}
+ },
+ "kontakt": {
+  "telefon": "+48506147435",
+  "telefon_display": "506 147 435",
+  "email": "dbmeble@dbmeble.pl",
+  "cta": "Umów konsultację"
+ },
+ "archetyp": "krzeslo-konferencyjne-stale",
+ "opis_nadrzedny": "Classic Sun to krzesło konferencyjne z linii Classic Profim — o uporządkowanej geometrii i klasycznych liniach, które nie starzeją się z kolejną zmianą aranżacji. Szerokie, wygodne siedzisko i wyprofilowane oparcie dają stabilność podczas kilkugodzinnych spotkań, a lekka wizualnie konstrukcja nie przytłacza sali. To krzesło do gabinetów, sal zarządu i sal konferencyjnych, w których liczy się spokojna, reprezentacyjna forma.\n\nOparcie to metalowy stelaż pokryty transparentną siatką lub tkaniną — do wyboru zależnie od tego, czy sala ma wyglądać lżej, czy cieplej. Siedzisko wykonano ze sklejki liściastej z pianką ciętą o gęstości 35 kg/m³, która trzyma kształt przy codziennym użytkowaniu. Stelaż z rury metalowej występuje w dwóch wersjach: H — na czterech nogach, z rury o średnicy 19 mm, oraz V — na płozie, z rury o średnicy 22 mm. Krzesła sztaplują się po 5 sztuk, co ułatwia magazynowanie w salach wielofunkcyjnych.\n\nKolory stelaża według wzornika Profim: MetallicPro, czarny RAL 9005, biały RAL 9016, ciemnozielony RAL 6004, granatowy RAL 5003, burgund RAL 3005, salvia RAL 6021, niebieski RAL 5014, terakota RAL 3012, jasnoszary, szary i chrom. Tkaniny — z wzornika tkanin Profim dostępnego w karcie.\n\nW ofercie DB Concept Space kolekcja obejmuje trzy kody: H, H-2P i V-2P. Wersja H waży 5,0 kg netto, H-2P — 6,0 kg, V-2P — 9,5 kg; różnice między wersjami 2P i podstawowymi potwierdzamy przy wycenie. Każdy wariant ma w karcie rysunek wymiarowy producenta. Certyfikaty i atesty dla tej kolekcji przekazujemy razem z ofertą.\n\nClassic Sun dostępne jest także w wersji obrotowej, co pozwala spójnie wyposażyć całą przestrzeń jednym charakterem: obrotowe przy biurkach, konferencyjne przy stole. Przy wycenie ustalamy liczbę sztuk, wersję stelaża, rodzaj oparcia i kolor — a przy większych salach proponujemy próbkę jednego krzesła przed zamówieniem całości.\n\nW salach szkoleniowych i urzędowych Classic Sun wybierane jest z siatkowym oparciem i stelażem na nogach, bo taki zestaw najłatwiej utrzymać w czystości i najszybciej sztaplować po zajęciach. Do gabinetów i sal zarządu proponujemy oparcie tapicerowane na płozie, w chromie lub MetallicPro — cieplejsze i cięższe wizualnie, bliższe fotelowi niż krzesłu.",
+ "kategorie": [
+  "krzesla-konferencyjne"
+ ],
+ "segmenty": [
+  "gabinetowy"
+ ],
+ "uzupelniajace": [],
+ "opis_wariantow": "Classic Sun obrotowy — do stanowisk pracy. Classic Sun konferencyjny — do sal spotkań, domyka aranżację biura wyposażonego w obrotowe Classic Sun.",
+ "faqpage": true,
+ "faq": [
+  {
+   "pytanie": "Co oznaczają kody H, H-2P i V-2P?",
+   "odpowiedz": "H — cztery nogi z rury fi 19 mm, bez podłokietników; H-2P — ta sama wersja na nogach z podłokietnikami (metal, nakładka skórzana); V-2P — płoza z rury fi 22 mm, zawsze z podłokietnikami. Krzesło można też zamówić w wersji z blatem do pisania.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Oparcie z siatki czy tapicerowane?",
+   "odpowiedz": "Metalowy stelaż oparcia pokryty transparentną siatką (lekki, przewiewny) lub tkaniną. Siedzisko — sklejka liściasta z pianką 35 kg/m³, tapicerowane.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Dlaczego „Classic\"?",
+   "odpowiedz": "To kolekcja obecna w ofercie Profim od lat — producent utrzymuje ją mimo zmian trendów, bo jest sprawdzona w gabinetach i salach spotkań. Dobre uzupełnienie istniejącego wyposażenia w tym samym stylu.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie kolory stelaża?",
+   "odpowiedz": "MetallicPro, chrom, czarny, biały, jasnoszary, szary, ciemnozielony, granatowy, burgund, salvia, niebieski, terakota.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie tkaniny?",
+   "odpowiedz": "Wzornik Profim, m.in. Alba, Evo, Next, Cura Loop, Medley, Oceanic, Steelcut.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaka jest gwarancja?",
+   "odpowiedz": "Profim udziela na Classic Sun 5 lat gwarancji.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaki jest termin realizacji?",
+   "odpowiedz": "Termin realizacji Classic Sun wynosi zwykle 15–20 dni roboczych; dokładny termin potwierdzamy przy zamówieniu.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie certyfikaty ma Classic Sun?",
+   "odpowiedz": "Classic Sun ma certyfikaty: Greenguard Gold.",
+   "faqpage": true
+  }
+ ],
+ "opis_krotki": "Classic Sun to gabinetowe krzesło konferencyjne Profim z linii Classic: oparcie z siatki lub tkaniny na metalowym stelażu, siedzisko ze sklejki z pianką 35 kg/m³, wersje na nogach (H) i płozie (V), sztaplowane po 5. 3 kody.",
+ "seo": {
+  "title": "Classic Sun Profim — krzesło konferencyjne | DB Meble",
+  "meta": "Krzesło konferencyjne Classic Sun Profim: oparcie z siatki lub tkaniny, siedzisko z pianką 35 kg/m³, stelaż na nogach lub płozie, sztaplowane po 5 sztuk."
+ },
+ "pokrycie_galerii": {
+  "na_karcie": 13,
+  "u_producenta": "main_photo/wariant (API 500 dla pelnej galerii)",
+  "roznica": null
+ },
+ "warstwa2_wzornik": {
+  "render": false,
+  "grupy_cenowe": [
+   {
+    "grupa": 0,
+    "etykieta": "grupa 0 — podstawowa",
+    "tkaniny": [
+     {
+      "nazwa": "Alba",
+      "swatche": [
+       {
+        "kod": "3005",
+        "plik": "profim-tk-alba-01.webp"
+       },
+       {
+        "kod": "6005",
+        "plik": "profim-tk-alba-02.webp"
+       },
+       {
+        "kod": "6026",
+        "plik": "profim-tk-alba-03.webp"
+       },
+       {
+        "kod": "6031",
+        "plik": "profim-tk-alba-04.webp"
+       },
+       {
+        "kod": "7026",
+        "plik": "profim-tk-alba-05.webp"
+       },
+       {
+        "kod": "8003",
+        "plik": "profim-tk-alba-06.webp"
+       },
+       {
+        "kod": "8010",
+        "plik": "profim-tk-alba-07.webp"
+       },
+       {
+        "kod": "8078",
+        "plik": "profim-tk-alba-08.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Evo",
+      "swatche": [
+       {
+        "kod": "EV1",
+        "plik": "profim-tk-evo-01.webp",
+        "hi": "textures/hi-evo-EV1.webp"
+       },
+       {
+        "kod": "EV14",
+        "plik": "profim-tk-evo-02.webp",
+        "hi": "textures/hi-evo-EV14.webp"
+       },
+       {
+        "kod": "EV11",
+        "plik": "profim-tk-evo-03.webp",
+        "hi": "textures/hi-evo-EV11.webp"
+       },
+       {
+        "kod": "EV25",
+        "plik": "profim-tk-evo-04.webp",
+        "hi": "textures/hi-evo-EV25.webp"
+       },
+       {
+        "kod": "EV10",
+        "plik": "profim-tk-evo-05.webp"
+       },
+       {
+        "kod": "EV2",
+        "plik": "profim-tk-evo-06.webp"
+       },
+       {
+        "kod": "EV24",
+        "plik": "profim-tk-evo-07.webp"
+       },
+       {
+        "kod": "EV5",
+        "plik": "profim-tk-evo-08.webp",
+        "hi": "textures/hi-evo-EV5.webp"
+       }
+      ],
+      "duza": "profim-tk-evo-duza.webp"
+     },
+     {
+      "nazwa": "Next",
+      "swatche": [
+       {
+        "kod": "NX10",
+        "plik": "profim-tk-next-01.webp"
+       },
+       {
+        "kod": "NX12",
+        "plik": "profim-tk-next-02.webp"
+       },
+       {
+        "kod": "NX14",
+        "plik": "profim-tk-next-03.webp"
+       },
+       {
+        "kod": "NX16",
+        "plik": "profim-tk-next-04.webp"
+       },
+       {
+        "kod": "NX15",
+        "plik": "profim-tk-next-05.webp"
+       },
+       {
+        "kod": "NX11",
+        "plik": "profim-tk-next-06.webp"
+       },
+       {
+        "kod": "NX1",
+        "plik": "profim-tk-next-07.webp"
+       },
+       {
+        "kod": "NX7",
+        "plik": "profim-tk-next-08.webp"
+       }
+      ],
+      "duza": "profim-tk-next-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Alba",
+     "Evo",
+     "Next"
+    ]
+   },
+   {
+    "grupa": 1,
+    "etykieta": "grupa 1",
+    "tkaniny": [
+     {
+      "nazwa": "Cura Loop",
+      "swatche": [
+       {
+        "kod": "Cura-60999",
+        "plik": "profim-tk-cura-01.webp",
+        "hi": "textures/hi-cura-loop-Cura60999.webp"
+       },
+       {
+        "kod": "Cura-60109",
+        "plik": "profim-tk-cura-02.webp"
+       },
+       {
+        "kod": "Cura-60110",
+        "plik": "profim-tk-cura-03.webp",
+        "hi": "textures/hi-cura-loop-Cura60110.webp"
+       },
+       {
+        "kod": "Cura-61168",
+        "plik": "profim-tk-cura-04.webp",
+        "hi": "textures/hi-cura-loop-Cura61168.webp"
+       },
+       {
+        "kod": "Cura-66165",
+        "plik": "profim-tk-cura-05.webp"
+       },
+       {
+        "kod": "Cura-66170",
+        "plik": "profim-tk-cura-06.webp",
+        "hi": "textures/hi-cura-loop-Cura66170.webp"
+       },
+       {
+        "kod": "Cura-66167",
+        "plik": "profim-tk-cura-07.webp",
+        "hi": "textures/hi-cura-loop-Cura66167.webp"
+       },
+       {
+        "kod": "Cura-68182",
+        "plik": "profim-tk-cura-08.webp",
+        "hi": "textures/hi-cura-loop-Cura68182.webp"
+       },
+       {
+        "kod": "Cura-68186",
+        "plik": "profim-tk-cura-09.webp",
+        "hi": "textures/hi-cura-loop-Cura68186.webp"
+       },
+       {
+        "kod": "Cura-62083",
+        "plik": "profim-tk-cura-10.webp",
+        "hi": "textures/hi-cura-loop-Cura62083.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Medley",
+      "swatche": [
+       {
+        "kod": "60003_ME14",
+        "plik": "profim-tk-medley-01.webp"
+       },
+       {
+        "kod": "60999_ME16",
+        "plik": "profim-tk-medley-02.webp"
+       },
+       {
+        "kod": "67006_ME9",
+        "plik": "profim-tk-medley-03.webp"
+       },
+       {
+        "kod": "66007_ME10",
+        "plik": "profim-tk-medley-04.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Sprint",
+      "swatche": [
+       {
+        "kod": "PS030",
+        "plik": "profim-tk-sprint-01.webp",
+        "hi": "textures/hi-sprint-PS030.webp"
+       },
+       {
+        "kod": "PS004",
+        "plik": "profim-tk-sprint-02.webp",
+        "hi": "textures/hi-sprint-PS004.webp"
+       },
+       {
+        "kod": "PS039",
+        "plik": "profim-tk-sprint-03.webp",
+        "hi": "textures/hi-sprint-PS039.webp"
+       },
+       {
+        "kod": "PS040",
+        "plik": "profim-tk-sprint-04.webp",
+        "hi": "textures/hi-sprint-PS040.webp"
+       },
+       {
+        "kod": "PS041",
+        "plik": "profim-tk-sprint-05.webp"
+       },
+       {
+        "kod": "PS033",
+        "plik": "profim-tk-sprint-06.webp"
+       },
+       {
+        "kod": "PS028",
+        "plik": "profim-tk-sprint-07.webp"
+       },
+       {
+        "kod": "07PS010",
+        "plik": "profim-tk-sprint-08.webp",
+        "hi": "textures/hi-sprint-07PS010.webp"
+       }
+      ],
+      "duza": "profim-tk-sprint-duza.webp"
+     },
+     {
+      "nazwa": "Valencia",
+      "swatche": [
+       {
+        "kod": "107-4045",
+        "plik": "profim-tk-valencia-01.webp",
+        "hi": "textures/hi-valencia-1074045.webp"
+       },
+       {
+        "kod": "107-4003",
+        "plik": "profim-tk-valencia-02.webp",
+        "hi": "textures/hi-valencia-1074003.webp"
+       },
+       {
+        "kod": "107-9035",
+        "plik": "profim-tk-valencia-03.webp",
+        "hi": "textures/hi-valencia-1079035.webp"
+       },
+       {
+        "kod": "107-4042",
+        "plik": "profim-tk-valencia-04.webp"
+       },
+       {
+        "kod": "107-2116",
+        "plik": "profim-tk-valencia-05.webp"
+       },
+       {
+        "kod": "107-0002",
+        "plik": "profim-tk-valencia-06.webp"
+       },
+       {
+        "kod": "107-2107",
+        "plik": "profim-tk-valencia-07.webp"
+       },
+       {
+        "kod": "107-0034",
+        "plik": "profim-tk-valencia-08.webp",
+        "hi": "textures/hi-valencia-1070034.webp"
+       }
+      ],
+      "duza": "profim-tk-valencia-duza.webp"
+     },
+     {
+      "nazwa": "Xtreme",
+      "swatche": [
+       {
+        "kod": "YS009",
+        "plik": "profim-tk-xtreme-01.webp"
+       },
+       {
+        "kod": "YS145",
+        "plik": "profim-tk-xtreme-02.webp"
+       },
+       {
+        "kod": "YS081",
+        "plik": "profim-tk-xtreme-03.webp"
+       },
+       {
+        "kod": "YS094",
+        "plik": "profim-tk-xtreme-04.webp"
+       },
+       {
+        "kod": "YS026",
+        "plik": "profim-tk-xtreme-05.webp"
+       },
+       {
+        "kod": "YS047",
+        "plik": "profim-tk-xtreme-06.webp"
+       },
+       {
+        "kod": "YS096",
+        "plik": "profim-tk-xtreme-07.webp"
+       },
+       {
+        "kod": "YS136",
+        "plik": "profim-tk-xtreme-08.webp"
+       },
+       {
+        "kod": "YS079",
+        "plik": "profim-tk-xtreme-09.webp"
+       }
+      ],
+      "duza": "profim-tk-xtreme-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Cura Loop",
+     "Medley",
+     "Sprint",
+     "Valencia",
+     "Xtreme"
+    ]
+   },
+   {
+    "grupa": 2,
+    "etykieta": "grupa 2",
+    "tkaniny": [
+     {
+      "nazwa": "Select",
+      "swatche": [
+       {
+        "kod": "Select_60999",
+        "plik": "profim-tk-select-01.webp"
+       },
+       {
+        "kod": "Select_60051",
+        "plik": "profim-tk-select-02.webp"
+       },
+       {
+        "kod": "Select_60134",
+        "plik": "profim-tk-select-03.webp"
+       },
+       {
+        "kod": "Select_60003",
+        "plik": "profim-tk-select-04.webp"
+       },
+       {
+        "kod": "Select_60139",
+        "plik": "profim-tk-select-05.webp"
+       },
+       {
+        "kod": "Select_66194",
+        "plik": "profim-tk-select-06.webp"
+       },
+       {
+        "kod": "Select_66071",
+        "plik": "profim-tk-select-07.webp"
+       },
+       {
+        "kod": "Select_67097",
+        "plik": "profim-tk-select-08.webp"
+       },
+       {
+        "kod": "Select_67098",
+        "plik": "profim-tk-select-09.webp"
+       },
+       {
+        "kod": "Select_68209",
+        "plik": "profim-tk-select-10.webp"
+       },
+       {
+        "kod": "Select_68210",
+        "plik": "profim-tk-select-11.webp"
+       },
+       {
+        "kod": "Select_60132",
+        "plik": "profim-tk-select-12.webp"
+       },
+       {
+        "kod": "Select_61186",
+        "plik": "profim-tk-select-13.webp"
+       },
+       {
+        "kod": "Select_65117",
+        "plik": "profim-tk-select-14.webp"
+       },
+       {
+        "kod": "Select_61184",
+        "plik": "profim-tk-select-15.webp"
+       },
+       {
+        "kod": "Select_62097",
+        "plik": "profim-tk-select-16.webp"
+       }
+      ],
+      "duza": "profim-tk-select-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Select"
+    ]
+   },
+   {
+    "grupa": 3,
+    "etykieta": "grupa 3",
+    "tkaniny": [
+     {
+      "nazwa": "Oceanic",
+      "swatche": [
+       {
+        "kod": "OOC01-Flotsam",
+        "plik": "profim-tk-oceanic-01.webp"
+       },
+       {
+        "kod": "OOC08-Bay",
+        "plik": "profim-tk-oceanic-02.webp"
+       },
+       {
+        "kod": "OOC14-Riptide",
+        "plik": "profim-tk-oceanic-03.webp"
+       },
+       {
+        "kod": "OOC13-Paddle",
+        "plik": "profim-tk-oceanic-04.webp"
+       },
+       {
+        "kod": "OOC06-Atoll",
+        "plik": "profim-tk-oceanic-05.webp"
+       },
+       {
+        "kod": "OOC11-Neptune",
+        "plik": "profim-tk-oceanic-06.webp"
+       },
+       {
+        "kod": "OOC04-Sea",
+        "plik": "profim-tk-oceanic-07.webp"
+       },
+       {
+        "kod": "OOC12-Aquatic",
+        "plik": "profim-tk-oceanic-08.webp"
+       },
+       {
+        "kod": "OOC16-Seafarer",
+        "plik": "profim-tk-oceanic-09.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Step",
+      "swatche": [
+       {
+        "kod": "60091",
+        "plik": "profim-tk-step-01.webp",
+        "hi": "textures/hi-step-60091.webp"
+       },
+       {
+        "kod": "60999_ST16",
+        "plik": "profim-tk-step-02.webp",
+        "hi": "textures/hi-step-60999ST16.webp"
+       },
+       {
+        "kod": "62057",
+        "plik": "profim-tk-step-03.webp"
+       },
+       {
+        "kod": "67004",
+        "plik": "profim-tk-step-04.webp",
+        "hi": "textures/hi-step-67004.webp"
+       },
+       {
+        "kod": "66152",
+        "plik": "profim-tk-step-05.webp"
+       },
+       {
+        "kod": "68161",
+        "plik": "profim-tk-step-06.webp"
+       },
+       {
+        "kod": "60090",
+        "plik": "profim-tk-step-07.webp",
+        "hi": "textures/hi-step-60090.webp"
+       },
+       {
+        "kod": "63075",
+        "plik": "profim-tk-step-08.webp"
+       }
+      ],
+      "duza": "profim-tk-step-duza.webp"
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS08",
+        "plik": "profim-tk-synergy-01.webp",
+        "hi": "textures/hi-synergy-LDS08.webp"
+       },
+       {
+        "kod": "LDS16",
+        "plik": "profim-tk-synergy-02.webp"
+       },
+       {
+        "kod": "LDS17_SY15",
+        "plik": "profim-tk-synergy-03.webp",
+        "hi": "textures/hi-synergy-LDS17SY15.webp"
+       },
+       {
+        "kod": "LDS62",
+        "plik": "profim-tk-synergy-04.webp"
+       },
+       {
+        "kod": "LDS56",
+        "plik": "profim-tk-synergy-05.webp",
+        "hi": "textures/hi-synergy-LDS56.webp"
+       },
+       {
+        "kod": "LDS49",
+        "plik": "profim-tk-synergy-06.webp",
+        "hi": "textures/hi-synergy-LDS49.webp"
+       },
+       {
+        "kod": "LDS74",
+        "plik": "profim-tk-synergy-07.webp"
+       },
+       {
+        "kod": "LDS73_SY3",
+        "plik": "profim-tk-synergy-08.webp",
+        "hi": "textures/hi-synergy-LDS73SY3.webp"
+       }
+      ],
+      "duza": "profim-tk-synergy-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Oceanic",
+     "Step",
+     "Synergy"
+    ]
+   }
+  ],
+  "extended_info": "Tkaniny Extended (Tonal, Steelcut 3, Steelcut Trio 3) wydłużają termin o ok. 2 tygodnie — bez dopłaty.",
+  "osie": [
+   {
+    "typ": "stelaz",
+    "nazwa": "Kolor bazy / stelaża",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "MetallicPro",
+      "probki": [
+       {
+        "kod": "MetallicPro",
+        "nazwa": "MetallicPro",
+        "hex": "#9ba0a4",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Czarny",
+      "probki": [
+       {
+        "kod": "RAL 9005",
+        "nazwa": "Czarny",
+        "hex": "#0a0a0d",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Biały",
+      "probki": [
+       {
+        "kod": "RAL 9016",
+        "nazwa": "Biały",
+        "hex": "#f1f1ea",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Ciemnozielony",
+      "probki": [
+       {
+        "kod": "RAL 6004",
+        "nazwa": "Ciemnozielony",
+        "hex": "#1b3630",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Granatowy",
+      "probki": [
+       {
+        "kod": "RAL 5003",
+        "nazwa": "Granatowy",
+        "hex": "#1f3251",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Burgund",
+      "probki": [
+       {
+        "kod": "RAL 3005",
+        "nazwa": "Burgund",
+        "hex": "#4a171f",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Salvia/Zielony",
+      "probki": [
+       {
+        "kod": "RAL 6021",
+        "nazwa": "Salvia/Zielony",
+        "hex": "#89a06f",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Niebieski",
+      "probki": [
+       {
+        "kod": "RAL 5014",
+        "nazwa": "Niebieski",
+        "hex": "#667fa0",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Terakota",
+      "probki": [
+       {
+        "kod": "RAL 3012",
+        "nazwa": "Terakota",
+        "hex": "#c48a6e",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Jasnoszary",
+      "probki": [
+       {
+        "kod": "Jasnoszary",
+        "nazwa": "Jasnoszary",
+        "hex": "#c2c2be",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Szary",
+      "probki": [
+       {
+        "kod": "Szary",
+        "nazwa": "Szary",
+        "hex": "#7f7f7c",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Chrom",
+      "probki": [
+       {
+        "kod": "Chrom",
+        "nazwa": "Chrom",
+        "hex": "#8a8a8a",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
