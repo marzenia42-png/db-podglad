@@ -1,0 +1,75 @@
+/* product-list.css — katalog filtrowalny (P1/P3/P5/P8). Uzywa zmiennych strony (--ink/--gold/--cream/--line/--serif/--sans). */
+#katalog { max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px) 100px; }
+/* FILTRY — jawne kolory per motyw (NIE var(--ink)/var(--cream): shell stron kategorii/hubow ma je odwrocone -> czarny blok w jasnym) */
+.kl-filters { position: sticky; top: 0; z-index: 5; padding: 18px 0 14px; background: #17151A; border-bottom: 1px solid rgba(200,169,106,.20); }
+html[data-theme="light"] .kl-filters { background: #FAF7F0; border-bottom-color: rgba(26,23,20,.12); }
+.kl-row { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; flex-wrap: wrap; }
+.kl-lab { font: 600 11px/1 var(--sans, sans-serif); letter-spacing: .14em; text-transform: uppercase; color: var(--gold, #C8A96A); min-width: 76px; opacity: .85; }
+.kl-chips { display: flex; gap: 8px; flex-wrap: wrap; flex: 1; }
+.kl-chip { font: 500 13px/1 var(--sans, sans-serif); padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(200,169,106,.30); background: none; color: #F2E9D8; cursor: pointer; transition: .15s; }
+html[data-theme="light"] .kl-chip { color: #2A2622; border-color: rgba(26,23,20,.22); }
+.kl-chip:hover { border-color: var(--gold, #C8A96A); }
+.kl-chip.active { background: var(--gold, #C8A96A); color: var(--ink, #1A1714); border-color: var(--gold, #C8A96A); font-weight: 700; }
+.kl-n { opacity: .6; font-size: 11px; margin-left: 3px; }
+.kl-chip.active .kl-n { opacity: .85; }
+.kl-search { flex: 1; min-width: 220px; font: 400 15px var(--sans, sans-serif); padding: 11px 16px; border-radius: 10px; border: 1px solid rgba(200,169,106,.30); background: rgba(255,255,255,.06); color: #F5EEE0; }
+.kl-search::placeholder { color: rgba(245,238,224,.5); }
+.kl-search:focus { outline: none; border-color: var(--gold, #C8A96A); }
+/* widoczny przycisk czyszczenia (× dziedziczy kolor tekstu -> widac w obu motywach) */
+.kl-search::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; height: 15px; width: 15px; cursor: pointer; background: currentColor; opacity: .55; -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 6l12 12M18 6L6 18' stroke='black' stroke-width='2.6' stroke-linecap='round'/></svg>") center/contain no-repeat; mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 6l12 12M18 6L6 18' stroke='black' stroke-width='2.6' stroke-linecap='round'/></svg>") center/contain no-repeat; }
+.kl-search::-webkit-search-cancel-button:hover { opacity: 1; }
+html[data-theme="light"] .kl-search { background: #FFFFFF; color: #1A1A1E; border-color: rgba(26,23,20,.22); }
+html[data-theme="light"] .kl-search::placeholder { color: rgba(26,23,20,.45); }
+/* FAZA 5.1 — filtr AKORDEON (zwinięty domyślnie, klik rozwija; mobile-first, nie zasłania strony) */
+.kl-filters { display: flex; flex-direction: column; gap: 10px; }
+.kl-acc-wrap { display: flex; flex-direction: column; gap: 8px; }
+.kl-acc { border: 1px solid var(--line, rgba(200,169,106,.22)); border-radius: 10px; overflow: hidden; }
+.kl-acc > summary { list-style: none; cursor: pointer; padding: 11px 14px; font: 600 12px/1 var(--sans, sans-serif); letter-spacing: .1em; text-transform: uppercase; color: var(--gold, #C8A96A); display: flex; align-items: center; gap: 8px; user-select: none; }
+.kl-acc > summary::-webkit-details-marker { display: none; }
+.kl-acc > summary::after { content: "▾"; margin-left: auto; font-size: 11px; opacity: .7; transition: transform .2s ease; }
+.kl-acc[open] > summary::after { transform: rotate(180deg); }
+.kl-acc[open] > summary { border-bottom: 1px solid var(--line, rgba(200,169,106,.18)); }
+.kl-acc .kl-chips { padding: 12px 14px; }
+.kl-acc-dot { color: var(--gold, #C8A96A); font-size: 9px; }
+.kl-clear { align-self: flex-start; background: none; border: none; color: var(--gold, #C8A96A); font: 500 13px var(--sans, sans-serif); cursor: pointer; padding: 2px 0; opacity: .85; }
+.kl-clear:hover { opacity: 1; text-decoration: underline; }
+@media (min-width: 720px) { .kl-acc-wrap { flex-direction: row; align-items: flex-start; } .kl-acc { flex: 1; } .kl-acc[open] { flex: 1 1 100%; } }
+.kl-count { font: 500 13px var(--sans, sans-serif); color: var(--gold, #C8A96A); letter-spacing: .04em; padding: 18px 0 14px; }
+.kl-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(248px, 1fr)); }
+.kl-card { display: flex; flex-direction: column; border: 1px solid var(--line, rgba(200,169,106,.18)); border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; background: rgba(255,255,255,.02); transition: .2s; }
+.kl-card:hover { border-color: var(--gold, #C8A96A); transform: translateY(-3px); }
+/* kafle (korekta 3 pkt 9): 4:3, object-fit cover, tlo JASNE w kazdym motywie (zero ciemnego tla pod zdjeciem) */
+.kl-thumb { aspect-ratio: 4/3; background: #F2EEE6; display: block; overflow: hidden; padding: 0; box-sizing: border-box; }
+.kl-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* KADR (T2 10.09) — 2 klasy kadru na kontenerze .kl-thumb. Domyslnie cover (bezpieczny fallback dla stron spoza _build_mirror). */
+/* PRODUKT = packshot: mebel w CALOSCI (contain + padding, nigdy obciety). Override nad domyslnym cover (ta sama specyficznosc, pozniejsza regula). */
+.kadr-produkt img { object-fit: contain; mix-blend-mode: multiply; }
+.kadr-produkt { padding: 10px; }
+/* STREFY (ZAD4 09.11): /przestrzenie/ mają inline .kl-thumb{background:#151519} + .kl-thumb img{object-fit:cover}; spec-3 (dwie klasy) wygrywa, żeby packshoty kategorii renderowały jak na hubie (jasne tło, contain). Listingi już są kadr-produkt → bez zmian. */
+.kl-thumb.kadr-produkt { background: #F2EEE6; }
+.kl-thumb.kadr-produkt img { object-fit: contain; }
+/* SCENA = aranzacja/kontekst: wypelnia kafel (cover). Jawne dla bramki regresji. */
+.kadr-scena img { object-fit: cover; }
+.kl-card { gap: 0; }
+.kl-body { padding: 14px 16px 16px; }
+.kl-body { padding: 14px 16px 16px; }
+.kl-arch { font: 600 10.5px/1 var(--sans, sans-serif); letter-spacing: .08em; text-transform: uppercase; color: var(--gold, #C8A96A); display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 7px; }
+.kl-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; background: var(--gold, #C8A96A); color: var(--ink, #1A1714); font-size: 9.5px; font-weight: 700; letter-spacing: .03em; }
+.kl-title { font: 500 22px var(--serif, serif); margin: 0 0 5px; }
+.kl-desc { font: 400 13px/1.45 var(--sans, sans-serif); opacity: .78; margin: 0 0 8px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.kl-meta { font: 400 12.5px var(--sans, sans-serif); opacity: .6; }
+.kl-empty { opacity: .8; font-style: italic; padding: 40px 0; color: #F2E9D8; }
+html[data-theme="light"] .kl-empty { color: #1A1A1E; }
+.kl-empty .kl-clear { display: inline-block; margin-top: 14px; font-style: normal; align-self: auto; }
+@media (max-width: 560px) { .kl-lab { min-width: 100%; } .kl-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; } }
+
+/* HERO WYSPA site-wide (korekta 3 pkt 6): ciemny overlay >=55% + jasny tekst NIEZALEZNIE od data-theme; zero jasnego gradientu w trybie jasnym. Wspoldzielone: huby/kategorie/przestrzenie. */
+.m-hero.m-hero--wyspa{border-radius:16px;background-size:cover;background-position:center;padding:clamp(40px,6vw,84px) clamp(24px,4vw,52px);margin:18px 0 0;max-width:none;position:relative}
+html[data-theme=light] .m-hero--wyspa,.m-hero--wyspa{color:#ECE3D2}
+.m-hero--wyspa .m-eyebrow{color:var(--gold,#C9A24B)}
+.m-hero--wyspa h1{color:#F4ECDD}
+.m-hero--wyspa p{color:#ECE3D2;opacity:.94}
+
+/* ETYKIETA AI site-wide (korekta 3 pkt 7): lewy dolny rog hero, 15px, bialy 0.8, bez tla, margines 24px */
+.m-hero--wyspa{position:relative}
+.hero-ai{position:absolute;left:24px;bottom:24px;z-index:4;font:400 15px/1 var(--sans,"DM Sans",sans-serif);letter-spacing:.14em;color:rgba(255,255,255,.8);pointer-events:none}

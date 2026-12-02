@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="FORMATKA" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 598.00 434.56">
+<defs><style>.o{fill:#f4f4f2;stroke:#1b1b1b;stroke-width:.9;stroke-linejoin:round}.g{fill:#dfe4e6;stroke:#1b1b1b;stroke-width:.5}.b{fill:#1b1b1b}.l{fill:none;stroke:#1b1b1b;stroke-width:.5;stroke-linecap:round}.d{stroke:#1b1b1b;stroke-width:.35}.f{fill:#1b1b1b}.t{fill:#1b1b1b;font-family:"DM Sans",Arial,sans-serif;font-size:9px}.cap{fill:#1b1b1b;font-family:"DM Sans",Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:.5px}</style></defs>
+<rect class="o" x="46.00" y="20.00" width="224.00" height="374.56" rx="3"/>
+<rect class="g" x="113.20" y="38.73" width="134.40" height="322.12"/>
+<line class="l" x1="180.40" y1="38.73" x2="180.40" y2="360.85"/>
+<line class="l" x1="113.20" y1="151.47" x2="247.60" y2="151.47"/>
+<line class="l" x1="113.20" y1="251.33" x2="247.60" y2="251.33"/>
+<rect class="b" x="46.00" y="20.00" width="62.72" height="374.56"/>
+<rect class="b" x="46.00" y="377.70" width="224.00" height="16.86"/>
+<text x="158.00" y="416.56" class="cap" text-anchor="middle">FRONT</text>
+<line x1="46.00" y1="404.56" x2="270.00" y2="404.56" class="d"/><path class="f" d="M46.00 404.56 l3.20 -3.20 l0 6.40 z"/><path class="f" d="M270.00 404.56 l-3.20 -3.20 l0 6.40 z"/><text x="158.00" y="400.56" class="t" text-anchor="middle">szer. 1400 mm</text>
+<line x1="34.00" y1="20.00" x2="34.00" y2="394.56" class="d"/><path class="f" d="M34.00 20.00 l-3.20 3.20 l6.40 0 z"/><path class="f" d="M34.00 394.56 l-3.20 -3.20 l6.40 0 z"/><text x="29.00" y="207.28" class="t" text-anchor="middle" transform="rotate(-90 29.00 207.28)">wys. 2341 mm</text>
+<rect class="o" x="328.00" y="20.00" width="224.00" height="184.00" rx="2"/>
+<path class="l" d="M417.60 204.00 A 112.00 112.00 0 0 1 518.40 93.60"/>
+<text x="440.00" y="226.00" class="cap" text-anchor="middle">RZUT / PLAN</text>
+<line x1="328.00" y1="214.00" x2="552.00" y2="214.00" class="d"/><path class="f" d="M328.00 214.00 l3.20 -3.20 l0 6.40 z"/><path class="f" d="M552.00 214.00 l-3.20 -3.20 l0 6.40 z"/><text x="440.00" y="210.00" class="t" text-anchor="middle">szer. 1400 mm</text>
+<line x1="564.00" y1="20.00" x2="564.00" y2="204.00" class="d"/><path class="f" d="M564.00 20.00 l-3.20 3.20 l6.40 0 z"/><path class="f" d="M564.00 204.00 l-3.20 -3.20 l6.40 0 z"/><text x="559.00" y="112.00" class="t" text-anchor="middle" transform="rotate(-90 559.00 112.00)">gl. 1150 mm</text>
+</svg>

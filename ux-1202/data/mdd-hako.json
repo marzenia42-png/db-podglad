@@ -1,0 +1,274 @@
+{
+ "schema_version": "1.0",
+ "id": "mdd-hako",
+ "status": "ready",
+ "archetyp": "budka-akustyczna",
+ "producent": "MDD",
+ "kolekcja": "Hako",
+ "opis_nadrzedny": "Hako to jednoosobowa budka akustyczna projektu Dymitra Malcewa — miejsce na rozmowę, wideokonferencję lub skupioną pracę w open space, z potwierdzoną badaniem redukcją hałasu na poziomie 25,7 dB. Aluminiowa rama niesie wielowarstwowe ściany i przeszklony front ze szprosami, który nadaje budce niemal architektoniczny charakter. W środku: oświetlenie LED 40 W (3200 lm, neutralne 4000 K), cichy wentylator, gniazda USB-A i USB-C oraz automatyka, która wyłącza budkę 5 minut po wyjściu użytkownika. Gabaryt 1400 × 1150 × 2341 mm, dostawa w paczkach i montaż na miejscu w około 2 godziny — budkę można też rozłożyć i przenieść razem z biurem.",
+ "opis_krotki": "Budka akustyczna 1-osobowa Hako (MDD, proj. D. Malcew): 25,7 dB, LED, wentylacja, USB-A/C, 13 kolorów ścian. Montaż ~2 h.",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "mdd",
+   "akustyka"
+  ],
+  "nazwa_kategorii": "Akustyka",
+  "podkategoria_slug": "budki",
+  "podkategoria_nazwa": "Budki akustyczne"
+ },
+ "kategorie": [
+  "budki-akustyczne"
+ ],
+ "rodzina": "hako",
+ "termin_realizacji": {
+  "wartosc": "17 dni roboczych. Montaż: dostawa w paczkach (flat-pack), montaż na miejscu ok. 2 godzin; budkę można rozłożyć i złożyć ponownie w innym miejscu.",
+  "verified": true
+ },
+ "warianty": [
+  {
+   "kod": "HK01",
+   "nazwa": "Hako HK01",
+   "klasa": "budka-akustyczna",
+   "domyslny": true,
+   "opis_db": "",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "szer. 1400 × gł. 1150 × wys. 2341 mm",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Konstrukcja modułowa w technologii sandwich (ściany warstwowe dźwiękochłonne). Rama aluminiowa; front przeszklony (szprosy), ściany pełne melaminowane. Inspiracja architekturą industrialną (jap. „hako” = pudełko).",
+     "verified": true
+    },
+    "akustyka": {
+     "wartosc": "Ściany wielowarstwowe (sandwich) dźwiękochłonne + przeszklony front. Poziom pochłaniania dźwięku 25,7 dB (potwierdzony badaniem).",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "423,5 kg",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Oświetlenie: panel LED SLIM 60×60 cm (40 W, 3200 lm, 4000 K).\nWentylacja: cichy wentylator. Oświetlenie i wentylacja włączają się automatycznie i pracują do 5 minut po wyjściu.\nZasilanie: gniazda + USB-A i USB-C (zasilacz zewnętrzny).\nŚciany: konstrukcja wielowarstwowa (izolacja akustyczna).\nDrzwi: lewe/prawe. Opcje: podłoga (brak/z podłogą), mediabox.",
+     "verified": true
+    },
+    "projektant": "Dymitr Malcew"
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-hako/_wymiary/HK01.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "mdd-hako-HK01.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "mdd-hako-aranz-01.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "mdd-hako-aranz-02.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "mdd-hako-aranz-03.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "mdd-hako-int-01.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "mdd-hako-int-02.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "mdd-hako-detal-led.jpg",
+   "wariant": null
+  },
+  {
+   "plik": "mdd-hako-kolor-01.jpg",
+   "wariant": null
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu Hako (PDF)",
+   "plik": "mdd-hako-instrukcja-montazu.pdf",
+   "okladka": "mdd-hako-instrukcja-okladka.jpg"
+  },
+  {
+   "typ": "certyfikat",
+   "nazwa": "Budki akustyczne — zasady użytkowania / BHP (PDF)",
+   "plik": "mdd-akustyka-zasady-bhp.pdf",
+   "okladka": "mdd-akustyka-bhp-okladka.jpg"
+  }
+ ],
+ "meta": {
+  "sprawdzone_dnia": "2026-08-21",
+  "zdjecia_db": 8,
+  "zdjecia_folder": "web/images/ — deep-scan konfiguratora (headless DOM): hero realny loft (acoustic_pods_hako_mdd) + 2 realne instalacje (fot. J.Nowicka, bez identyfikacji klienta) + wnętrza/detal LED+wentylacja/warianty kolorów ścian (abpc, produktowe) + packshot HK01. ODRZUCONE: 525309 'textorial_park' (nazwa showroomu/realizacji w pliku).",
+  "niepublikowane_u_zrodla": "—",
+  "uwaga": "Kwoty wycięte (firewall). Rysunek prezentacyjny. Rodzina Hako: HK01 + Hako Meeting HK021 + XL HK03 (osobne karty).",
+  "deep_scan": "2026-08-21 deep-scan konfiguratora (headless DOM): akustyka 25,7 dB, LED SLIM 40W/3200lm/4000K, cichy wentylator auto 5min, USB-A+C, montaż flat-pack ~2h / 17 dni, paleta 13 ścian M-* + 4 RAL stelaż, 2 PDF (instrukcja+BHP)."
+ },
+ "faq": [
+  {
+   "pytanie": "Jak skuteczna akustycznie jest budka Hako?",
+   "odpowiedz": "Redukcja hałasu wynosi 25,7 dB i jest potwierdzona badaniem — rozmowa w środku nie zakłóca pracy biura, a biuro nie przeszkadza rozmowie.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Co jest w wyposażeniu?",
+   "odpowiedz": "Oświetlenie LED SLIM 60×60 (40 W, 3200 lm, 4000 K), cichy wentylator, gniazda USB-A i USB-C oraz automatyka wyłączająca budkę 5 minut po wyjściu — oszczędza energię bez pamiętania o wyłączniku.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jak wygląda montaż i dostawa?",
+   "odpowiedz": "Budka przyjeżdża w paczkach (flat-pack), montaż na miejscu zajmuje około 2 godzin, a termin realizacji to 17 dni roboczych. Konstrukcję można rozłożyć i zmontować ponownie przy przeprowadzce biura.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie kolory mam do wyboru?",
+   "odpowiedz": "13 kolorów ścian — od szarości i czerni po musztardę, rdzę i oliwkę — oraz 4 kolory stelaża RAL (7043, 7044, 9005, 9006).",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie są wymiary i waga?",
+   "odpowiedz": "1400 × 1150 × 2341 mm przy wadze 423,5 kg. Przed zamówieniem warto sprawdzić wysokość pomieszczenia i nośność stropu w starszych budynkach.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie opcje konfiguracji są dostępne?",
+   "odpowiedz": "Drzwi lewe lub prawe, podłoga oraz mediabox — dobierane przy zamówieniu.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czym Hako różni się od budki Coda?",
+   "odpowiedz": "Hako ma potwierdzoną klasę akustyczną (25,7 dB), gniazda USB w standardzie i konstrukcję flat-pack do samodzielnego przeniesienia; Coda to linia o innej stylistyce, z panelem sterowania i lampką zajętości. Pomagamy dobrać właściwą do potrzeb biura.",
+   "poziom": "produkt",
+   "faqpage": true
+  }
+ ],
+ "warstwa2_wzornik": {
+  "osie": [
+   {
+    "nazwa": "Ściany (wewn./zewn.) — melamina",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "M-60003",
+      "nazwa": "Jasny szary",
+      "hex": "#C9CACB"
+     },
+     {
+      "kod": "M-60999",
+      "nazwa": "Czarny",
+      "hex": "#1E1E20"
+     },
+     {
+      "kod": "M-61189",
+      "nazwa": "Beżowy",
+      "hex": "#D8CDB8"
+     },
+     {
+      "kod": "M-62002",
+      "nazwa": "Żółty",
+      "hex": "#E8C33A"
+     },
+     {
+      "kod": "M-62054",
+      "nazwa": "Musztardowy",
+      "hex": "#C99A2E"
+     },
+     {
+      "kod": "M-63017",
+      "nazwa": "Rdzawy",
+      "hex": "#A0522D"
+     },
+     {
+      "kod": "M-63064",
+      "nazwa": "Różowy",
+      "hex": "#D89AA6"
+     },
+     {
+      "kod": "M-64019",
+      "nazwa": "Czerwony",
+      "hex": "#A83232"
+     },
+     {
+      "kod": "M-65011",
+      "nazwa": "Szaro-fioletowy",
+      "hex": "#8E8794"
+     },
+     {
+      "kod": "M-66008",
+      "nazwa": "Szary",
+      "hex": "#8A8D8F"
+     },
+     {
+      "kod": "M-66010",
+      "nazwa": "Niebieski",
+      "hex": "#37567E"
+     },
+     {
+      "kod": "M-67006",
+      "nazwa": "Jasnoniebieski",
+      "hex": "#9DB4C8"
+     },
+     {
+      "kod": "M-68005",
+      "nazwa": "Ciemna oliwka",
+      "hex": "#4A5138"
+     }
+    ]
+   },
+   {
+    "nazwa": "Kolor stelaża (RAL)",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "RAL 7043",
+      "nazwa": "Antracyt półmat",
+      "hex": "#4B4E52"
+     },
+     {
+      "kod": "RAL 7044",
+      "nazwa": "Jasny szary",
+      "hex": "#B7B3AB"
+     },
+     {
+      "kod": "RAL 9005",
+      "nazwa": "Czarny",
+      "hex": "#0E0E10"
+     },
+     {
+      "kod": "RAL 9006",
+      "nazwa": "Aluminium",
+      "hex": "#A5A8AB"
+     }
+    ]
+   }
+  ]
+ }
+}
