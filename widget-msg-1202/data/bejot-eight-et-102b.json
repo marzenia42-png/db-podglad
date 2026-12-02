@@ -1,0 +1,2096 @@
+{
+ "schema_version": "1.0",
+ "id": "bejot-eight-et-102b",
+ "status": "ready",
+ "archetyp": "krzeslo-obrotowe",
+ "producent": "Bejot",
+ "kolekcja": "Eight",
+ "rodzina": "eight",
+ "projektant": {
+  "wartosc": "Wojciech Wołczyk + Bejot Development Team",
+  "verified": true
+ },
+ "opis_nadrzedny": "Bejot Eight ET 102B to fotel obrotowy do codziennej pracy przy biurku, zbudowany wokół jednej idei: ciało w ciągu dnia zmienia pozycję wiele razy i fotel ma za tym nadążać, a nie z tym walczyć. Stąd elastyczna rama oparcia, która odchyla się o dodatkowe 7 stopni niezależnie od mechanizmu i pozwala na lekką rotację boczną. Kiedy sięgasz po dokument z boku albo odwracasz się do rozmówcy, oparcie idzie za plecami, zamiast zostawać z tyłu.\n\nPodparcie lędźwiowe działa na dwóch poziomach. Po pierwsze, ma regulację wysokości w zakresie 60 mm, więc da się je ustawić dokładnie tam, gdzie kręgosłup potrzebuje wsparcia. Po drugie, sam panel jest adaptacyjny: ugina się i przesuwa razem z ruchem użytkownika, dzięki czemu nacisk na odcinek lędźwiowy rozkłada się równomiernie także wtedy, gdy siedzisz nie do końca „podręcznikowo\".\n\nStandardem jest samoważący mechanizm synchro B+X. Siła oporu oparcia dopasowuje się automatycznie do wagi osoby siedzącej, więc fotel nie wymaga ręcznego regulowania sprężyny przy zmianie użytkownika. Oparcie odchyla się o 20 stopni, siedzisko o 5, a głębokość siedziska reguluje się w zakresie 58 mm. Dla osób, które wolą blokować oparcie w wybranej pozycji, dostępny jest opcjonalny mechanizm fast-synchro FS+X z blokadą w czterech pozycjach.\n\nOparcie wykonano z czarnej siatki (55% poliester, 45% polielastomer). Siatka przepuszcza powietrze, ogranicza gromadzenie się ciepła i wilgoci, a jej elastyczna struktura dopasowuje się do pleców bez usztywniania sylwetki. Siedzisko jest tapicerowane w tkaninach ze wzornika Bejot, w pięciu grupach cenowych: od trwałych poliestrowych Bond i Calm, przez melanżową Alaskę i welurowego Charlesa, po wełniane Ally, Blazer, Remix czy Steelcut Trio.\n\nPodłokietniki 4D P88B należą do standardu: regulacja wysokości w zakresie 80 mm, a miękka nakładka PU przesuwa się przód-tył (40 mm), na szerokość (23 mm) i obraca o plus/minus 34 stopnie. Podstawa w standardzie to czarny krzyżak z nylonu wzmocnionego włóknem szklanym o średnicy 700 mm; opcjonalnie aluminium polerowane lub malowane proszkowo w kolorach wzornika. Kółka twarde na miękkie podłoża są standardem, miękkie na twarde podłoża, wersje z hamulcem oraz stopki to opcje.\n\nET 102B jest wersją bez zagłówka. Zagłówek z regulacją wysokości i kąta można domówić także po zakupie i zamontować samodzielnie, co daje elastyczność przy wyposażaniu biura etapami. Fotel powstał w polskiej fabryce Bejot w Manieczkach według projektu Wojciecha Wołczyka i zespołu rozwojowego producenta.",
+ "opis_krotki": "Fotel obrotowy Bejot Eight bez zagłówka: elastyczne oparcie z siatki, adaptacyjne podparcie lędźwiowe z regulacją 60 mm, samoważący mechanizm synchro i podłokietniki 4D w standardzie.",
+ "seo": {
+  "title": "Bejot Eight ET 102B – fotel obrotowy, aktywne siedzenie",
+  "meta": "Fotel obrotowy Bejot Eight ET 102B: elastyczne oparcie z siatki, adaptacyjne podparcie lędźwiowe, synchro samoważące, podłokietniki 4D. DB Concept Space."
+ },
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "bejot",
+   "krzesla-obrotowe"
+  ],
+  "nazwa_kategorii": "Krzesła obrotowe",
+  "podkategoria_slug": "pracownicze",
+  "podkategoria_nazwa": "Fotele obrotowe"
+ },
+ "kategorie": [
+  "krzesla-obrotowe"
+ ],
+ "termin_realizacji": {
+  "orientacyjny_dni_rob": "15–20",
+  "extended_dodatkowo": "Studio Design = wydłużony termin",
+  "zobowiazujacy": false
+ },
+ "warianty": [
+  {
+   "kod": "ET 102B",
+   "nazwa": "Eight ET 102B",
+   "klasa": "krzeslo-obrotowe",
+   "wyroznik": "Bez zagłówka (zagłówek jako opcja)",
+   "wycena_label": "Bejot Eight ET 102B",
+   "domyslny": true,
+   "opis_db": "Bejot Eight ET 102B to fotel obrotowy do codziennej pracy przy biurku, zbudowany wokół jednej idei: ciało w ciągu dnia zmienia pozycję wiele razy i fotel ma za tym nadążać, a nie z tym walczyć. Stąd elastyczna rama oparcia, która odchyla się o dodatkowe 7 stopni niezależnie od mechanizmu i pozwala na lekką rotację boczną. Kiedy sięgasz po dokument z boku albo odwracasz się do rozmówcy, oparcie idzie za plecami, zamiast zostawać z tyłu.\n\nPodparcie lędźwiowe działa na dwóch poziomach. Po pierwsze, ma regulację wysokości w zakresie 60 mm, więc da się je ustawić dokładnie tam, gdzie kręgosłup potrzebuje wsparcia. Po drugie, sam panel jest adaptacyjny: ugina się i przesuwa razem z ruchem użytkownika, dzięki czemu nacisk na odcinek lędźwiowy rozkłada się równomiernie także wtedy, gdy siedzisz nie do końca „podręcznikowo\".\n\nStandardem jest samoważący mechanizm synchro B+X. Siła oporu oparcia dopasowuje się automatycznie do wagi osoby siedzącej, więc fotel nie wymaga ręcznego regulowania sprężyny przy zmianie użytkownika. Oparcie odchyla się o 20 stopni, siedzisko o 5, a głębokość siedziska reguluje się w zakresie 58 mm. Dla osób, które wolą blokować oparcie w wybranej pozycji, dostępny jest opcjonalny mechanizm fast-synchro FS+X z blokadą w czterech pozycjach.\n\nOparcie wykonano z czarnej siatki (55% poliester, 45% polielastomer). Siatka przepuszcza powietrze, ogranicza gromadzenie się ciepła i wilgoci, a jej elastyczna struktura dopasowuje się do pleców bez usztywniania sylwetki. Siedzisko jest tapicerowane w tkaninach ze wzornika Bejot, w pięciu grupach cenowych: od trwałych poliestrowych Bond i Calm, przez melanżową Alaskę i welurowego Charlesa, po wełniane Ally, Blazer, Remix czy Steelcut Trio.\n\nPodłokietniki 4D P88B należą do standardu: regulacja wysokości w zakresie 80 mm, a miękka nakładka PU przesuwa się przód-tył (40 mm), na szerokość (23 mm) i obraca o plus/minus 34 stopnie. Podstawa w standardzie to czarny krzyżak z nylonu wzmocnionego włóknem szklanym o średnicy 700 mm; opcjonalnie aluminium polerowane lub malowane proszkowo w kolorach wzornika. Kółka twarde na miękkie podłoża są standardem, miękkie na twarde podłoża, wersje z hamulcem oraz stopki to opcje.\n\nET 102B jest wersją bez zagłówka. Zagłówek z regulacją wysokości i kąta można domówić także po zakupie i zamontować samodzielnie, co daje elastyczność przy wyposażaniu biura etapami. Fotel powstał w polskiej fabryce Bejot w Manieczkach według projektu Wojciecha Wołczyka i zespołu rozwojowego producenta.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "Siatka czarna Y08 (55% poliester, 45% polielastomer); rama oparcia z niezależnym odchyłem +7° i rotacją boczną",
+     "verified": true
+    },
+    "mechanizm": {
+     "wartosc": "B+X synchro samoważący (standard): odchył oparcia 20°, siedziska 5°, reg. głęb. siedziska 58 mm. Opcja: FS+X fast-synchro z blokadą w 4 pozycjach (siedzisko 8°)",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "Tapicerowane; tkaniny wg wzornika Bejot, grupy cenowe 1–5 (Studio Design = wydłużony termin)",
+     "verified": true
+    },
+    "podparcie_ledzwiowe": {
+     "wartosc": "Regulacja wysokości 60 mm + adaptacyjny, elastyczny panel przesuwający się z plecami",
+     "verified": true
+    },
+    "podstawa": {
+     "wartosc": "18 nylon czarny wzmocniony włóknem szklanym Ø700 (standard); opcje: 20 aluminium polerowane Ø720, 21 aluminium malowane Ø720, 33 aluminium malowane Ø700 SB",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "P88B 4D (standard): reg. wys. 80 mm; nakładka PU przód-tył 40 mm, szer. 23 mm, obrót ±34°",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "Opcja: regulacja wys. 55 mm + kąt, tapicerowany czarną skórą, do samodzielnego montażu (można domówić po zakupie)",
+     "verified": true
+    },
+    "kolka": {
+     "wartosc": "DEM twarde na miękkie podłoża (standard); opcje: DEMA z hamulcem, DEMD miękkie na twarde podłoża, DEMAD miękkie z hamulcem, OK / OF stopki",
+     "verified": true
+    },
+    "material": {
+     "wartosc": "Wzornik Bejot, grupy cenowe 1–5; oparcie zawsze czarna siatka Y08",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "Wys. siedziska 450–590 mm (A) / 410–550 mm (B wg PN-EN 1335-1); wys. całkowita 1040–1190 mm (C); reg. oparcia 630 mm (D); Ø podstawy 700–720 mm (F); szer. siedziska 520 mm (G); szer. oparcia 435 mm (H); rozstaw podłokietników 460 mm (I); reg. podłokietników 170–250 mm (K); dł. oparcia 590 mm (L); głębokość 690 mm (M); reg. głębokości siedziska 405–460 mm (N)",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "netto 18,5 / brutto 21,5",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": null,
+     "verified": false
+    }
+   },
+   "rysunek_wymiarowy": "bejot/eight/wymiary-eight-102.png",
+   "zdjecia": {
+    "lista": [
+     "bejot/eight/bejot-eight-et102b-2.jpg",
+     "bejot/eight/bejot-eight-et102b-1.jpg",
+     "bejot/eight/bejot-eight-et102b-3.jpg",
+     "bejot/eight/bejot-eight-et102b-4.jpg",
+     "bejot/eight/bejot-eight-et102b-5.jpg",
+     "bejot/eight/bejot-eight-et102b-6.jpg",
+     "bejot/eight/bejot-eight-et102b-7.jpg"
+    ]
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    },
+    "typ_oparcia": {
+     "wartosc": "siatkowe",
+     "verified": true
+    },
+    "zaglowek": {
+     "wartosc": "opcja",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": "4D",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "bejot/eight/bejot-eight-et102b-2.jpg",
+   "wariant": "ET 102B"
+  },
+  {
+   "plik": "bejot/eight/bejot-eight-et102b-1.jpg",
+   "wariant": "ET 102B"
+  },
+  {
+   "plik": "bejot/eight/bejot-eight-et102b-3.jpg",
+   "wariant": "ET 102B"
+  },
+  {
+   "plik": "bejot/eight/bejot-eight-et102b-4.jpg",
+   "wariant": "ET 102B"
+  },
+  {
+   "plik": "bejot/eight/bejot-eight-et102b-5.jpg",
+   "wariant": "ET 102B"
+  },
+  {
+   "plik": "bejot/eight/bejot-eight-et102b-6.jpg",
+   "wariant": "ET 102B"
+  },
+  {
+   "plik": "bejot/eight/bejot-eight-et102b-7.jpg",
+   "wariant": "ET 102B"
+  }
+ ],
+ "cechy_kolekcji": [
+  {
+   "tytul": "Ergonomia",
+   "tekst": "Rama oparcia odchyla się o dodatkowe 7° niezależnie od mechanizmu i pozwala na rotację boczną; adaptacyjny panel lędźwiowy porusza się razem z plecami."
+  },
+  {
+   "tytul": "Konstrukcja",
+   "tekst": "Samoważący mechanizm synchro B+X: odchył oparcia 20°, siedziska 5°, regulacja głębokości siedziska 58 mm; opcja fast-synchro FS+X z blokadą w 4 pozycjach."
+  },
+  {
+   "tytul": "Materiały",
+   "tekst": "Oparcie z czarnej siatki (55% poliester, 45% polielastomer); siedzisko tapicerowane w tkaninach wzornika Bejot, grupy cenowe 1–5."
+  },
+  {
+   "tytul": "Warianty i kody",
+   "tekst": "Podstawa: 18 nylon czarny Ø700 (standard), 20 aluminium polerowane Ø720, 21 aluminium malowane Ø720, 33 aluminium malowane Ø700 SB. Kółka: DEM, DEMA, DEMD, DEMAD; stopki OK, OF."
+  },
+  {
+   "tytul": "Wykończenie",
+   "tekst": "Podłokietniki 4D P88B: wysokość 80 mm, nakładka PU przód-tył 40 mm, szerokość 23 mm, obrót ±34°."
+  },
+  {
+   "tytul": "Zastosowanie",
+   "tekst": "Stanowiska pracy biurowej, hot-deski i biura współdzielone, gdzie z jednego fotela korzysta kilka osób."
+  }
+ ],
+ "materialy": [],
+ "wideo": [],
+ "faqpage": true,
+ "faq": [
+  {
+   "pytanie": "Czym ET 102B różni się od ET 103B?",
+   "odpowiedz": "ET 102B nie ma zagłówka. ET 103B ma go w standardzie. Do ET 102B zagłówek można domówić osobno, także po zakupie, i zamontować samodzielnie.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy trzeba regulować siłę oparcia pod wagę użytkownika?",
+   "odpowiedz": "Nie. Mechanizm B+X jest samoważący: opór oparcia dopasowuje się automatycznie do osoby siedzącej.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy można zablokować oparcie w jednej pozycji?",
+   "odpowiedz": "Tak, w opcjonalnym mechanizmie FS+X, który ma blokadę oparcia w czterech pozycjach.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Na czym polega „aktywne siedzenie\" w Eight?",
+   "odpowiedz": "Rama oparcia odchyla się o dodatkowe 7° niezależnie od mechanizmu i lekko obraca się na boki, a panel lędźwiowy przesuwa się wraz z plecami. Fotel podąża za ruchem, zamiast trzymać ciało w jednej pozycji.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie tkaniny są dostępne na siedzisko?",
+   "odpowiedz": "Tkaniny ze wzornika Bejot w pięciu grupach cenowych, m.in. Bond, Calm, Alaska, Charles, Oceanic, Remix i Steelcut Trio. Oparcie jest zawsze z czarnej siatki.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy fotel nadaje się na twarde podłogi?",
+   "odpowiedz": "Tak, wystarczy wybrać opcjonalne miękkie kółka DEMD (lub DEMAD z hamulcem). W standardzie są kółka twarde na wykładziny.",
+   "faqpage": true
+  }
+ ],
+ "uzupelniajace": [
+  "bejot-eight-et-103b"
+ ],
+ "opis_rodziny": "Eight to nowa kolekcja foteli obrotowych Bejot, zaprojektowana z myślą o aktywnym siedzeniu. Zamiast wymuszać jedną „poprawną\" pozycję, fotel pracuje razem z użytkownikiem: elastyczna rama oparcia podąża za ruchem ciała, a adaptacyjny panel lędźwiowy przesuwa się wraz z plecami. Projekt Wojciecha Wołczyka i zespołu rozwojowego Bejot. Kolekcja obejmuje dwa modele: ET 102B (bez zagłówka) i ET 103B (z regulowanym zagłówkiem). Oba mają w standardzie samoważący mechanizm synchro, siatkowe oparcie i podłokietniki 4D.",
+ "zdjecie_glowne": "bejot/eight/bejot-eight-et102b-2.jpg",
+ "specyfikacja": [
+  {
+   "grupa": "Mechanizm",
+   "opis": "Synchro samoważący - siła sprężyny dopasowuje się automatycznie do ciężaru siedzącego, zakres regulacji odchylenia oparcia 20°, siedziska 5° oraz regulacją głębokości siedziska (zakres 58mm)",
+   "kod": "B+X",
+   "standard": true
+  },
+  {
+   "grupa": "Mechanizm",
+   "opis": "Fast-synchro z blokadą oparcia w 4 położeniach (zakres regulacji odchylenia: oparcia 20°, siedziska 8°), z regulacją głębokości siedziska (zakres 58mm)",
+   "kod": "FS+X",
+   "standard": false
+  },
+  {
+   "grupa": "Dodatkowe regulacje",
+   "opis": "Regulacja wysokości podparcia lędźwiowego (zakres 60 mm)",
+   "kod": "",
+   "standard": true
+  },
+  {
+   "grupa": "Dodatkowe regulacje",
+   "opis": "Adaptacyjny, elastyczny panel podparcia lędźwiowego",
+   "kod": "",
+   "standard": true
+  },
+  {
+   "grupa": "Dodatkowe regulacje",
+   "opis": "Niezależny od mechanizmu wychył ramki oparcia w zakresie +7°",
+   "kod": "",
+   "standard": true
+  },
+  {
+   "grupa": "Oparcie",
+   "opis": "Siatka czarna - 55% poliester, 45% polielastomer",
+   "kod": "Y08",
+   "standard": true
+  },
+  {
+   "grupa": "Podstawa",
+   "opis": "Krzyżak czarny nylon wzmocniony włóknem szklanym Ø700",
+   "kod": "18",
+   "standard": true
+  },
+  {
+   "grupa": "Podstawa",
+   "opis": "Krzyżak aluminium polerowane (efekt chrom) Ø 720",
+   "kod": "20",
+   "standard": false
+  },
+  {
+   "grupa": "Podstawa",
+   "opis": "Krzyżak aluminium malowane proszkowo (kolorystyka wg wzornika Bejot) Ø 720",
+   "kod": "21",
+   "standard": false
+  },
+  {
+   "grupa": "Podstawa",
+   "opis": "Krzyżak aluminium malowane proszkowo (kolorystyka wg wzornika Bejot) Ø700 SB",
+   "kod": "33",
+   "standard": false
+  },
+  {
+   "grupa": "Podłokietniki",
+   "opis": "Podłokietniki 4D regulowane góra-dół (zakres 80 mm) konstrukcja PA czarna, z miękką nakładką PU. Regulacje nakładki: przód-tył (zakres 40mm), na szerokość (zakres 23mm) i rotacja na boki (zakres łączny +/-34°).",
+   "kod": "P88B",
+   "standard": true
+  },
+  {
+   "grupa": "Kółka/ stopki",
+   "opis": "Twarde kółka na miękką powierzchnię Ø 65",
+   "kod": "DEM",
+   "standard": true
+  },
+  {
+   "grupa": "Kółka/ stopki",
+   "opis": "Twarde kółka na miękką powierzchnię Ø 65 z hamulcem",
+   "kod": "DEMA",
+   "standard": false
+  },
+  {
+   "grupa": "Kółka/ stopki",
+   "opis": "Miękkie kółka na twardą powierzchnię Ø 65",
+   "kod": "DEMD",
+   "standard": false
+  },
+  {
+   "grupa": "Kółka/ stopki",
+   "opis": "Miękkie kółka na twardą powierzchnię Ø 65 z hamulcem",
+   "kod": "DEMAD",
+   "standard": false
+  },
+  {
+   "grupa": "Kółka/ stopki",
+   "opis": "Stopki z czarnego tworzywa na miękką powierzchnię",
+   "kod": "OK",
+   "standard": false
+  },
+  {
+   "grupa": "Kółka/ stopki",
+   "opis": "Stopki z czarnego tworzywa na miękką powierzchnię z filcem",
+   "kod": "OF",
+   "standard": false
+  },
+  {
+   "grupa": "Zagłówek do ET 102B - do samodzielnego montażu (możliwość domówienia po zakupie fotela)",
+   "opis": "Regulowany góra-dół (zakres 55mm) i pod kątem/ tapicerowany skórą czarną",
+   "kod": "",
+   "standard": false
+  }
+ ],
+ "cechy_wizualne": [
+  {
+   "obraz": "bejot/eight/cechy/oparcie-pracuje.jpg",
+   "tytul": "Oparcie, które pracuje razem z użytkownikiem",
+   "tekst": "Elastyczna rama oparcia podąża za ruchem pleców i pozwala odchylić się o dodatkowe 7 stopni niezależnie od mechanizmu. Ruchomy przegub daje rotację boczną, więc przy skręcie tułowia oparcie idzie za tobą, zamiast zostawić kręgosłup bez podparcia."
+  },
+  {
+   "obraz": "bejot/eight/cechy/adaptacyjne-podparcie.jpg",
+   "tytul": "Adaptacyjne podparcie lędźwiowe",
+   "tekst": "Panel przesuwa się razem z użytkownikiem i odciąża odcinek lędźwiowy także wtedy, gdy siedzisz mniej podręcznikowo. Regulacja wysokości w zakresie 60 mm pozwala ustawić podparcie tam, gdzie faktycznie go potrzebujesz."
+  },
+  {
+   "obraz": "bejot/eight/cechy/mesh.jpg",
+   "tytul": "Przewiewna siatka na oparciu",
+   "tekst": "Siatka Y08 w składzie 55% poliester i 45% polielastomer przepuszcza powietrze, ograniczając gromadzenie się ciepła i wilgoci przy długiej pracy. Jej elastyczna struktura dopasowuje się do pleców, dając podparcie bez usztywniania sylwetki."
+  },
+  {
+   "obraz": "bejot/eight/cechy/podlokietniki-4d.jpg",
+   "tytul": "Regulowane podłokietniki 4D",
+   "tekst": "Regulacja w czterech osiach: wysokość 80 mm, nakładka przód-tył 40 mm, na szerokość 23 mm i obrót ±34 stopnie. Pozwala ustawić podparcie przedramion tak, żeby barki zostały opuszczone, a nadgarstki w linii klawiatury."
+  },
+  {
+   "obraz": "bejot/eight/cechy/zaglowek.jpg",
+   "tytul": "Regulowany zagłówek",
+   "tekst": "Regulacja wysokości w zakresie 55 mm i pochylenia pod kątem. Stabilnie podpiera głowę i szyję, co ma znaczenie przy rozmowach wideo i pracy z odchylonym oparciem. W ET 103B jest w standardzie, w ET 102B można go domówić także po zakupie."
+  }
+ ],
+ "zastrzezenie_producenta": "Wymiary podane są w [mm] i dotyczą produktów w wersji podstawowej. Podane wymiary mogą ulec zmianie w zależności od wybranych opcji wyposażenia. Bejot zastrzega sobie prawo zmiany wybranych elementów co może w nieznaczny sposób wpływać na wymiary produktu. W przypadku szczególnych wymagań dotyczących wymiarów danego produktu należy potwierdzić powyższe informacje u Producenta. Wymiary i wagi mają charakter orientacyjny i mogą się różnić o 5%. Zawsze spełnione są wymogi normy.",
+ "wymiary_legenda": {
+  "A": "wysokość siedziska gabarytowa",
+  "B": "wg PN-EN 1335-1",
+  "C": "regulacja wysokości fotela",
+  "D": "wysokość oparcia",
+  "E": "wysokość zagłówka",
+  "F": "szerokość gabarytowa / ⌀ krzyżaka",
+  "G": "szerokość siedziska",
+  "H": "szerokość oparcia",
+  "I": "rozstaw podłokietników",
+  "K": "regulacja wysokości podłokietników",
+  "L": "długość oparcia",
+  "M": "głębokość gabarytowa",
+  "N": "regulacja głębokości siedziska"
+ },
+ "pokrycie_galerii": {
+  "na_karcie": 7,
+  "u_producenta": "nie_sprawdzano",
+  "roznica": null,
+  "metoda": "bez scrape (kanon v2.2 §4: na_karcie>=producent dla galerii pelnej, na_karcie=7)"
+ },
+ "h1": "Eight",
+ "warstwa2_wzornik": {
+  "render": true,
+  "verified": true,
+  "grupy_cenowe": [
+   {
+    "grupa": 1,
+    "etykieta": "grupa 1",
+    "tkaniny": [
+     {
+      "nazwa": "Bond",
+      "swatche": [
+       {
+        "kod": "BD708",
+        "plik": "textures/bejot-bond-BD708.webp",
+        "hi": "textures/bejot-bond-BD708.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD048",
+        "plik": "textures/bejot-bond-BD048.webp",
+        "hi": "textures/bejot-bond-BD048.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD021",
+        "plik": "textures/bejot-bond-BD021.webp",
+        "hi": "textures/bejot-bond-BD021.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD032",
+        "plik": "textures/bejot-bond-BD032.webp",
+        "hi": "textures/bejot-bond-BD032.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD105",
+        "plik": "textures/bejot-bond-BD105.webp",
+        "hi": "textures/bejot-bond-BD105.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD078",
+        "plik": "textures/bejot-bond-BD078.webp",
+        "hi": "textures/bejot-bond-BD078.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD023",
+        "plik": "textures/bejot-bond-BD023.webp",
+        "hi": "textures/bejot-bond-BD023.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD033",
+        "plik": "textures/bejot-bond-BD033.webp",
+        "hi": "textures/bejot-bond-BD033.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD606",
+        "plik": "textures/bejot-bond-BD606.webp",
+        "hi": "textures/bejot-bond-BD606.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD003",
+        "plik": "textures/bejot-bond-BD003.webp",
+        "hi": "textures/bejot-bond-BD003.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD071",
+        "plik": "textures/bejot-bond-BD071.webp",
+        "hi": "textures/bejot-bond-BD071.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD006",
+        "plik": "textures/bejot-bond-BD006.webp",
+        "hi": "textures/bejot-bond-BD006.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD011",
+        "plik": "textures/bejot-bond-BD011.webp",
+        "hi": "textures/bejot-bond-BD011.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD404",
+        "plik": "textures/bejot-bond-BD404.webp",
+        "hi": "textures/bejot-bond-BD404.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD012",
+        "plik": "textures/bejot-bond-BD012.webp",
+        "hi": "textures/bejot-bond-BD012.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD005",
+        "plik": "textures/bejot-bond-BD005.webp",
+        "hi": "textures/bejot-bond-BD005.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD008",
+        "plik": "textures/bejot-bond-BD008.webp",
+        "hi": "textures/bejot-bond-BD008.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 2,
+    "etykieta": "grupa 2",
+    "tkaniny": [
+     {
+      "nazwa": "Alaska",
+      "swatche": [
+       {
+        "kod": "AS009",
+        "plik": "textures/bejot-alaska-AS009.webp",
+        "hi": "textures/bejot-alaska-AS009.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS010",
+        "plik": "textures/bejot-alaska-AS010.webp",
+        "hi": "textures/bejot-alaska-AS010.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS004",
+        "plik": "textures/bejot-alaska-AS004.webp",
+        "hi": "textures/bejot-alaska-AS004.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS013",
+        "plik": "textures/bejot-alaska-AS013.webp",
+        "hi": "textures/bejot-alaska-AS013.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS005",
+        "plik": "textures/bejot-alaska-AS005.webp",
+        "hi": "textures/bejot-alaska-AS005.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS011",
+        "plik": "textures/bejot-alaska-AS011.webp",
+        "hi": "textures/bejot-alaska-AS011.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS016",
+        "plik": "textures/bejot-alaska-AS016.webp",
+        "hi": "textures/bejot-alaska-AS016.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS021",
+        "plik": "textures/bejot-alaska-AS021.webp",
+        "hi": "textures/bejot-alaska-AS021.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS022",
+        "plik": "textures/bejot-alaska-AS022.webp",
+        "hi": "textures/bejot-alaska-AS022.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS024",
+        "plik": "textures/bejot-alaska-AS024.webp",
+        "hi": "textures/bejot-alaska-AS024.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS025",
+        "plik": "textures/bejot-alaska-AS025.webp",
+        "hi": "textures/bejot-alaska-AS025.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS026",
+        "plik": "textures/bejot-alaska-AS026.webp",
+        "hi": "textures/bejot-alaska-AS026.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS027",
+        "plik": "textures/bejot-alaska-AS027.webp",
+        "hi": "textures/bejot-alaska-AS027.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS028",
+        "plik": "textures/bejot-alaska-AS028.webp",
+        "hi": "textures/bejot-alaska-AS028.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS029",
+        "plik": "textures/bejot-alaska-AS029.webp",
+        "hi": "textures/bejot-alaska-AS029.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Alpa",
+      "swatche": [
+       {
+        "kod": "AP004",
+        "plik": "textures/bejot-alpa-AP004.webp",
+        "hi": "textures/bejot-alpa-AP004.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP005",
+        "plik": "textures/bejot-alpa-AP005.webp",
+        "hi": "textures/bejot-alpa-AP005.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP006",
+        "plik": "textures/bejot-alpa-AP006.webp",
+        "hi": "textures/bejot-alpa-AP006.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP002",
+        "plik": "textures/bejot-alpa-AP002.webp",
+        "hi": "textures/bejot-alpa-AP002.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP001",
+        "plik": "textures/bejot-alpa-AP001.webp",
+        "hi": "textures/bejot-alpa-AP001.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Charles",
+      "swatche": [
+       {
+        "kod": "CH024",
+        "plik": "textures/bejot-charles-CH024.webp",
+        "hi": "textures/bejot-charles-CH024.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH030",
+        "plik": "textures/bejot-charles-CH030.webp",
+        "hi": "textures/bejot-charles-CH030.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH006",
+        "plik": "textures/bejot-charles-CH006.webp",
+        "hi": "textures/bejot-charles-CH006.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH009",
+        "plik": "textures/bejot-charles-CH009.webp",
+        "hi": "textures/bejot-charles-CH009.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH041",
+        "plik": "textures/bejot-charles-CH041.webp",
+        "hi": "textures/bejot-charles-CH041.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH044",
+        "plik": "textures/bejot-charles-CH044.webp",
+        "hi": "textures/bejot-charles-CH044.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH045",
+        "plik": "textures/bejot-charles-CH045.webp",
+        "hi": "textures/bejot-charles-CH045.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH040",
+        "plik": "textures/bejot-charles-CH040.webp",
+        "hi": "textures/bejot-charles-CH040.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH038",
+        "plik": "textures/bejot-charles-CH038.webp",
+        "hi": "textures/bejot-charles-CH038.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH034",
+        "plik": "textures/bejot-charles-CH034.webp",
+        "hi": "textures/bejot-charles-CH034.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH032",
+        "plik": "textures/bejot-charles-CH032.webp",
+        "hi": "textures/bejot-charles-CH032.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH033",
+        "plik": "textures/bejot-charles-CH033.webp",
+        "hi": "textures/bejot-charles-CH033.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH005",
+        "plik": "textures/bejot-charles-CH005.webp",
+        "hi": "textures/bejot-charles-CH005.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH002",
+        "plik": "textures/bejot-charles-CH002.webp",
+        "hi": "textures/bejot-charles-CH002.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH001",
+        "plik": "textures/bejot-charles-CH001.webp",
+        "hi": "textures/bejot-charles-CH001.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 3,
+    "etykieta": "grupa 3",
+    "tkaniny": [
+     {
+      "nazwa": "Ally",
+      "swatche": [
+       {
+        "kod": "AL063",
+        "plik": "textures/bejot-ally-AL063.webp",
+        "hi": "textures/bejot-ally-AL063.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL124",
+        "plik": "textures/bejot-ally-AL124.webp",
+        "hi": "textures/bejot-ally-AL124.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL242",
+        "plik": "textures/bejot-ally-AL242.webp",
+        "hi": "textures/bejot-ally-AL242.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL261",
+        "plik": "textures/bejot-ally-AL261.webp",
+        "hi": "textures/bejot-ally-AL261.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL653",
+        "plik": "textures/bejot-ally-AL653.webp",
+        "hi": "textures/bejot-ally-AL653.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL430",
+        "plik": "textures/bejot-ally-AL430.webp",
+        "hi": "textures/bejot-ally-AL430.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL330",
+        "plik": "textures/bejot-ally-AL330.webp",
+        "hi": "textures/bejot-ally-AL330.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL730",
+        "plik": "textures/bejot-ally-AL730.webp",
+        "hi": "textures/bejot-ally-AL730.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL752",
+        "plik": "textures/bejot-ally-AL752.webp",
+        "hi": "textures/bejot-ally-AL752.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL770",
+        "plik": "textures/bejot-ally-AL770.webp",
+        "hi": "textures/bejot-ally-AL770.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Blazer",
+      "swatche": [
+       {
+        "kod": "CUZ90",
+        "plik": "textures/bejot-blazer-CUZ90.webp",
+        "hi": "textures/bejot-blazer-CUZ90.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ86",
+        "plik": "textures/bejot-blazer-CUZ86.webp",
+        "hi": "textures/bejot-blazer-CUZ86.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ47",
+        "plik": "textures/bejot-blazer-CUZ47.webp",
+        "hi": "textures/bejot-blazer-CUZ47.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ28",
+        "plik": "textures/bejot-blazer-CUZ28.webp",
+        "hi": "textures/bejot-blazer-CUZ28.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ30",
+        "plik": "textures/bejot-blazer-CUZ30.webp",
+        "hi": "textures/bejot-blazer-CUZ30.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ62",
+        "plik": "textures/bejot-blazer-CUZ62.webp",
+        "hi": "textures/bejot-blazer-CUZ62.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ53",
+        "plik": "textures/bejot-blazer-CUZ53.webp",
+        "hi": "textures/bejot-blazer-CUZ53.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Easy",
+      "swatche": [
+       {
+        "kod": "EA027",
+        "plik": "textures/bejot-easy-EA027.webp",
+        "hi": "textures/bejot-easy-EA027.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA036",
+        "plik": "textures/bejot-easy-EA036.webp",
+        "hi": "textures/bejot-easy-EA036.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA124",
+        "plik": "textures/bejot-easy-EA124.webp",
+        "hi": "textures/bejot-easy-EA124.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA145",
+        "plik": "textures/bejot-easy-EA145.webp",
+        "hi": "textures/bejot-easy-EA145.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA200",
+        "plik": "textures/bejot-easy-EA200.webp",
+        "hi": "textures/bejot-easy-EA200.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA380",
+        "plik": "textures/bejot-easy-EA380.webp",
+        "hi": "textures/bejot-easy-EA380.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA454",
+        "plik": "textures/bejot-easy-EA454.webp",
+        "hi": "textures/bejot-easy-EA454.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA622",
+        "plik": "textures/bejot-easy-EA622.webp",
+        "hi": "textures/bejot-easy-EA622.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA636",
+        "plik": "textures/bejot-easy-EA636.webp",
+        "hi": "textures/bejot-easy-EA636.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA642",
+        "plik": "textures/bejot-easy-EA642.webp",
+        "hi": "textures/bejot-easy-EA642.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA772",
+        "plik": "textures/bejot-easy-EA772.webp",
+        "hi": "textures/bejot-easy-EA772.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA831",
+        "plik": "textures/bejot-easy-EA831.webp",
+        "hi": "textures/bejot-easy-EA831.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA863",
+        "plik": "textures/bejot-easy-EA863.webp",
+        "hi": "textures/bejot-easy-EA863.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA900",
+        "plik": "textures/bejot-easy-EA900.webp",
+        "hi": "textures/bejot-easy-EA900.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA918",
+        "plik": "textures/bejot-easy-EA918.webp",
+        "hi": "textures/bejot-easy-EA918.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Oceanic",
+      "swatche": [
+       {
+        "kod": "OOC12",
+        "plik": "textures/bejot-oceanic-OOC12.webp",
+        "hi": "textures/bejot-oceanic-OOC12.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC05",
+        "plik": "textures/bejot-oceanic-OOC05.webp",
+        "hi": "textures/bejot-oceanic-OOC05.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC16",
+        "plik": "textures/bejot-oceanic-OOC16.webp",
+        "hi": "textures/bejot-oceanic-OOC16.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC14",
+        "plik": "textures/bejot-oceanic-OOC14.webp",
+        "hi": "textures/bejot-oceanic-OOC14.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC04",
+        "plik": "textures/bejot-oceanic-OOC04.webp",
+        "hi": "textures/bejot-oceanic-OOC04.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC15",
+        "plik": "textures/bejot-oceanic-OOC15.webp",
+        "hi": "textures/bejot-oceanic-OOC15.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC11",
+        "plik": "textures/bejot-oceanic-OOC11.webp",
+        "hi": "textures/bejot-oceanic-OOC11.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC01",
+        "plik": "textures/bejot-oceanic-OOC01.webp",
+        "hi": "textures/bejot-oceanic-OOC01.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Rhythm",
+      "swatche": [
+       {
+        "kod": "RH065",
+        "plik": "textures/bejot-rhythm-RH065.webp",
+        "hi": "textures/bejot-rhythm-RH065.webp",
+        "verified": true
+       },
+       {
+        "kod": "RH076",
+        "plik": "textures/bejot-rhythm-RH076.webp",
+        "hi": "textures/bejot-rhythm-RH076.webp",
+        "verified": true
+       },
+       {
+        "kod": "RH099",
+        "plik": "textures/bejot-rhythm-RH099.webp",
+        "hi": "textures/bejot-rhythm-RH099.webp",
+        "verified": true
+       },
+       {
+        "kod": "RH367",
+        "plik": "textures/bejot-rhythm-RH367.webp",
+        "hi": "textures/bejot-rhythm-RH367.webp",
+        "verified": true
+       },
+       {
+        "kod": "RH651",
+        "plik": "textures/bejot-rhythm-RH651.webp",
+        "hi": "textures/bejot-rhythm-RH651.webp",
+        "verified": true
+       },
+       {
+        "kod": "RH821",
+        "plik": "textures/bejot-rhythm-RH821.webp",
+        "hi": "textures/bejot-rhythm-RH821.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS19",
+        "plik": "textures/bejot-synergy-LDS19.webp",
+        "hi": "textures/bejot-synergy-LDS19.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS32",
+        "plik": "textures/bejot-synergy-LDS32.webp",
+        "hi": "textures/bejot-synergy-LDS32.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS33",
+        "plik": "textures/bejot-synergy-LDS33.webp",
+        "hi": "textures/bejot-synergy-LDS33.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS54",
+        "plik": "textures/bejot-synergy-LDS54.webp",
+        "hi": "textures/bejot-synergy-LDS54.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS49",
+        "plik": "textures/bejot-synergy-LDS49.webp",
+        "hi": "textures/bejot-synergy-LDS49.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS59",
+        "plik": "textures/bejot-synergy-LDS59.webp",
+        "hi": "textures/bejot-synergy-LDS59.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS56",
+        "plik": "textures/bejot-synergy-LDS56.webp",
+        "hi": "textures/bejot-synergy-LDS56.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS57",
+        "plik": "textures/bejot-synergy-LDS57.webp",
+        "hi": "textures/bejot-synergy-LDS57.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS63",
+        "plik": "textures/bejot-synergy-LDS63.webp",
+        "hi": "textures/bejot-synergy-LDS63.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS62",
+        "plik": "textures/bejot-synergy-LDS62.webp",
+        "hi": "textures/bejot-synergy-LDS62.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS87",
+        "plik": "textures/bejot-synergy-LDS87.webp",
+        "hi": "textures/bejot-synergy-LDS87.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS86",
+        "plik": "textures/bejot-synergy-LDS86.webp",
+        "hi": "textures/bejot-synergy-LDS86.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS73",
+        "plik": "textures/bejot-synergy-LDS73.webp",
+        "hi": "textures/bejot-synergy-LDS73.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS74",
+        "plik": "textures/bejot-synergy-LDS74.webp",
+        "hi": "textures/bejot-synergy-LDS74.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS08",
+        "plik": "textures/bejot-synergy-LDS08.webp",
+        "hi": "textures/bejot-synergy-LDS08.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS21",
+        "plik": "textures/bejot-synergy-LDS21.webp",
+        "hi": "textures/bejot-synergy-LDS21.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS16",
+        "plik": "textures/bejot-synergy-LDS16.webp",
+        "hi": "textures/bejot-synergy-LDS16.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS35",
+        "plik": "textures/bejot-synergy-LDS35.webp",
+        "hi": "textures/bejot-synergy-LDS35.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS17",
+        "plik": "textures/bejot-synergy-LDS17.webp",
+        "hi": "textures/bejot-synergy-LDS17.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS27",
+        "plik": "textures/bejot-synergy-LDS27.webp",
+        "hi": "textures/bejot-synergy-LDS27.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Valencia",
+      "swatche": [
+       {
+        "kod": "VL211",
+        "plik": "textures/bejot-valencia-VL_211.webp",
+        "hi": "textures/bejot-valencia-VL_211.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL619",
+        "plik": "textures/bejot-valencia-VL_619.webp",
+        "hi": "textures/bejot-valencia-VL_619.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL275",
+        "plik": "textures/bejot-valencia-VL_275.webp",
+        "hi": "textures/bejot-valencia-VL_275.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL262",
+        "plik": "textures/bejot-valencia-VL_262.webp",
+        "hi": "textures/bejot-valencia-VL_262.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL020",
+        "plik": "textures/bejot-valencia-VL_020.webp",
+        "hi": "textures/bejot-valencia-VL_020.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL217",
+        "plik": "textures/bejot-valencia-VL_217.webp",
+        "hi": "textures/bejot-valencia-VL_217.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL148",
+        "plik": "textures/bejot-valencia-VL148.webp",
+        "hi": "textures/bejot-valencia-VL148.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL440",
+        "plik": "textures/bejot-valencia-VL_440.webp",
+        "hi": "textures/bejot-valencia-VL_440.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL444",
+        "plik": "textures/bejot-valencia-VL_444.webp",
+        "hi": "textures/bejot-valencia-VL_444.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL501",
+        "plik": "textures/bejot-valencia-VL_501.webp",
+        "hi": "textures/bejot-valencia-VL_501.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL569",
+        "plik": "textures/bejot-valencia-VL_569.webp",
+        "hi": "textures/bejot-valencia-VL_569.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL369",
+        "plik": "textures/bejot-valencia-VL_369.webp",
+        "hi": "textures/bejot-valencia-VL_369.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL207",
+        "plik": "textures/bejot-valencia-VL_207.webp",
+        "hi": "textures/bejot-valencia-VL_207.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL445",
+        "plik": "textures/bejot-valencia-VL_445.webp",
+        "hi": "textures/bejot-valencia-VL_445.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL403",
+        "plik": "textures/bejot-valencia-VL_403.webp",
+        "hi": "textures/bejot-valencia-VL_403.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL935",
+        "plik": "textures/bejot-valencia-VL_935.webp",
+        "hi": "textures/bejot-valencia-VL_935.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 4,
+    "etykieta": "grupa 4",
+    "tkaniny": [
+     {
+      "nazwa": "Oceanic SD",
+      "swatche": [
+       {
+        "kod": "OOC17",
+        "plik": "textures/bejot-oceanic-sd-OOC17.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC17.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC18",
+        "plik": "textures/bejot-oceanic-sd-OOC18.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC18.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC19",
+        "plik": "textures/bejot-oceanic-sd-OOC19.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC19.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC20",
+        "plik": "textures/bejot-oceanic-sd-OOC20.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC20.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC21",
+        "plik": "textures/bejot-oceanic-sd-OOC21.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC21.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC22",
+        "plik": "textures/bejot-oceanic-sd-OOC22.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC22.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC23",
+        "plik": "textures/bejot-oceanic-sd-OOC23.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC23.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC24",
+        "plik": "textures/bejot-oceanic-sd-OOC24.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC24.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC25",
+        "plik": "textures/bejot-oceanic-sd-OOC25.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC25.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC26",
+        "plik": "textures/bejot-oceanic-sd-OOC26.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC26.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC27",
+        "plik": "textures/bejot-oceanic-sd-OOC27.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC27.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC28",
+        "plik": "textures/bejot-oceanic-sd-OOC28.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC28.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC29",
+        "plik": "textures/bejot-oceanic-sd-OOC29.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC29.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC30",
+        "plik": "textures/bejot-oceanic-sd-OOC30.webp",
+        "hi": "textures/bejot-oceanic-sd-OOC30.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Remix SD",
+      "swatche": [
+       {
+        "kod": "113",
+        "plik": "textures/bejot-remix-sd-113.webp",
+        "hi": "textures/bejot-remix-sd-113.webp",
+        "verified": true
+       },
+       {
+        "kod": "123",
+        "plik": "textures/bejot-remix-sd-123.webp",
+        "hi": "textures/bejot-remix-sd-123.webp",
+        "verified": true
+       },
+       {
+        "kod": "126",
+        "plik": "textures/bejot-remix-sd-126.webp",
+        "hi": "textures/bejot-remix-sd-126.webp",
+        "verified": true
+       },
+       {
+        "kod": "133",
+        "plik": "textures/bejot-remix-sd-133.webp",
+        "hi": "textures/bejot-remix-sd-133.webp",
+        "verified": true
+       },
+       {
+        "kod": "136",
+        "plik": "textures/bejot-remix-sd-136.webp",
+        "hi": "textures/bejot-remix-sd-136.webp",
+        "verified": true
+       },
+       {
+        "kod": "143",
+        "plik": "textures/bejot-remix-sd-143.webp",
+        "hi": "textures/bejot-remix-sd-143.webp",
+        "verified": true
+       },
+       {
+        "kod": "152",
+        "plik": "textures/bejot-remix-sd-152.webp",
+        "hi": "textures/bejot-remix-sd-152.webp",
+        "verified": true
+       },
+       {
+        "kod": "163",
+        "plik": "textures/bejot-remix-sd-163.webp",
+        "hi": "textures/bejot-remix-sd-163.webp",
+        "verified": true
+       },
+       {
+        "kod": "173",
+        "plik": "textures/bejot-remix-sd-173.webp",
+        "hi": "textures/bejot-remix-sd-173.webp",
+        "verified": true
+       },
+       {
+        "kod": "183",
+        "plik": "textures/bejot-remix-sd-183.webp",
+        "hi": "textures/bejot-remix-sd-183.webp",
+        "verified": true
+       },
+       {
+        "kod": "196",
+        "plik": "textures/bejot-remix-sd-196.webp",
+        "hi": "textures/bejot-remix-sd-196.webp",
+        "verified": true
+       },
+       {
+        "kod": "223",
+        "plik": "textures/bejot-remix-sd-223.webp",
+        "hi": "textures/bejot-remix-sd-223.webp",
+        "verified": true
+       },
+       {
+        "kod": "233",
+        "plik": "textures/bejot-remix-sd-233.webp",
+        "hi": "textures/bejot-remix-sd-233.webp",
+        "verified": true
+       },
+       {
+        "kod": "242",
+        "plik": "textures/bejot-remix-sd-242.webp",
+        "hi": "textures/bejot-remix-sd-242.webp",
+        "verified": true
+       },
+       {
+        "kod": "252",
+        "plik": "textures/bejot-remix-sd-252.webp",
+        "hi": "textures/bejot-remix-sd-252.webp",
+        "verified": true
+       },
+       {
+        "kod": "266",
+        "plik": "textures/bejot-remix-sd-266.webp",
+        "hi": "textures/bejot-remix-sd-266.webp",
+        "verified": true
+       },
+       {
+        "kod": "276",
+        "plik": "textures/bejot-remix-sd-276.webp",
+        "hi": "textures/bejot-remix-sd-276.webp",
+        "verified": true
+       },
+       {
+        "kod": "286",
+        "plik": "textures/bejot-remix-sd-286.webp",
+        "hi": "textures/bejot-remix-sd-286.webp",
+        "verified": true
+       },
+       {
+        "kod": "296",
+        "plik": "textures/bejot-remix-sd-296.webp",
+        "hi": "textures/bejot-remix-sd-296.webp",
+        "verified": true
+       },
+       {
+        "kod": "326",
+        "plik": "textures/bejot-remix-sd-326.webp",
+        "hi": "textures/bejot-remix-sd-326.webp",
+        "verified": true
+       },
+       {
+        "kod": "346",
+        "plik": "textures/bejot-remix-sd-346.webp",
+        "hi": "textures/bejot-remix-sd-346.webp",
+        "verified": true
+       },
+       {
+        "kod": "356",
+        "plik": "textures/bejot-remix-sd-356.webp",
+        "hi": "textures/bejot-remix-sd-356.webp",
+        "verified": true
+       },
+       {
+        "kod": "362",
+        "plik": "textures/bejot-remix-sd-362.webp",
+        "hi": "textures/bejot-remix-sd-362.webp",
+        "verified": true
+       },
+       {
+        "kod": "373",
+        "plik": "textures/bejot-remix-sd-373.webp",
+        "hi": "textures/bejot-remix-sd-373.webp",
+        "verified": true
+       },
+       {
+        "kod": "383",
+        "plik": "textures/bejot-remix-sd-383.webp",
+        "hi": "textures/bejot-remix-sd-383.webp",
+        "verified": true
+       },
+       {
+        "kod": "393",
+        "plik": "textures/bejot-remix-sd-393.webp",
+        "hi": "textures/bejot-remix-sd-393.webp",
+        "verified": true
+       },
+       {
+        "kod": "406",
+        "plik": "textures/bejot-remix-sd-406.webp",
+        "hi": "textures/bejot-remix-sd-406.webp",
+        "verified": true
+       },
+       {
+        "kod": "412",
+        "plik": "textures/bejot-remix-sd-412.webp",
+        "hi": "textures/bejot-remix-sd-412.webp",
+        "verified": true
+       },
+       {
+        "kod": "422",
+        "plik": "textures/bejot-remix-sd-422.webp",
+        "hi": "textures/bejot-remix-sd-422.webp",
+        "verified": true
+       },
+       {
+        "kod": "433",
+        "plik": "textures/bejot-remix-sd-433.webp",
+        "hi": "textures/bejot-remix-sd-433.webp",
+        "verified": true
+       },
+       {
+        "kod": "443",
+        "plik": "textures/bejot-remix-sd-443.webp",
+        "hi": "textures/bejot-remix-sd-443.webp",
+        "verified": true
+       },
+       {
+        "kod": "452",
+        "plik": "textures/bejot-remix-sd-452.webp",
+        "hi": "textures/bejot-remix-sd-452.webp",
+        "verified": true
+       },
+       {
+        "kod": "516",
+        "plik": "textures/bejot-remix-sd-516.webp",
+        "hi": "textures/bejot-remix-sd-516.webp",
+        "verified": true
+       },
+       {
+        "kod": "536",
+        "plik": "textures/bejot-remix-sd-536.webp",
+        "hi": "textures/bejot-remix-sd-536.webp",
+        "verified": true
+       },
+       {
+        "kod": "543",
+        "plik": "textures/bejot-remix-sd-543.webp",
+        "hi": "textures/bejot-remix-sd-543.webp",
+        "verified": true
+       },
+       {
+        "kod": "566",
+        "plik": "textures/bejot-remix-sd-566.webp",
+        "hi": "textures/bejot-remix-sd-566.webp",
+        "verified": true
+       },
+       {
+        "kod": "606",
+        "plik": "textures/bejot-remix-sd-606.webp",
+        "hi": "textures/bejot-remix-sd-606.webp",
+        "verified": true
+       },
+       {
+        "kod": "612",
+        "plik": "textures/bejot-remix-sd-612.webp",
+        "hi": "textures/bejot-remix-sd-612.webp",
+        "verified": true
+       },
+       {
+        "kod": "632",
+        "plik": "textures/bejot-remix-sd-632.webp",
+        "hi": "textures/bejot-remix-sd-632.webp",
+        "verified": true
+       },
+       {
+        "kod": "643",
+        "plik": "textures/bejot-remix-sd-643.webp",
+        "hi": "textures/bejot-remix-sd-643.webp",
+        "verified": true
+       },
+       {
+        "kod": "653",
+        "plik": "textures/bejot-remix-sd-653.webp",
+        "hi": "textures/bejot-remix-sd-653.webp",
+        "verified": true
+       },
+       {
+        "kod": "662",
+        "plik": "textures/bejot-remix-sd-662.webp",
+        "hi": "textures/bejot-remix-sd-662.webp",
+        "verified": true
+       },
+       {
+        "kod": "672",
+        "plik": "textures/bejot-remix-sd-672.webp",
+        "hi": "textures/bejot-remix-sd-672.webp",
+        "verified": true
+       },
+       {
+        "kod": "682",
+        "plik": "textures/bejot-remix-sd-682.webp",
+        "hi": "textures/bejot-remix-sd-682.webp",
+        "verified": true
+       },
+       {
+        "kod": "686",
+        "plik": "textures/bejot-remix-sd-686.webp",
+        "hi": "textures/bejot-remix-sd-686.webp",
+        "verified": true
+       },
+       {
+        "kod": "692",
+        "plik": "textures/bejot-remix-sd-692.webp",
+        "hi": "textures/bejot-remix-sd-692.webp",
+        "verified": true
+       },
+       {
+        "kod": "716",
+        "plik": "textures/bejot-remix-sd-716.webp",
+        "hi": "textures/bejot-remix-sd-716.webp",
+        "verified": true
+       },
+       {
+        "kod": "722",
+        "plik": "textures/bejot-remix-sd-722.webp",
+        "hi": "textures/bejot-remix-sd-722.webp",
+        "verified": true
+       },
+       {
+        "kod": "733",
+        "plik": "textures/bejot-remix-sd-733.webp",
+        "hi": "textures/bejot-remix-sd-733.webp",
+        "verified": true
+       },
+       {
+        "kod": "743",
+        "plik": "textures/bejot-remix-sd-743.webp",
+        "hi": "textures/bejot-remix-sd-743.webp",
+        "verified": true
+       },
+       {
+        "kod": "753",
+        "plik": "textures/bejot-remix-sd-753.webp",
+        "hi": "textures/bejot-remix-sd-753.webp",
+        "verified": true
+       },
+       {
+        "kod": "762",
+        "plik": "textures/bejot-remix-sd-762.webp",
+        "hi": "textures/bejot-remix-sd-762.webp",
+        "verified": true
+       },
+       {
+        "kod": "773",
+        "plik": "textures/bejot-remix-sd-773.webp",
+        "hi": "textures/bejot-remix-sd-773.webp",
+        "verified": true
+       },
+       {
+        "kod": "783",
+        "plik": "textures/bejot-remix-sd-783.webp",
+        "hi": "textures/bejot-remix-sd-783.webp",
+        "verified": true
+       },
+       {
+        "kod": "796",
+        "plik": "textures/bejot-remix-sd-796.webp",
+        "hi": "textures/bejot-remix-sd-796.webp",
+        "verified": true
+       },
+       {
+        "kod": "816",
+        "plik": "textures/bejot-remix-sd-816.webp",
+        "hi": "textures/bejot-remix-sd-816.webp",
+        "verified": true
+       },
+       {
+        "kod": "823",
+        "plik": "textures/bejot-remix-sd-823.webp",
+        "hi": "textures/bejot-remix-sd-823.webp",
+        "verified": true
+       },
+       {
+        "kod": "836",
+        "plik": "textures/bejot-remix-sd-836.webp",
+        "hi": "textures/bejot-remix-sd-836.webp",
+        "verified": true
+       },
+       {
+        "kod": "842",
+        "plik": "textures/bejot-remix-sd-842.webp",
+        "hi": "textures/bejot-remix-sd-842.webp",
+        "verified": true
+       },
+       {
+        "kod": "852",
+        "plik": "textures/bejot-remix-sd-852.webp",
+        "hi": "textures/bejot-remix-sd-852.webp",
+        "verified": true
+       },
+       {
+        "kod": "866",
+        "plik": "textures/bejot-remix-sd-866.webp",
+        "hi": "textures/bejot-remix-sd-866.webp",
+        "verified": true
+       },
+       {
+        "kod": "873",
+        "plik": "textures/bejot-remix-sd-873.webp",
+        "hi": "textures/bejot-remix-sd-873.webp",
+        "verified": true
+       },
+       {
+        "kod": "906",
+        "plik": "textures/bejot-remix-sd-906.webp",
+        "hi": "textures/bejot-remix-sd-906.webp",
+        "verified": true
+       },
+       {
+        "kod": "912",
+        "plik": "textures/bejot-remix-sd-912.webp",
+        "hi": "textures/bejot-remix-sd-912.webp",
+        "verified": true
+       },
+       {
+        "kod": "923",
+        "plik": "textures/bejot-remix-sd-923.webp",
+        "hi": "textures/bejot-remix-sd-923.webp",
+        "verified": true
+       },
+       {
+        "kod": "933",
+        "plik": "textures/bejot-remix-sd-933.webp",
+        "hi": "textures/bejot-remix-sd-933.webp",
+        "verified": true
+       },
+       {
+        "kod": "942",
+        "plik": "textures/bejot-remix-sd-942.webp",
+        "hi": "textures/bejot-remix-sd-942.webp",
+        "verified": true
+       },
+       {
+        "kod": "954",
+        "plik": "textures/bejot-remix-sd-954.webp",
+        "hi": "textures/bejot-remix-sd-954.webp",
+        "verified": true
+       },
+       {
+        "kod": "962",
+        "plik": "textures/bejot-remix-sd-962.webp",
+        "hi": "textures/bejot-remix-sd-962.webp",
+        "verified": true
+       },
+       {
+        "kod": "973",
+        "plik": "textures/bejot-remix-sd-973.webp",
+        "hi": "textures/bejot-remix-sd-973.webp",
+        "verified": true
+       },
+       {
+        "kod": "982",
+        "plik": "textures/bejot-remix-sd-982.webp",
+        "hi": "textures/bejot-remix-sd-982.webp",
+        "verified": true
+       },
+       {
+        "kod": "996",
+        "plik": "textures/bejot-remix-sd-996.webp",
+        "hi": "textures/bejot-remix-sd-996.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 5,
+    "etykieta": "grupa 5",
+    "tkaniny": [
+     {
+      "nazwa": "Steelcut Trio 3 SD",
+      "swatche": [
+       {
+        "kod": "105",
+        "plik": "textures/bejot-steelcut-trio-sd-105.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-105.webp",
+        "verified": true
+       },
+       {
+        "kod": "124",
+        "plik": "textures/bejot-steelcut-trio-sd-124.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-124.webp",
+        "verified": true
+       },
+       {
+        "kod": "153",
+        "plik": "textures/bejot-steelcut-trio-sd-153.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-153.webp",
+        "verified": true
+       },
+       {
+        "kod": "176",
+        "plik": "textures/bejot-steelcut-trio-sd-176.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-176.webp",
+        "verified": true
+       },
+       {
+        "kod": "195",
+        "plik": "textures/bejot-steelcut-trio-sd-195.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-195.webp",
+        "verified": true
+       },
+       {
+        "kod": "205",
+        "plik": "textures/bejot-steelcut-trio-sd-205.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-205.webp",
+        "verified": true
+       },
+       {
+        "kod": "213",
+        "plik": "textures/bejot-steelcut-trio-sd-213.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-213.webp",
+        "verified": true
+       },
+       {
+        "kod": "226",
+        "plik": "textures/bejot-steelcut-trio-sd-226.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-226.webp",
+        "verified": true
+       },
+       {
+        "kod": "236",
+        "plik": "textures/bejot-steelcut-trio-sd-236.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-236.webp",
+        "verified": true
+       },
+       {
+        "kod": "246",
+        "plik": "textures/bejot-steelcut-trio-sd-246.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-246.webp",
+        "verified": true
+       },
+       {
+        "kod": "253",
+        "plik": "textures/bejot-steelcut-trio-sd-253.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-253.webp",
+        "verified": true
+       },
+       {
+        "kod": "283",
+        "plik": "textures/bejot-steelcut-trio-sd-283.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-283.webp",
+        "verified": true
+       },
+       {
+        "kod": "336",
+        "plik": "textures/bejot-steelcut-trio-sd-336.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-336.webp",
+        "verified": true
+       },
+       {
+        "kod": "376",
+        "plik": "textures/bejot-steelcut-trio-sd-376.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-376.webp",
+        "verified": true
+       },
+       {
+        "kod": "416",
+        "plik": "textures/bejot-steelcut-trio-sd-416.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-416.webp",
+        "verified": true
+       },
+       {
+        "kod": "426",
+        "plik": "textures/bejot-steelcut-trio-sd-426.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-426.webp",
+        "verified": true
+       },
+       {
+        "kod": "436",
+        "plik": "textures/bejot-steelcut-trio-sd-436.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-436.webp",
+        "verified": true
+       },
+       {
+        "kod": "446",
+        "plik": "textures/bejot-steelcut-trio-sd-446.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-446.webp",
+        "verified": true
+       },
+       {
+        "kod": "453",
+        "plik": "textures/bejot-steelcut-trio-sd-453.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-453.webp",
+        "verified": true
+       },
+       {
+        "kod": "466",
+        "plik": "textures/bejot-steelcut-trio-sd-466.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-466.webp",
+        "verified": true
+       },
+       {
+        "kod": "476",
+        "plik": "textures/bejot-steelcut-trio-sd-476.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-476.webp",
+        "verified": true
+       },
+       {
+        "kod": "506",
+        "plik": "textures/bejot-steelcut-trio-sd-506.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-506.webp",
+        "verified": true
+       },
+       {
+        "kod": "515",
+        "plik": "textures/bejot-steelcut-trio-sd-515.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-515.webp",
+        "verified": true
+       },
+       {
+        "kod": "526",
+        "plik": "textures/bejot-steelcut-trio-sd-526.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-526.webp",
+        "verified": true
+       },
+       {
+        "kod": "533",
+        "plik": "textures/bejot-steelcut-trio-sd-533.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-533.webp",
+        "verified": true
+       },
+       {
+        "kod": "553",
+        "plik": "textures/bejot-steelcut-trio-sd-553.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-553.webp",
+        "verified": true
+       },
+       {
+        "kod": "576",
+        "plik": "textures/bejot-steelcut-trio-sd-576.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-576.webp",
+        "verified": true
+       },
+       {
+        "kod": "616",
+        "plik": "textures/bejot-steelcut-trio-sd-616.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-616.webp",
+        "verified": true
+       },
+       {
+        "kod": "636",
+        "plik": "textures/bejot-steelcut-trio-sd-636.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-636.webp",
+        "verified": true
+       },
+       {
+        "kod": "645",
+        "plik": "textures/bejot-steelcut-trio-sd-645.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-645.webp",
+        "verified": true
+       },
+       {
+        "kod": "666",
+        "plik": "textures/bejot-steelcut-trio-sd-666.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-666.webp",
+        "verified": true
+       },
+       {
+        "kod": "713",
+        "plik": "textures/bejot-steelcut-trio-sd-713.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-713.webp",
+        "verified": true
+       },
+       {
+        "kod": "746",
+        "plik": "textures/bejot-steelcut-trio-sd-746.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-746.webp",
+        "verified": true
+       },
+       {
+        "kod": "756",
+        "plik": "textures/bejot-steelcut-trio-sd-756.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-756.webp",
+        "verified": true
+       },
+       {
+        "kod": "776",
+        "plik": "textures/bejot-steelcut-trio-sd-776.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-776.webp",
+        "verified": true
+       },
+       {
+        "kod": "806",
+        "plik": "textures/bejot-steelcut-trio-sd-806.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-806.webp",
+        "verified": true
+       },
+       {
+        "kod": "865",
+        "plik": "textures/bejot-steelcut-trio-sd-865.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-865.webp",
+        "verified": true
+       },
+       {
+        "kod": "883",
+        "plik": "textures/bejot-steelcut-trio-sd-883.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-883.webp",
+        "verified": true
+       },
+       {
+        "kod": "916",
+        "plik": "textures/bejot-steelcut-trio-sd-916.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-916.webp",
+        "verified": true
+       },
+       {
+        "kod": "946",
+        "plik": "textures/bejot-steelcut-trio-sd-946.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-946.webp",
+        "verified": true
+       },
+       {
+        "kod": "953",
+        "plik": "textures/bejot-steelcut-trio-sd-953.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-953.webp",
+        "verified": true
+       },
+       {
+        "kod": "966",
+        "plik": "textures/bejot-steelcut-trio-sd-966.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-966.webp",
+        "verified": true
+       },
+       {
+        "kod": "976",
+        "plik": "textures/bejot-steelcut-trio-sd-976.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-976.webp",
+        "verified": true
+       },
+       {
+        "kod": "983",
+        "plik": "textures/bejot-steelcut-trio-sd-983.webp",
+        "hi": "textures/bejot-steelcut-trio-sd-983.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "opcje_konfiguracji": [
+   {
+    "nazwa": "Mechanizm",
+    "opis": "B+X synchro samoważący (standard) / FS+X fast-synchro z blokadą oparcia w 4 pozycjach (opcja)"
+   },
+   {
+    "nazwa": "Podstawa",
+    "opis": "18 nylon czarny Ø700 (standard); 20 aluminium polerowane Ø720; 21 aluminium malowane proszkowo Ø720; 33 aluminium malowane Ø700 SB"
+   },
+   {
+    "nazwa": "Kółka / stopki",
+    "opis": "DEM twarde na miękkie podłoża (standard); DEMA z hamulcem; DEMD miękkie na twarde podłoża; DEMAD miękkie z hamulcem; OK stopki plastikowe; OF stopki z filcem"
+   },
+   {
+    "nazwa": "Podłokietniki",
+    "opis": "P88B 4D — regulacja wys. 80 mm, nakładka PU przód-tył 40 mm / szer. 23 mm / obrót ±34°"
+   }
+  ]
+ }
+}
