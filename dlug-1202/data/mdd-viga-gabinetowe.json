@@ -1,0 +1,1944 @@
+{
+ "schema_version": "1.0",
+ "id": "mdd-viga-gabinetowe",
+ "status": "ready",
+ "archetyp": "biurko",
+ "producent": "MDD",
+ "kolekcja": "VIGA (biurko gabinetowe)",
+ "segment": "premium",
+ "opis_nadrzedny": "VIGA gabinetowe to najwyższa półka mebli skrzyniowych MDD i projekt hiszpańskiego Yonoh Studio — biurko dyrektorskie w duchu „mniej znaczy więcej\". Charakter budują dwa detale: drewniana noga o profilu 80×40 mm zestawiona z czarnym, anodowanym aluminium oraz 30-milimetrowy dystans między blatem a stelażem, przez który blat zdaje się unosić nad konstrukcją. To prestiż, który nie krzyczy — działa proporcją i materiałem, nie ornamentem.\n\nBlat i fronty dobierzesz z palety, która skaluje się z budżetem bez zmiany bryły: melamina na rozsądny start, fornir dębowy (m.in. dąb czarny i miedziany) dla klasycznej, gabinetowej głębi, a na szczycie FENIX w czarnym macie — laminat, który nie zbiera odcisków palców i sam regeneruje mikrorysy, więc biurko wygląda jak pierwszego dnia także po latach spotkań. W wersjach z zabudową — kontenerem lub szafką managerską — paleta rośnie o HPL. Aluminium i materiały blatu powstają z surowców z recyklingu, co coraz częściej sprawdzają specyfikacje przetargowe.\n\nPorządek w gabinecie załatwia wyposażenie, nie samodyscyplina: boczna szafka managerska i kontener domykają dokumenty przy biurku, szuflada podwieszana chowa drobiazgi pod blatem, a okablowanie schodzi przez top access M10 lub mediabox M06/M06H — po blacie nie biegnie ani jeden kabel. Wszystkie wersje dzielą ten sam blat i stelaż, więc wybierasz zabudowę, nie inne biurko.",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "mdd"
+  ],
+  "nazwa_kategorii": "Biurka gabinetowe",
+  "podkategoria_slug": "biurka-gabinetowe",
+  "podkategoria_nazwa": "Biurka gabinetowe"
+ },
+ "kategorie": [
+  "biurka-gabinetowe"
+ ],
+ "termin_realizacji": "",
+ "warianty": [
+  {
+   "kod": "V03LM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": true,
+   "opis_db": "Biurko gabinetowe Viga V03LM: 1800 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V03LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V03PM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V03PM: 1800 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V03PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V03L",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V03L: 1800 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V03L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V03P",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V03P: 1800 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V03P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V04LM",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V04LM: 2000 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V04LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V04PM",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V04PM: 2000 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V04PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V04L",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V04L: 2000 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V04L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V04P",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V04P: 2000 × 1800 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V04P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V05LM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V05LM: 1800 × 2144 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V05LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V05PM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V05PM: 1800 × 2144 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V05PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V05L",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V05L: 1800 × 2144 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V05L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V05P",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V05P: 1800 × 2144 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V05P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V06LM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V06LM: 1800 × 2344 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V06LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V06PM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V06PM: 1800 × 2344 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V06PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V06L",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V06L: 1800 × 2344 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V06L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V06P",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V06P: 1800 × 2344 × 740 mm (szafka managerska). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V06P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V07LM",
+   "nazwa": "VIGA gabinetowe 1800 mm — z kontenerem (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V07LM: 1800 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V07LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V07PM",
+   "nazwa": "VIGA gabinetowe 1800 mm — z kontenerem (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V07PM: 1800 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V07PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V07L",
+   "nazwa": "VIGA gabinetowe 1800 mm — z kontenerem (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V07L: 1800 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V07L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V07P",
+   "nazwa": "VIGA gabinetowe 1800 mm — z kontenerem (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V07P: 1800 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V07P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V08LM",
+   "nazwa": "VIGA gabinetowe 2000 mm — z kontenerem (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V08LM: 2000 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V08LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V08PM",
+   "nazwa": "VIGA gabinetowe 2000 mm — z kontenerem (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V08PM: 2000 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V08PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V08L",
+   "nazwa": "VIGA gabinetowe 2000 mm — z kontenerem (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V08L: 2000 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V08L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V08P",
+   "nazwa": "VIGA gabinetowe 2000 mm — z kontenerem (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V08P: 2000 × 1000 × 740 mm (z kontenerem). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1000 × 740 mm (z kontenerem)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: z kontenerem; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V08P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V09LM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V09LM: 1800 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V09LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V09PM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V09PM: 1800 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V09PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V09L",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V09L: 1800 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V09L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V09P",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V09P: 1800 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V09P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V10LM",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V10LM: 2000 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V10LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V10PM",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V10PM: 2000 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V10PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V10L",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V10L: 2000 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V10L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V10P",
+   "nazwa": "VIGA gabinetowe 2000 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V10P: 2000 × 1800 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "2000 × 1800 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V10P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V37LM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V37LM: 1800 × 2144 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V37LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V37PM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V37PM: 1800 × 2144 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V37PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V37L",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V37L: 1800 × 2144 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V37L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V37P",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V37P: 1800 × 2144 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2144 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V37P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V38LM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V38LM: 1800 × 2344 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V38LM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V38PM",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V38PM: 1800 × 2344 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V38PM.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V38L",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka lewa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V38L: 1800 × 2344 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki lewa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V38L.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "V38P",
+   "nazwa": "VIGA gabinetowe 1800 mm — szafka managerska + kontener (szafka prawa)",
+   "klasa": "biurko-gabinetowe",
+   "domyslny": false,
+   "opis_db": "Biurko gabinetowe Viga V38P: 1800 × 2344 × 740 mm (szafka managerska + kontener). Ukośne nogi Viga.",
+   "wykonczenie": "standard",
+   "specyfikacja": {
+    "wymiary_mm": {
+     "wartosc": "1800 × 2344 × 740 mm (szafka managerska + kontener)",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": "Blat grubość 30 mm, fornir/HPL/melamina; front System „Push-to-Open”; wieniec i korpus 19 mm; wys. korpusu szafki 545 mm.",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Noga drewniana dąb, profil 80×40 mm; stelaż aluminium anodowane czarne; dystans 30 mm między blatem a stelażem.",
+     "verified": true
+    },
+    "projektant": "Yonoh Studio",
+    "dodatkowe": {
+     "wartosc": "Wysokość blatu: 740 mm.\nZabudowa: szafka managerska + kontener; strona szafki prawa (L/P do wyboru).\nProwadzenie kabli: top access M10, mediabox M06/M06H.\nMateriały aluminium i blat z surowców z recyklingu.",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "_zdjecia_ogi/mdd-viga-gabinetowe/_wymiary/V38P.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  }
+ ],
+ "cechy_kolekcji": [
+  {
+   "tytul": "Cechy produktu",
+   "tekst": "Biurko gabinetowe, stała wysokość 740 mm;\nNoga drewniana dąb (profil 80×40 mm) + stelaż aluminium anodowane, dystans 30 mm;\nBlat 30 mm: melamina, fornir dębowy lub FENIX czarny mat (antyodciskowy); wersje z zabudową także HPL;\nFront „Push-to-Open”; wyposażenie: szafka managerska, kontener, szuflada podwieszana;\nProwadzenie kabli: top access M10, mediabox M06/M06H;\nProjekt Yonoh Studio; materiały z recyklingu"
+  }
+ ],
+ "faq": [
+  {
+   "pytanie": "Z czego wykonany jest blat biurka VIGA gabinetowego?",
+   "odpowiedz": "Do wyboru melamina, fornir dębowy (m.in. dąb czarny i dąb miedziany) albo FENIX w czarnym macie — laminat antyodciskowy o matowej powierzchni, regenerujący mikrorysy. Wersje z kontenerem i szafką managerską dostępne są dodatkowo w HPL. Pełna paleta per wariant we wzorniku na karcie.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jak VIGA rozwiązuje okablowanie na biurku dyrektorskim?",
+   "odpowiedz": "Przez blat: klapka top access M10 lub mediabox M06/M06H z gniazdami w zasięgu ręki, a przewody schodzą pod blat — powierzchnia zostaje czysta. Drobiazgi zbiera opcjonalna szuflada podwieszana.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czym różni się wersja z kontenerem od podstawowej?",
+   "odpowiedz": "Wyłącznie zabudową: podstawowe biurko, wersja z kontenerem, z boczną szafką managerską albo z jednym i drugim. Blat, noga i stelaż są te same — różni je tylko ilość przechowywania dopasowana do gabinetu.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Kto zaprojektował VIGA?",
+   "odpowiedz": "Yonoh Studio z Walencji. Kolekcja obejmuje też stoły, komody i przechowywanie w tej samej linii — cały gabinet można urządzić jedną rodziną.",
+   "poziom": "produkt",
+   "faqpage": true
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-5.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (25).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-1.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (21).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-2.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (22).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1333x2000"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-3.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (23).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1333x2000"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-4.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (24).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1333x2000"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-6.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (27).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-7.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (28).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-8.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (29).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-9.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (33).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-10.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (34).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-11.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (35).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-12.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (36).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1334x2000"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-13.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (37).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1333x2000"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-14.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (38).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-15.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (39).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-16.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (40).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1333x2000"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-17.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (41).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-18.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (42).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1333x2000"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-19.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (43).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "2000x1333"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-20.webp",
+   "wariant": "",
+   "podpis": "Viga · biurko gabinetowe · Desks/Viga/desk (executive)",
+   "zrodlo_nazwa": "executive desk viga mdd (44).jpg",
+   "zrodlo_bank": "MDD Image Bank",
+   "px": "1333x2000"
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "karta",
+   "nazwa": "Karta techniczna VIGA (biurka gabinetowe)",
+   "plik": "_mat_mdd_store/viga-karta-techniczna.pdf",
+   "okladka": "_mat_thumbs/viga-karta-techniczna.jpg"
+  },
+  {
+   "typ": "lookbook",
+   "nazwa": "Lookbook MDD",
+   "plik": "_mat_mdd_store/mdd_lookbook.pdf",
+   "okladka": "_mat_thumbs/mdd_lookbook.jpg"
+  },
+  {
+   "typ": "zasady",
+   "nazwa": "Zasady użytkowania i karta bezpieczeństwa",
+   "plik": "_mat_mdd_store/viga-zasady-gabinetowe.pdf",
+   "okladka": "_mat_thumbs/viga-zasady-gabinetowe.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (1)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-01.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-01.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (2)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-02.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-02.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (3)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-03.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-03.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (4)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-04.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-04.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (5)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-05.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-05.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (6)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-06.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-06.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (7)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-07.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-07.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (8)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-08.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-08.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (9)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-09.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-09.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (10)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-10.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-10.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (11)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-11.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-11.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (12)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-12.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-12.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (13)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-13.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-13.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (14)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-14.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-14.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (15)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-15.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-15.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu (16)",
+   "plik": "_mat_mdd_store/instrukcje/mdd-viga-gabinetowe-instr-16.pdf",
+   "okladka": "_mat_thumbs/mdd-viga-gabinetowe-instr-16.jpg"
+  }
+ ],
+ "meta": {
+  "symbole_mdd": "V03/V04/V05(/V06) × L/P × M (managerska) — pełna macierz symboli w konfiguratorze",
+  "segment_uzasadnienie": "premium — linia executive/gabinetowa (Yonoh Studio, fornir, FENIX)",
+  "v3_zmiany": "v3: 40 wariantów (3 konfiguracje: szafka managerska V03-06 / kontener V07-08 / szafka+kontener V09-10/37-38), rysunki MDD dimensions-images 1:1 per kod; 2 filmy Vimeo (walidacja odtworzeniem); opis v2 (materiały: melamina+fornir+FENIX, zabudowa +HPL); hero=aranz-05."
+ },
+ "rodzina": [
+  {
+   "url": "/producenci/mdd/viga/",
+   "kolekcja": "VIGA",
+   "label": "Cała kolekcja VIGA",
+   "thumb": "mdd-viga-gabinetowe-aranz-01.jpg"
+  }
+ ],
+ "wideo": [
+  {
+   "plik": "/files/mdd-viga-film-1.mp4",
+   "tytul": "VIGA — film kolekcji 1"
+  },
+  {
+   "plik": "/files/mdd-viga-film-2.mp4",
+   "tytul": "VIGA — film kolekcji 2"
+  }
+ ],
+ "zdjecie_glowne": "_zdjecia_ogi/mdd-viga-gabinetowe/bank/mdd-viga-gabinetowe-bank-5.webp",
+ "pokrycie_galerii": {
+  "na_karcie": 20,
+  "u_producenta": 20,
+  "roznica": "komplet gałęzi banku (20) wpięty; hero z banku ≥2000px"
+ },
+ "warstwa2_wzornik": {
+  "osie": [
+   {
+    "nazwa": "Kolor korpusu wewnętrznego i frontu",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "0171",
+      "nazwa": "Orzech ciemny",
+      "plik": "_wzornik_swatche/0171.webp"
+     },
+     {
+      "kod": "0008",
+      "nazwa": "Czarny",
+      "plik": "_wzornik_swatche/0008.webp"
+     }
+    ]
+   },
+   {
+    "nazwa": "Kolor blatu",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "0031",
+      "nazwa": "Dąb kanadyjski",
+      "plik": "_wzornik_swatche/0031.webp"
+     },
+     {
+      "kod": "0064",
+      "nazwa": "Kakao",
+      "plik": "_wzornik_swatche/0064.webp"
+     },
+     {
+      "kod": "0168",
+      "nazwa": "Dąb naturalny",
+      "plik": "_wzornik_swatche/0168.webp"
+     },
+     {
+      "kod": "0169",
+      "nazwa": "Dąb miodowy",
+      "plik": "_wzornik_swatche/0169.webp"
+     }
+    ]
+   },
+   {
+    "nazwa": "Kolor stelaża",
+    "typ": "wykonczenie",
+    "verified": true,
+    "probki": [
+     {
+      "kod": "0182",
+      "nazwa": "Fornir dąb czarny",
+      "plik": "_wzornik_swatche/0182.webp"
+     }
+    ]
+   }
+  ]
+ }
+}

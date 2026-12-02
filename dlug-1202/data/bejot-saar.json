@@ -1,0 +1,5963 @@
+{
+ "schema_version": "1.0",
+ "id": "bejot-saar",
+ "status": "ready",
+ "archetyp": "system-regalow",
+ "producent": "Bejot",
+ "kolekcja": "Saar",
+ "opis_nadrzedny": "Regał, który składa się pod wnętrze — inny rozmiar, inny kształt, inna funkcja — obsługuje kilka zadań naraz: przechowuje, dzieli open space, wiesza kurtki i daje miejsce do siedzenia. Konstrukcja stalowa, malowana proszkowo w trzech kolorach struktury: biały, czarny, grafit 7024S. Dwadzieścia dwa kody w pięciu rodzinach: SM-BS (regały bazowe w siatkach 3×1 do 5×5), SM-CS-4X5 (z szafkami), SM-SS-5X5, SM-STEPS-3/4/5 (moduły schodkowe z siedziskiem), SM-RS-2/4, SM-CT-4/5 oraz SM-HS (wersje wiszące HANG w siatkach od 1×1 do 4×2). Liczby w kodach to siatka modułów (kolumny × rzędy). Siedziska tapicerowane z wzornika Bejot; zamek szyfrowy do szafek (instrukcja producenta). Producent udostępnia instrukcje montażu SAAR, SAAR STEPS, SAAR HANG, montażu i demontażu modułów. Atesty: EN 1021, EN 1021-1:2006, EN 1021-2:2006, PN-EN 717-1:2006. Trzy wysokości: 1350, 1785 i 2220 mm — przypisanie do wariantu w sekcji Wymiary..",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "bejot",
+   "przechowywanie"
+  ],
+  "nazwa_kategorii": "Przechowywanie",
+  "podkategoria_slug": "regaly",
+  "podkategoria_nazwa": "Regały i systemy"
+ },
+ "warianty": [
+  {
+   "kod": "SM-BS-3X1",
+   "nazwa": "Saar SM BS 3X1",
+   "klasa": "regał",
+   "wyroznik": "Saar SM BS 3X1",
+   "wycena_label": "Saar SM BS 3X1",
+   "domyslny": true,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1355 × 485 × 465 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-bs-3x1-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-arr-1.webp",
+     "bejot-saar-sm-bs-3x1-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-BS-3X3",
+   "nazwa": "Saar SM BS 3X3",
+   "klasa": "regał",
+   "wyroznik": "Saar SM BS 3X3",
+   "wycena_label": "Saar SM BS 3X3",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1355 × 485 × 1335 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-bs-3x3-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-bs-3x3-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-BS-3X5",
+   "nazwa": "Saar SM BS 3X5",
+   "klasa": "regał",
+   "wyroznik": "Saar SM BS 3X5",
+   "wycena_label": "Saar SM BS 3X5",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1355 × 485 × 2205 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-bs-3x5-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-bs-3x5-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-BS-4X3",
+   "nazwa": "Saar SM BS 4X3",
+   "klasa": "regał",
+   "wyroznik": "Saar SM BS 4X3",
+   "wycena_label": "Saar SM BS 4X3",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1790 × 485 × 1335 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-bs-4x3-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-bs-4x3-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-BS-4X4",
+   "nazwa": "Saar SM BS 4X4",
+   "klasa": "regał",
+   "wyroznik": "Saar SM BS 4X4",
+   "wycena_label": "Saar SM BS 4X4",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1790 × 485 × 1770 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-bs-4x4-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-bs-4x4-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-CS-4X5",
+   "nazwa": "Saar SM CS 4X5",
+   "klasa": "regał",
+   "wyroznik": "Saar SM CS 4X5",
+   "wycena_label": "Saar SM CS 4X5",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-cs-4x5-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-cs-4x5-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-BS-5X5",
+   "nazwa": "Saar SM BS 5X5",
+   "klasa": "regał",
+   "wyroznik": "Saar SM BS 5X5",
+   "wycena_label": "Saar SM BS 5X5",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "2225 × 485 × 2205 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-bs-5x5-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-bs-5x5-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-SS-5X5",
+   "nazwa": "Saar SM SS 5X5",
+   "klasa": "regał",
+   "wyroznik": "Saar SM SS 5X5",
+   "wycena_label": "Saar SM SS 5X5",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-ss-5x5-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-ss-5x5-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-STEPS-3",
+   "nazwa": "Saar SM STEPS 3",
+   "klasa": "regał",
+   "wyroznik": "Saar SM STEPS 3",
+   "wycena_label": "Saar SM STEPS 3",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "Rama metalowa malowana proszkowo, kolor czarny (stru",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (konstrukcja) + siedzisko tapicerowane (wzornik tkanin Bejot)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1355 × 1285 × 900 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-steps-3-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-steps-3-1.webp",
+     "bejot-saar-sm-steps-3-2.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-STEPS-4",
+   "nazwa": "Saar SM STEPS 4",
+   "klasa": "regał",
+   "wyroznik": "Saar SM STEPS 4",
+   "wycena_label": "Saar SM STEPS 4",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "Rama metalowa malowana proszkowo, kolor czarny (stru",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (konstrukcja) + siedzisko tapicerowane (wzornik tkanin Bejot)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1790 × 1285 × 900 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-steps-4-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-steps-4-1.webp",
+     "bejot-saar-sm-steps-4-2.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-STEPS-5",
+   "nazwa": "Saar SM STEPS 5",
+   "klasa": "regał",
+   "wyroznik": "Saar SM STEPS 5",
+   "wycena_label": "Saar SM STEPS 5",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "Rama metalowa malowana proszkowo, kolor czarny (stru",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (konstrukcja) + siedzisko tapicerowane (wzornik tkanin Bejot)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "2225 × 1285 × 900 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-steps-5-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-steps-5-1.webp",
+     "bejot-saar-sm-steps-5-2.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-RS-2",
+   "nazwa": "Saar SM RS 2",
+   "klasa": "regał",
+   "wyroznik": "Saar SM RS 2",
+   "wycena_label": "Saar SM RS 2",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "Malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-rs-2-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-rs-2-1.webp",
+     "bejot-saar-sm-rs-2-2.webp",
+     "bejot-saar-sm-rs-2-3.webp",
+     "bejot-saar-sm-rs-2-4.webp",
+     "bejot-saar-sm-rs-2-5.webp",
+     "bejot-saar-sm-rs-2-6.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-RS-4",
+   "nazwa": "Saar SM RS 4",
+   "klasa": "regał",
+   "wyroznik": "Saar SM RS 4",
+   "wycena_label": "Saar SM RS 4",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "Malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-rs-4-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-rs-4-1.webp",
+     "bejot-saar-sm-rs-4-2.webp",
+     "bejot-saar-sm-rs-4-3.webp",
+     "bejot-saar-sm-rs-4-4.webp",
+     "bejot-saar-sm-rs-4-5.webp",
+     "bejot-saar-sm-rs-4-6.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-CT-4",
+   "nazwa": "Saar SM CT 4",
+   "klasa": "regał",
+   "wyroznik": "Saar SM CT 4",
+   "wycena_label": "Saar SM CT 4",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1790 × 485 × 1100 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-ct-4-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-ct-4-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-CT-5",
+   "nazwa": "Saar SM CT 5",
+   "klasa": "regał",
+   "wyroznik": "Saar SM CT 5",
+   "wycena_label": "Saar SM CT 5",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "2225 × 485 × 1100 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-ct-5-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-ct-5-1.webp",
+     "bejot-saar-sm-ct-5-2.webp",
+     "bejot-saar-sm-ct-5-3.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-HS-1X1",
+   "nazwa": "Saar SM HS 1X1",
+   "klasa": "regał",
+   "wyroznik": "Saar SM HS 1X1",
+   "wycena_label": "Saar SM HS 1X1",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "485 × 320 × 465 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-hs-1x1-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-hs-1x1-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-HS-1X2",
+   "nazwa": "Saar SM HS 1X2",
+   "klasa": "regał",
+   "wyroznik": "Saar SM HS 1X2",
+   "wycena_label": "Saar SM HS 1X2",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "485 × 320 × 900 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-hs-1x2-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-hs-1x2-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-HS-1X4",
+   "nazwa": "Saar SM HS 1X4",
+   "klasa": "regał",
+   "wyroznik": "Saar SM HS 1X4",
+   "wycena_label": "Saar SM HS 1X4",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "485 × 320 × 1770 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-hs-1x4-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-hs-1x4-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-HS-2X2",
+   "nazwa": "Saar SM HS 2X2",
+   "klasa": "regał",
+   "wyroznik": "Saar SM HS 2X2",
+   "wycena_label": "Saar SM HS 2X2",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "920 × 320 × 900 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-hs-2x2-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-hs-2x2-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-HS-2X3",
+   "nazwa": "Saar SM HS 2X3",
+   "klasa": "regał",
+   "wyroznik": "Saar SM HS 2X3",
+   "wycena_label": "Saar SM HS 2X3",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "920 × 320 × 1335 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-hs-2x3-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-hs-2x3-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-HS-3X1",
+   "nazwa": "Saar SM HS 3X1",
+   "klasa": "regał",
+   "wyroznik": "Saar SM HS 3X1",
+   "wycena_label": "Saar SM HS 3X1",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1355 × 320 × 465 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-hs-3x1-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-hs-3x1-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "SM-HS-4X2",
+   "nazwa": "Saar SM HS 4X2",
+   "klasa": "regał",
+   "wyroznik": "Saar SM HS 4X2",
+   "wycena_label": "Saar SM HS 4X2",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": null,
+     "verified": false
+    },
+    "mechanizm": {
+     "wartosc": null,
+     "verified": false
+    },
+    "stelaz": {
+     "wartosc": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "material": {
+     "wartosc": "Stal malowana proszkowo (blacha)",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1790 × 320 × 900 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "waga_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "EN 1021-2",
+      "EN 1021-1",
+      "EN 1021-1:2006",
+      "EN 1021-2:2006",
+      "EN 1021",
+      "PN-EN 717-1:2006"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "bejot-saar-sm-hs-4x2-wymiary.webp",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": [
+     "bejot-saar-sm-hs-4x2-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false
+    },
+    "udzwig_kg": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "bejot-saar-sm-bs-3x1-1.webp",
+   "wariant": "SM-BS-3X1"
+  },
+  {
+   "plik": "bejot-saar-sm-bs-3x3-1.webp",
+   "wariant": "SM-BS-3X3"
+  },
+  {
+   "plik": "bejot-saar-sm-bs-3x5-1.webp",
+   "wariant": "SM-BS-3X5"
+  },
+  {
+   "plik": "bejot-saar-sm-bs-4x3-1.webp",
+   "wariant": "SM-BS-4X3"
+  },
+  {
+   "plik": "bejot-saar-sm-bs-4x4-1.webp",
+   "wariant": "SM-BS-4X4"
+  },
+  {
+   "plik": "bejot-saar-sm-cs-4x5-1.webp",
+   "wariant": "SM-CS-4X5"
+  },
+  {
+   "plik": "bejot-saar-sm-bs-5x5-1.webp",
+   "wariant": "SM-BS-5X5"
+  },
+  {
+   "plik": "bejot-saar-sm-ss-5x5-1.webp",
+   "wariant": "SM-SS-5X5"
+  },
+  {
+   "plik": "bejot-saar-sm-steps-3-1.webp",
+   "wariant": "SM-STEPS-3"
+  },
+  {
+   "plik": "bejot-saar-sm-steps-3-2.webp",
+   "wariant": "SM-STEPS-3"
+  },
+  {
+   "plik": "bejot-saar-sm-steps-4-1.webp",
+   "wariant": "SM-STEPS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-steps-4-2.webp",
+   "wariant": "SM-STEPS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-steps-5-1.webp",
+   "wariant": "SM-STEPS-5"
+  },
+  {
+   "plik": "bejot-saar-sm-steps-5-2.webp",
+   "wariant": "SM-STEPS-5"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-2-1.webp",
+   "wariant": "SM-RS-2"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-2-2.webp",
+   "wariant": "SM-RS-2"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-2-3.webp",
+   "wariant": "SM-RS-2"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-2-4.webp",
+   "wariant": "SM-RS-2"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-2-5.webp",
+   "wariant": "SM-RS-2"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-2-6.webp",
+   "wariant": "SM-RS-2"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-4-1.webp",
+   "wariant": "SM-RS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-4-2.webp",
+   "wariant": "SM-RS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-4-3.webp",
+   "wariant": "SM-RS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-4-4.webp",
+   "wariant": "SM-RS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-4-5.webp",
+   "wariant": "SM-RS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-rs-4-6.webp",
+   "wariant": "SM-RS-4"
+  },
+  {
+   "plik": "bejot-saar-sm-ct-4-1.webp",
+   "wariant": "SM-CT-4"
+  },
+  {
+   "plik": "bejot-saar-sm-ct-5-1.webp",
+   "wariant": "SM-CT-5"
+  },
+  {
+   "plik": "bejot-saar-sm-ct-5-2.webp",
+   "wariant": "SM-CT-5"
+  },
+  {
+   "plik": "bejot-saar-sm-ct-5-3.webp",
+   "wariant": "SM-CT-5"
+  },
+  {
+   "plik": "bejot-saar-sm-hs-1x1-1.webp",
+   "wariant": "SM-HS-1X1"
+  },
+  {
+   "plik": "bejot-saar-sm-hs-1x2-1.webp",
+   "wariant": "SM-HS-1X2"
+  },
+  {
+   "plik": "bejot-saar-sm-hs-1x4-1.webp",
+   "wariant": "SM-HS-1X4"
+  },
+  {
+   "plik": "bejot-saar-sm-hs-2x2-1.webp",
+   "wariant": "SM-HS-2X2"
+  },
+  {
+   "plik": "bejot-saar-sm-hs-2x3-1.webp",
+   "wariant": "SM-HS-2X3"
+  },
+  {
+   "plik": "bejot-saar-sm-hs-3x1-1.webp",
+   "wariant": "SM-HS-3X1"
+  },
+  {
+   "plik": "bejot-saar-sm-hs-4x2-1.webp",
+   "wariant": "SM-HS-4X2"
+  },
+  {
+   "plik": "bejot-saar-arr-2.webp",
+   "wariant": ""
+  },
+  {
+   "plik": "bejot-saar-arr-3.webp",
+   "wariant": ""
+  }
+ ],
+ "cechy_kolekcji": [
+  {
+   "tytul": "Konstrukcja",
+   "tekst": "malowana proszkowo kolory (struktura): biały, czarny, grafit 7024S ●"
+  },
+  {
+   "tytul": "Normy",
+   "tekst": "EN 1021-2, EN 1021-1, EN 1021-1:2006, EN 1021-2:2006, EN 1021, PN-EN 717-1:2006"
+  }
+ ],
+ "materialy": [
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — SAAR STEPS (PDF)",
+   "plik": "bejot-installation-manual-saar-steps-2025-10.pdf"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — SAAR (PDF)",
+   "plik": "bejot-installation-manual-saar-2026-02.pdf"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Czyszczenie i konserwacja (PDF)",
+   "plik": "bejot-czyszczenie-konserwacja-2026-02.pdf"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja — zamek szyfrowy (PDF)",
+   "plik": "bejot-saar-zamek-szyfrowy.pdf"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — SAAR HANG (PDF)",
+   "plik": "bejot-saar-hang-instrukcja-montazu-pl-en.pdf"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja demontażu — moduły SAAR (PDF)",
+   "plik": "bejot-saar-modules-instrukcja-demontazu-pl-en.pdf"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — moduły SAAR (PDF)",
+   "plik": "bejot-saar-modules-instrukcja-montazu-pl-en.pdf"
+  }
+ ],
+ "wideo": [],
+ "kategorie": [
+  "przechowywanie"
+ ],
+ "kategorieLabel": [
+  "Przechowywanie"
+ ],
+ "faq": [
+  {
+   "pytanie": "Co oznacza 3X5 w kodzie?",
+   "odpowiedz": "Siatkę modułów: 3 kolumny × 5 rzędów.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy regał można powiesić na ścianie?",
+   "odpowiedz": "Tak — rodzina SM-HS (SAAR HANG), instrukcja montażu u producenta.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy szafki mają zamek?",
+   "odpowiedz": "Tak — zamek szyfrowy (instrukcja producenta).",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy regał może stać wolno jako ścianka działowa?",
+   "odpowiedz": "Tak — konstrukcja stalowa pozwala ustawić go wolnostojąco jako podział open space.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie kolory?",
+   "odpowiedz": "Biały, czarny, grafit 7024S (struktura). Siedziska tapicerowane wg wzornika Bejot.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaka jest gwarancja?",
+   "odpowiedz": "5 lat gwarancji producenta.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaki jest termin realizacji?",
+   "odpowiedz": "Standardowy termin realizacji to orientacyjnie 15–20 dni roboczych od akceptacji wyceny.",
+   "faqpage": true
+  }
+ ],
+ "faqpage": true,
+ "cechy": [
+  "Regał, szafka, wieszak i siedzisko w jednym systemie stalowym — dzieli open space i przechowuje.",
+  "22 kody: bazowe BS (3×1–5×5), z szafkami CS, schodkowe STEPS z siedziskiem, wiszące HS (HANG).",
+  "Stal malowana proszkowo: biały / czarny / grafit 7024S; zamek szyfrowy do szafek."
+ ],
+ "wymiary": null,
+ "opis_wariantow": "SM-BS-3X1, 3X3, 3X5, 4X3, 4X4, 5X5 (bazowe) SM-CS-4X5 (szafki) SM-SS-5X5 SM-STEPS-3/4/5 (schodkowe z siedziskiem) SM-RS-2/4 SM-CT-4/5 SM-HS-1X1, 1X2, 1X4, 2X2, 2X3, 3X1, 4X2 (wiszące).",
+ "seo": {
+  "title": "Saar Bejot modułowe regały stalowe | DB Meble",
+  "meta": "System Saar Bejot: modułowe regały stalowe z półkami, szafkami z zamkiem, wieszakami i siedziskami; wersje wolnostojące, schodkowe i wiszące. 22 warianty. Dystrybutor Bejot.",
+  "h1": "Saar — modułowe regały stalowe: półki, szafki, wieszaki, siedziska"
+ },
+ "cross_links": "Quadra (siedziska modułowe) · Plint (strefa z akustyką) · MDD lockery (przechowywanie)",
+ "pokrycie_galerii": {
+  "na_karcie": 39,
+  "u_producenta": "nie_sprawdzano",
+  "roznica": null,
+  "metoda": "bez scrape (kanon v2.2 §4: na_karcie>=producent dla galerii pelnej, na_karcie=39)"
+ },
+ "h1": "Saar",
+ "warstwa2_wzornik": {
+  "render": true,
+  "verified": true,
+  "grupy_cenowe": [
+   {
+    "grupa": 1,
+    "etykieta": "grupa 1",
+    "tkaniny": [
+     {
+      "nazwa": "Bond",
+      "swatche": [
+       {
+        "kod": "BD708",
+        "plik": "textures/bejot-bond-BD708.webp",
+        "hi": "textures/bejot-bond-BD708.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD048",
+        "plik": "textures/bejot-bond-BD048.webp",
+        "hi": "textures/bejot-bond-BD048.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD021",
+        "plik": "textures/bejot-bond-BD021.webp",
+        "hi": "textures/bejot-bond-BD021.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD032",
+        "plik": "textures/bejot-bond-BD032.webp",
+        "hi": "textures/bejot-bond-BD032.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD105",
+        "plik": "textures/bejot-bond-BD105.webp",
+        "hi": "textures/bejot-bond-BD105.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD078",
+        "plik": "textures/bejot-bond-BD078.webp",
+        "hi": "textures/bejot-bond-BD078.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD023",
+        "plik": "textures/bejot-bond-BD023.webp",
+        "hi": "textures/bejot-bond-BD023.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD033",
+        "plik": "textures/bejot-bond-BD033.webp",
+        "hi": "textures/bejot-bond-BD033.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD606",
+        "plik": "textures/bejot-bond-BD606.webp",
+        "hi": "textures/bejot-bond-BD606.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD003",
+        "plik": "textures/bejot-bond-BD003.webp",
+        "hi": "textures/bejot-bond-BD003.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD071",
+        "plik": "textures/bejot-bond-BD071.webp",
+        "hi": "textures/bejot-bond-BD071.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD006",
+        "plik": "textures/bejot-bond-BD006.webp",
+        "hi": "textures/bejot-bond-BD006.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD011",
+        "plik": "textures/bejot-bond-BD011.webp",
+        "hi": "textures/bejot-bond-BD011.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD404",
+        "plik": "textures/bejot-bond-BD404.webp",
+        "hi": "textures/bejot-bond-BD404.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD012",
+        "plik": "textures/bejot-bond-BD012.webp",
+        "hi": "textures/bejot-bond-BD012.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD005",
+        "plik": "textures/bejot-bond-BD005.webp",
+        "hi": "textures/bejot-bond-BD005.webp",
+        "verified": true
+       },
+       {
+        "kod": "BD008",
+        "plik": "textures/bejot-bond-BD008.webp",
+        "hi": "textures/bejot-bond-BD008.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Fenno",
+      "swatche": [
+       {
+        "kod": "FN012",
+        "plik": "textures/bejot-fenno-FN012.webp",
+        "hi": "textures/bejot-fenno-FN012.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN004",
+        "plik": "textures/bejot-fenno-FN004.webp",
+        "hi": "textures/bejot-fenno-FN004.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN005",
+        "plik": "textures/bejot-fenno-FN005.webp",
+        "hi": "textures/bejot-fenno-FN005.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN001",
+        "plik": "textures/bejot-fenno-FN001.webp",
+        "hi": "textures/bejot-fenno-FN001.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN009",
+        "plik": "textures/bejot-fenno-FN009.webp",
+        "hi": "textures/bejot-fenno-FN009.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN010",
+        "plik": "textures/bejot-fenno-FN010.webp",
+        "hi": "textures/bejot-fenno-FN010.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN002",
+        "plik": "textures/bejot-fenno-FN002.webp",
+        "hi": "textures/bejot-fenno-FN002.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN003",
+        "plik": "textures/bejot-fenno-FN003.webp",
+        "hi": "textures/bejot-fenno-FN003.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN011",
+        "plik": "textures/bejot-fenno-FN011.webp",
+        "hi": "textures/bejot-fenno-FN011.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN020",
+        "plik": "textures/bejot-fenno-FN020.webp",
+        "hi": "textures/bejot-fenno-FN020.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN019",
+        "plik": "textures/bejot-fenno-FN019.webp",
+        "hi": "textures/bejot-fenno-FN019.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN018",
+        "plik": "textures/bejot-fenno-FN018.webp",
+        "hi": "textures/bejot-fenno-FN018.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN017",
+        "plik": "textures/bejot-fenno-FN017.webp",
+        "hi": "textures/bejot-fenno-FN017.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN013",
+        "plik": "textures/bejot-fenno-FN013.webp",
+        "hi": "textures/bejot-fenno-FN013.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN014",
+        "plik": "textures/bejot-fenno-FN014.webp",
+        "hi": "textures/bejot-fenno-FN014.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN015",
+        "plik": "textures/bejot-fenno-FN015.webp",
+        "hi": "textures/bejot-fenno-FN015.webp",
+        "verified": true
+       },
+       {
+        "kod": "FN016",
+        "plik": "textures/bejot-fenno-FN016.webp",
+        "hi": "textures/bejot-fenno-FN016.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Keimo",
+      "swatche": [
+       {
+        "kod": "KA085",
+        "plik": "textures/bejot-keimo-KA085.webp",
+        "hi": "textures/bejot-keimo-KA085.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA006",
+        "plik": "textures/bejot-keimo-KA006.webp",
+        "hi": "textures/bejot-keimo-KA006.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA210",
+        "plik": "textures/bejot-keimo-KA210.webp",
+        "hi": "textures/bejot-keimo-KA210.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA250",
+        "plik": "textures/bejot-keimo-KA250.webp",
+        "hi": "textures/bejot-keimo-KA250.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA740",
+        "plik": "textures/bejot-keimo-KA740.webp",
+        "hi": "textures/bejot-keimo-KA740.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA710",
+        "plik": "textures/bejot-keimo-KA710.webp",
+        "hi": "textures/bejot-keimo-KA710.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA429",
+        "plik": "textures/bejot-keimo-KA429.webp",
+        "hi": "textures/bejot-keimo-KA429.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA143",
+        "plik": "textures/bejot-keimo-KA143.webp",
+        "hi": "textures/bejot-keimo-KA143.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA050",
+        "plik": "textures/bejot-keimo-KA050.webp",
+        "hi": "textures/bejot-keimo-KA050.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA035",
+        "plik": "textures/bejot-keimo-KA035.webp",
+        "hi": "textures/bejot-keimo-KA035.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA032",
+        "plik": "textures/bejot-keimo-KA032.webp",
+        "hi": "textures/bejot-keimo-KA032.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA040",
+        "plik": "textures/bejot-keimo-KA040.webp",
+        "hi": "textures/bejot-keimo-KA040.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA003",
+        "plik": "textures/bejot-keimo-KA003.webp",
+        "hi": "textures/bejot-keimo-KA003.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA120",
+        "plik": "textures/bejot-keimo-KA120.webp",
+        "hi": "textures/bejot-keimo-KA120.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA045",
+        "plik": "textures/bejot-keimo-KA045.webp",
+        "hi": "textures/bejot-keimo-KA045.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA755",
+        "plik": "textures/bejot-keimo-KA755.webp",
+        "hi": "textures/bejot-keimo-KA755.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA780",
+        "plik": "textures/bejot-keimo-KA780.webp",
+        "hi": "textures/bejot-keimo-KA780.webp",
+        "verified": true
+       },
+       {
+        "kod": "KA009",
+        "plik": "textures/bejot-keimo-KA009.webp",
+        "hi": "textures/bejot-keimo-KA009.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Lodge",
+      "swatche": [
+       {
+        "kod": "LG176",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG176.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG176.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG028",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG028.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG028.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG166",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG166.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG166.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG110",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG110.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG110.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG084",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG084.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG084.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG206",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG206.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG206.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG156",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG156.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG156.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG198",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG198.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG198.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG068",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG068.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG068.webp",
+        "verified": true
+       },
+       {
+        "kod": "LG104",
+        "plik": "textures/bejot-lodge-BEJOT_LODGE_LG104.webp",
+        "hi": "textures/bejot-lodge-BEJOT_LODGE_LG104.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 2,
+    "etykieta": "grupa 2",
+    "tkaniny": [
+     {
+      "nazwa": "Alaska",
+      "swatche": [
+       {
+        "kod": "AS009",
+        "plik": "textures/bejot-alaska-AS009.webp",
+        "hi": "textures/bejot-alaska-AS009.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS010",
+        "plik": "textures/bejot-alaska-AS010.webp",
+        "hi": "textures/bejot-alaska-AS010.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS004",
+        "plik": "textures/bejot-alaska-AS004.webp",
+        "hi": "textures/bejot-alaska-AS004.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS013",
+        "plik": "textures/bejot-alaska-AS013.webp",
+        "hi": "textures/bejot-alaska-AS013.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS005",
+        "plik": "textures/bejot-alaska-AS005.webp",
+        "hi": "textures/bejot-alaska-AS005.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS011",
+        "plik": "textures/bejot-alaska-AS011.webp",
+        "hi": "textures/bejot-alaska-AS011.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS016",
+        "plik": "textures/bejot-alaska-AS016.webp",
+        "hi": "textures/bejot-alaska-AS016.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS021",
+        "plik": "textures/bejot-alaska-AS021.webp",
+        "hi": "textures/bejot-alaska-AS021.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS022",
+        "plik": "textures/bejot-alaska-AS022.webp",
+        "hi": "textures/bejot-alaska-AS022.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS024",
+        "plik": "textures/bejot-alaska-AS024.webp",
+        "hi": "textures/bejot-alaska-AS024.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS025",
+        "plik": "textures/bejot-alaska-AS025.webp",
+        "hi": "textures/bejot-alaska-AS025.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS026",
+        "plik": "textures/bejot-alaska-AS026.webp",
+        "hi": "textures/bejot-alaska-AS026.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS027",
+        "plik": "textures/bejot-alaska-AS027.webp",
+        "hi": "textures/bejot-alaska-AS027.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS028",
+        "plik": "textures/bejot-alaska-AS028.webp",
+        "hi": "textures/bejot-alaska-AS028.webp",
+        "verified": true
+       },
+       {
+        "kod": "AS029",
+        "plik": "textures/bejot-alaska-AS029.webp",
+        "hi": "textures/bejot-alaska-AS029.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Alpa",
+      "swatche": [
+       {
+        "kod": "AP004",
+        "plik": "textures/bejot-alpa-AP004.webp",
+        "hi": "textures/bejot-alpa-AP004.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP005",
+        "plik": "textures/bejot-alpa-AP005.webp",
+        "hi": "textures/bejot-alpa-AP005.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP006",
+        "plik": "textures/bejot-alpa-AP006.webp",
+        "hi": "textures/bejot-alpa-AP006.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP002",
+        "plik": "textures/bejot-alpa-AP002.webp",
+        "hi": "textures/bejot-alpa-AP002.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP001",
+        "plik": "textures/bejot-alpa-AP001.webp",
+        "hi": "textures/bejot-alpa-AP001.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Charles",
+      "swatche": [
+       {
+        "kod": "CH024",
+        "plik": "textures/bejot-charles-CH024.webp",
+        "hi": "textures/bejot-charles-CH024.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH030",
+        "plik": "textures/bejot-charles-CH030.webp",
+        "hi": "textures/bejot-charles-CH030.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH006",
+        "plik": "textures/bejot-charles-CH006.webp",
+        "hi": "textures/bejot-charles-CH006.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH009",
+        "plik": "textures/bejot-charles-CH009.webp",
+        "hi": "textures/bejot-charles-CH009.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH041",
+        "plik": "textures/bejot-charles-CH041.webp",
+        "hi": "textures/bejot-charles-CH041.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH044",
+        "plik": "textures/bejot-charles-CH044.webp",
+        "hi": "textures/bejot-charles-CH044.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH045",
+        "plik": "textures/bejot-charles-CH045.webp",
+        "hi": "textures/bejot-charles-CH045.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH040",
+        "plik": "textures/bejot-charles-CH040.webp",
+        "hi": "textures/bejot-charles-CH040.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH038",
+        "plik": "textures/bejot-charles-CH038.webp",
+        "hi": "textures/bejot-charles-CH038.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH034",
+        "plik": "textures/bejot-charles-CH034.webp",
+        "hi": "textures/bejot-charles-CH034.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH032",
+        "plik": "textures/bejot-charles-CH032.webp",
+        "hi": "textures/bejot-charles-CH032.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH033",
+        "plik": "textures/bejot-charles-CH033.webp",
+        "hi": "textures/bejot-charles-CH033.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH005",
+        "plik": "textures/bejot-charles-CH005.webp",
+        "hi": "textures/bejot-charles-CH005.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH002",
+        "plik": "textures/bejot-charles-CH002.webp",
+        "hi": "textures/bejot-charles-CH002.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH001",
+        "plik": "textures/bejot-charles-CH001.webp",
+        "hi": "textures/bejot-charles-CH001.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Charles - Studio Design",
+      "swatche": [
+       {
+        "kod": "CH025",
+        "plik": "textures/bejot-charles-sd-CH025.webp",
+        "hi": "textures/bejot-charles-sd-CH025.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH031",
+        "plik": "textures/bejot-charles-sd-CH031.webp",
+        "hi": "textures/bejot-charles-sd-CH031.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH029",
+        "plik": "textures/bejot-charles-sd-CH029.webp",
+        "hi": "textures/bejot-charles-sd-CH029.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH028",
+        "plik": "textures/bejot-charles-sd-CH028.webp",
+        "hi": "textures/bejot-charles-sd-CH028.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH027",
+        "plik": "textures/bejot-charles-sd-CH027.webp",
+        "hi": "textures/bejot-charles-sd-CH027.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH036",
+        "plik": "textures/bejot-charles-sd-CH036.webp",
+        "hi": "textures/bejot-charles-sd-CH036.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH035",
+        "plik": "textures/bejot-charles-sd-CH035.webp",
+        "hi": "textures/bejot-charles-sd-CH035.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH037",
+        "plik": "textures/bejot-charles-sd-CH037.webp",
+        "hi": "textures/bejot-charles-sd-CH037.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH039",
+        "plik": "textures/bejot-charles-sd-CH039.webp",
+        "hi": "textures/bejot-charles-sd-CH039.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH042",
+        "plik": "textures/bejot-charles-sd-CH042.webp",
+        "hi": "textures/bejot-charles-sd-CH042.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH043",
+        "plik": "textures/bejot-charles-sd-CH043.webp",
+        "hi": "textures/bejot-charles-sd-CH043.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH016",
+        "plik": "textures/bejot-charles-sd-CH016.webp",
+        "hi": "textures/bejot-charles-sd-CH016.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH017",
+        "plik": "textures/bejot-charles-sd-CH017.webp",
+        "hi": "textures/bejot-charles-sd-CH017.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH018",
+        "plik": "textures/bejot-charles-sd-CH018.webp",
+        "hi": "textures/bejot-charles-sd-CH018.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH023",
+        "plik": "textures/bejot-charles-sd-CH023.webp",
+        "hi": "textures/bejot-charles-sd-CH023.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH019",
+        "plik": "textures/bejot-charles-sd-CH019.webp",
+        "hi": "textures/bejot-charles-sd-CH019.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH021",
+        "plik": "textures/bejot-charles-sd-CH021.webp",
+        "hi": "textures/bejot-charles-sd-CH021.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH020",
+        "plik": "textures/bejot-charles-sd-CH020.webp",
+        "hi": "textures/bejot-charles-sd-CH020.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH026",
+        "plik": "textures/bejot-charles-sd-CH026.webp",
+        "hi": "textures/bejot-charles-sd-CH026.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH013",
+        "plik": "textures/bejot-charles-sd-CH013.webp",
+        "hi": "textures/bejot-charles-sd-CH013.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH015",
+        "plik": "textures/bejot-charles-sd-CH015.webp",
+        "hi": "textures/bejot-charles-sd-CH015.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH011",
+        "plik": "textures/bejot-charles-sd-CH011.webp",
+        "hi": "textures/bejot-charles-sd-CH011.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH010",
+        "plik": "textures/bejot-charles-sd-CH010.webp",
+        "hi": "textures/bejot-charles-sd-CH010.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH003",
+        "plik": "textures/bejot-charles-sd-CH003.webp",
+        "hi": "textures/bejot-charles-sd-CH003.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH012",
+        "plik": "textures/bejot-charles-sd-CH012.webp",
+        "hi": "textures/bejot-charles-sd-CH012.webp",
+        "verified": true
+       },
+       {
+        "kod": "CH014",
+        "plik": "textures/bejot-charles-sd-CH014.webp",
+        "hi": "textures/bejot-charles-sd-CH014.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Cura",
+      "swatche": [
+       {
+        "kod": "CR158",
+        "plik": "textures/bejot-cura-CR158.webp",
+        "hi": "textures/bejot-cura-CR158.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR157",
+        "plik": "textures/bejot-cura-CR157.webp",
+        "hi": "textures/bejot-cura-CR157.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR160",
+        "plik": "textures/bejot-cura-CR160.webp",
+        "hi": "textures/bejot-cura-CR160.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR133",
+        "plik": "textures/bejot-cura-CR133.webp",
+        "hi": "textures/bejot-cura-CR133.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR012",
+        "plik": "textures/bejot-cura-CR012.webp",
+        "hi": "textures/bejot-cura-CR012.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR168",
+        "plik": "textures/bejot-cura-CR168.webp",
+        "hi": "textures/bejot-cura-CR168.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR169",
+        "plik": "textures/bejot-cura-CR169.webp",
+        "hi": "textures/bejot-cura-CR169.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR009",
+        "plik": "textures/bejot-cura-CR009.webp",
+        "hi": "textures/bejot-cura-CR009.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR882",
+        "plik": "textures/bejot-cura-CR882.webp",
+        "hi": "textures/bejot-cura-CR882.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR886",
+        "plik": "textures/bejot-cura-CR886.webp",
+        "hi": "textures/bejot-cura-CR886.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR667",
+        "plik": "textures/bejot-cura-CR667.webp",
+        "hi": "textures/bejot-cura-CR667.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR670",
+        "plik": "textures/bejot-cura-CR670.webp",
+        "hi": "textures/bejot-cura-CR670.webp",
+        "verified": true
+       },
+       {
+        "kod": "CR099",
+        "plik": "textures/bejot-cura-CR099.webp",
+        "hi": "textures/bejot-cura-CR099.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Pastel",
+      "swatche": [
+       {
+        "kod": "PA010",
+        "plik": "textures/bejot-pastel-PA010.webp",
+        "hi": "textures/bejot-pastel-PA010.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA352",
+        "plik": "textures/bejot-pastel-PA352.webp",
+        "hi": "textures/bejot-pastel-PA352.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA390",
+        "plik": "textures/bejot-pastel-PA390.webp",
+        "hi": "textures/bejot-pastel-PA390.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA060",
+        "plik": "textures/bejot-pastel-PA060.webp",
+        "hi": "textures/bejot-pastel-PA060.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA560",
+        "plik": "textures/bejot-pastel-PA560.webp",
+        "hi": "textures/bejot-pastel-PA560.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA065",
+        "plik": "textures/bejot-pastel-PA065.webp",
+        "hi": "textures/bejot-pastel-PA065.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA565",
+        "plik": "textures/bejot-pastel-PA565.webp",
+        "hi": "textures/bejot-pastel-PA565.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA736",
+        "plik": "textures/bejot-pastel-PA736.webp",
+        "hi": "textures/bejot-pastel-PA736.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA541",
+        "plik": "textures/bejot-pastel-PA541.webp",
+        "hi": "textures/bejot-pastel-PA541.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA653",
+        "plik": "textures/bejot-pastel-PA653.webp",
+        "hi": "textures/bejot-pastel-PA653.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA050",
+        "plik": "textures/bejot-pastel-PA050.webp",
+        "hi": "textures/bejot-pastel-PA050.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA550",
+        "plik": "textures/bejot-pastel-PA550.webp",
+        "hi": "textures/bejot-pastel-PA550.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA153",
+        "plik": "textures/bejot-pastel-PA153.webp",
+        "hi": "textures/bejot-pastel-PA153.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA854",
+        "plik": "textures/bejot-pastel-PA854.webp",
+        "hi": "textures/bejot-pastel-PA854.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA814",
+        "plik": "textures/bejot-pastel-PA814.webp",
+        "hi": "textures/bejot-pastel-PA814.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA555",
+        "plik": "textures/bejot-pastel-PA555.webp",
+        "hi": "textures/bejot-pastel-PA555.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA810",
+        "plik": "textures/bejot-pastel-PA810.webp",
+        "hi": "textures/bejot-pastel-PA810.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA571",
+        "plik": "textures/bejot-pastel-PA571.webp",
+        "hi": "textures/bejot-pastel-PA571.webp",
+        "verified": true
+       },
+       {
+        "kod": "PA833",
+        "plik": "textures/bejot-pastel-PA833.webp",
+        "hi": "textures/bejot-pastel-PA833.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Roccia",
+      "swatche": [
+       {
+        "kod": "RC454",
+        "plik": "textures/bejot-roccia-RC454.webp",
+        "hi": "textures/bejot-roccia-RC454.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC451",
+        "plik": "textures/bejot-roccia-RC451.webp",
+        "hi": "textures/bejot-roccia-RC451.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC353",
+        "plik": "textures/bejot-roccia-RC353.webp",
+        "hi": "textures/bejot-roccia-RC353.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC153",
+        "plik": "textures/bejot-roccia-RC153.webp",
+        "hi": "textures/bejot-roccia-RC153.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC851",
+        "plik": "textures/bejot-roccia-RC851.webp",
+        "hi": "textures/bejot-roccia-RC851.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC852",
+        "plik": "textures/bejot-roccia-RC852.webp",
+        "hi": "textures/bejot-roccia-RC852.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC551",
+        "plik": "textures/bejot-roccia-RC551.webp",
+        "hi": "textures/bejot-roccia-RC551.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC855",
+        "plik": "textures/bejot-roccia-RC855.webp",
+        "hi": "textures/bejot-roccia-RC855.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC655",
+        "plik": "textures/bejot-roccia-RC655.webp",
+        "hi": "textures/bejot-roccia-RC655.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC652",
+        "plik": "textures/bejot-roccia-RC652.webp",
+        "hi": "textures/bejot-roccia-RC652.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC653",
+        "plik": "textures/bejot-roccia-RC653.webp",
+        "hi": "textures/bejot-roccia-RC653.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC651",
+        "plik": "textures/bejot-roccia-RC651.webp",
+        "hi": "textures/bejot-roccia-RC651.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC152",
+        "plik": "textures/bejot-roccia-RC152.webp",
+        "hi": "textures/bejot-roccia-RC152.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC754",
+        "plik": "textures/bejot-roccia-RC754.webp",
+        "hi": "textures/bejot-roccia-RC754.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC712",
+        "plik": "textures/bejot-roccia-RC712.webp",
+        "hi": "textures/bejot-roccia-RC712.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC257",
+        "plik": "textures/bejot-roccia-RC257.webp",
+        "hi": "textures/bejot-roccia-RC257.webp",
+        "verified": true
+       },
+       {
+        "kod": "RC854",
+        "plik": "textures/bejot-roccia-RC854.webp",
+        "hi": "textures/bejot-roccia-RC854.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Valencia",
+      "swatche": [
+       {
+        "kod": "VL211",
+        "plik": "textures/bejot-valencia-VL_211.webp",
+        "hi": "textures/bejot-valencia-VL_211.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL619",
+        "plik": "textures/bejot-valencia-VL_619.webp",
+        "hi": "textures/bejot-valencia-VL_619.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL275",
+        "plik": "textures/bejot-valencia-VL_275.webp",
+        "hi": "textures/bejot-valencia-VL_275.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL262",
+        "plik": "textures/bejot-valencia-VL_262.webp",
+        "hi": "textures/bejot-valencia-VL_262.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL020",
+        "plik": "textures/bejot-valencia-VL_020.webp",
+        "hi": "textures/bejot-valencia-VL_020.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL217",
+        "plik": "textures/bejot-valencia-VL_217.webp",
+        "hi": "textures/bejot-valencia-VL_217.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL148",
+        "plik": "textures/bejot-valencia-VL148.webp",
+        "hi": "textures/bejot-valencia-VL148.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL440",
+        "plik": "textures/bejot-valencia-VL_440.webp",
+        "hi": "textures/bejot-valencia-VL_440.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL444",
+        "plik": "textures/bejot-valencia-VL_444.webp",
+        "hi": "textures/bejot-valencia-VL_444.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL501",
+        "plik": "textures/bejot-valencia-VL_501.webp",
+        "hi": "textures/bejot-valencia-VL_501.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL569",
+        "plik": "textures/bejot-valencia-VL_569.webp",
+        "hi": "textures/bejot-valencia-VL_569.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL369",
+        "plik": "textures/bejot-valencia-VL_369.webp",
+        "hi": "textures/bejot-valencia-VL_369.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL207",
+        "plik": "textures/bejot-valencia-VL_207.webp",
+        "hi": "textures/bejot-valencia-VL_207.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL445",
+        "plik": "textures/bejot-valencia-VL_445.webp",
+        "hi": "textures/bejot-valencia-VL_445.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL403",
+        "plik": "textures/bejot-valencia-VL_403.webp",
+        "hi": "textures/bejot-valencia-VL_403.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL935",
+        "plik": "textures/bejot-valencia-VL_935.webp",
+        "hi": "textures/bejot-valencia-VL_935.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 3,
+    "etykieta": "grupa 3",
+    "tkaniny": [
+     {
+      "nazwa": "Ally",
+      "swatche": [
+       {
+        "kod": "AL063",
+        "plik": "textures/bejot-ally-AL063.webp",
+        "hi": "textures/bejot-ally-AL063.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL124",
+        "plik": "textures/bejot-ally-AL124.webp",
+        "hi": "textures/bejot-ally-AL124.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL242",
+        "plik": "textures/bejot-ally-AL242.webp",
+        "hi": "textures/bejot-ally-AL242.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL261",
+        "plik": "textures/bejot-ally-AL261.webp",
+        "hi": "textures/bejot-ally-AL261.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL653",
+        "plik": "textures/bejot-ally-AL653.webp",
+        "hi": "textures/bejot-ally-AL653.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL430",
+        "plik": "textures/bejot-ally-AL430.webp",
+        "hi": "textures/bejot-ally-AL430.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL330",
+        "plik": "textures/bejot-ally-AL330.webp",
+        "hi": "textures/bejot-ally-AL330.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL730",
+        "plik": "textures/bejot-ally-AL730.webp",
+        "hi": "textures/bejot-ally-AL730.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL752",
+        "plik": "textures/bejot-ally-AL752.webp",
+        "hi": "textures/bejot-ally-AL752.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL770",
+        "plik": "textures/bejot-ally-AL770.webp",
+        "hi": "textures/bejot-ally-AL770.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Ally-Studio Design",
+      "swatche": [
+       {
+        "kod": "AL6954",
+        "plik": "textures/bejot-ally-studio-design-AL_6954.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6954.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6742",
+        "plik": "textures/bejot-ally-studio-design-AL_6742.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6742.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6540",
+        "plik": "textures/bejot-ally-studio-design-AL_6540.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6540.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6533",
+        "plik": "textures/bejot-ally-studio-design-AL_6533.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6533.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6563",
+        "plik": "textures/bejot-ally-studio-design-AL_6563.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6563.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6661",
+        "plik": "textures/bejot-ally-studio-design-AL_6661.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6661.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6780",
+        "plik": "textures/bejot-ally-studio-design-AL_6780.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6780.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6550",
+        "plik": "textures/bejot-ally-studio-design-AL_6550.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6550.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL5041",
+        "plik": "textures/bejot-ally-studio-design-AL_5041.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_5041.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL5822",
+        "plik": "textures/bejot-ally-studio-design-AL_5822.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_5822.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6035",
+        "plik": "textures/bejot-ally-studio-design-AL_6035.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6035.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL6043",
+        "plik": "textures/bejot-ally-studio-design-AL_6043.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_6043.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL5532",
+        "plik": "textures/bejot-ally-studio-design-AL_5532.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_5532.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL5881",
+        "plik": "textures/bejot-ally-studio-design-AL_5881.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_5881.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL5861",
+        "plik": "textures/bejot-ally-studio-design-AL_5861.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_5861.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL5051",
+        "plik": "textures/bejot-ally-studio-design-AL_5051.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_5051.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL4632",
+        "plik": "textures/bejot-ally-studio-design-AL_4632.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_4632.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL4532",
+        "plik": "textures/bejot-ally-studio-design-AL_4532.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_4532.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL4545",
+        "plik": "textures/bejot-ally-studio-design-AL_4545.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_4545.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL4443",
+        "plik": "textures/bejot-ally-studio-design-AL_4443.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_4443.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL4463",
+        "plik": "textures/bejot-ally-studio-design-AL_4463.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_4463.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL4080",
+        "plik": "textures/bejot-ally-studio-design-AL_4080.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_4080.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL3952",
+        "plik": "textures/bejot-ally-studio-design-AL_3952.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_3952.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL4060",
+        "plik": "textures/bejot-ally-studio-design-AL_4060.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_4060.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL3963",
+        "plik": "textures/bejot-ally-studio-design-AL_3963.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_3963.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL3744",
+        "plik": "textures/bejot-ally-studio-design-AL_3744.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_3744.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL3742",
+        "plik": "textures/bejot-ally-studio-design-AL_3742.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_3742.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL3543",
+        "plik": "textures/bejot-ally-studio-design-AL_3543.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_3543.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL3635",
+        "plik": "textures/bejot-ally-studio-design-AL_3635.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_3635.webp",
+        "verified": true
+       },
+       {
+        "kod": "AL3436",
+        "plik": "textures/bejot-ally-studio-design-AL_3436.webp",
+        "hi": "textures/bejot-ally-studio-design-AL_3436.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Alpa-Studio Design",
+      "swatche": [
+       {
+        "kod": "AP003",
+        "plik": "textures/bejot-alpa-studio-design-AP003.webp",
+        "hi": "textures/bejot-alpa-studio-design-AP003.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP011",
+        "plik": "textures/bejot-alpa-studio-design-AP011.webp",
+        "hi": "textures/bejot-alpa-studio-design-AP011.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP012",
+        "plik": "textures/bejot-alpa-studio-design-AP012.webp",
+        "hi": "textures/bejot-alpa-studio-design-AP012.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP009",
+        "plik": "textures/bejot-alpa-studio-design-AP009.webp",
+        "hi": "textures/bejot-alpa-studio-design-AP009.webp",
+        "verified": true
+       },
+       {
+        "kod": "AP008",
+        "plik": "textures/bejot-alpa-studio-design-AP008.webp",
+        "hi": "textures/bejot-alpa-studio-design-AP008.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Blazer",
+      "swatche": [
+       {
+        "kod": "CUZ90",
+        "plik": "textures/bejot-blazer-CUZ90.webp",
+        "hi": "textures/bejot-blazer-CUZ90.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ86",
+        "plik": "textures/bejot-blazer-CUZ86.webp",
+        "hi": "textures/bejot-blazer-CUZ86.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ47",
+        "plik": "textures/bejot-blazer-CUZ47.webp",
+        "hi": "textures/bejot-blazer-CUZ47.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ28",
+        "plik": "textures/bejot-blazer-CUZ28.webp",
+        "hi": "textures/bejot-blazer-CUZ28.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ30",
+        "plik": "textures/bejot-blazer-CUZ30.webp",
+        "hi": "textures/bejot-blazer-CUZ30.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ62",
+        "plik": "textures/bejot-blazer-CUZ62.webp",
+        "hi": "textures/bejot-blazer-CUZ62.webp",
+        "verified": true
+       },
+       {
+        "kod": "CUZ53",
+        "plik": "textures/bejot-blazer-CUZ53.webp",
+        "hi": "textures/bejot-blazer-CUZ53.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Cyber Studio Design",
+      "swatche": [
+       {
+        "kod": "CY311",
+        "plik": "textures/bejot-cyber-sd-CY311.webp",
+        "hi": "textures/bejot-cyber-sd-CY311.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY291",
+        "plik": "textures/bejot-cyber-sd-CY291.webp",
+        "hi": "textures/bejot-cyber-sd-CY291.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY191",
+        "plik": "textures/bejot-cyber-sd-CY191.webp",
+        "hi": "textures/bejot-cyber-sd-CY191.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY111",
+        "plik": "textures/bejot-cyber-sd-CY111.webp",
+        "hi": "textures/bejot-cyber-sd-CY111.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY201",
+        "plik": "textures/bejot-cyber-sd-CY201.webp",
+        "hi": "textures/bejot-cyber-sd-CY201.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY182",
+        "plik": "textures/bejot-cyber-sd-CY182.webp",
+        "hi": "textures/bejot-cyber-sd-CY182.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY211",
+        "plik": "textures/bejot-cyber-sd-CY211.webp",
+        "hi": "textures/bejot-cyber-sd-CY211.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY151",
+        "plik": "textures/bejot-cyber-sd-CY151.webp",
+        "hi": "textures/bejot-cyber-sd-CY151.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY271",
+        "plik": "textures/bejot-cyber-sd-CY271.webp",
+        "hi": "textures/bejot-cyber-sd-CY271.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY281",
+        "plik": "textures/bejot-cyber-sd-CY281.webp",
+        "hi": "textures/bejot-cyber-sd-CY281.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY221",
+        "plik": "textures/bejot-cyber-sd-CY221.webp",
+        "hi": "textures/bejot-cyber-sd-CY221.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY121",
+        "plik": "textures/bejot-cyber-sd-CY121.webp",
+        "hi": "textures/bejot-cyber-sd-CY121.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY141",
+        "plik": "textures/bejot-cyber-sd-CY141.webp",
+        "hi": "textures/bejot-cyber-sd-CY141.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY181",
+        "plik": "textures/bejot-cyber-sd-CY181.webp",
+        "hi": "textures/bejot-cyber-sd-CY181.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY131",
+        "plik": "textures/bejot-cyber-sd-CY131.webp",
+        "hi": "textures/bejot-cyber-sd-CY131.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY301",
+        "plik": "textures/bejot-cyber-sd-CY301.webp",
+        "hi": "textures/bejot-cyber-sd-CY301.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY171",
+        "plik": "textures/bejot-cyber-sd-CY171.webp",
+        "hi": "textures/bejot-cyber-sd-CY171.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY112",
+        "plik": "textures/bejot-cyber-sd-CY112.webp",
+        "hi": "textures/bejot-cyber-sd-CY112.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY231",
+        "plik": "textures/bejot-cyber-sd-CY231.webp",
+        "hi": "textures/bejot-cyber-sd-CY231.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY132",
+        "plik": "textures/bejot-cyber-sd-CY132.webp",
+        "hi": "textures/bejot-cyber-sd-CY132.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY212",
+        "plik": "textures/bejot-cyber-sd-CY212.webp",
+        "hi": "textures/bejot-cyber-sd-CY212.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY183",
+        "plik": "textures/bejot-cyber-sd-CY183.webp",
+        "hi": "textures/bejot-cyber-sd-CY183.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY161",
+        "plik": "textures/bejot-cyber-sd-CY161.webp",
+        "hi": "textures/bejot-cyber-sd-CY161.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY261",
+        "plik": "textures/bejot-cyber-sd-CY261.webp",
+        "hi": "textures/bejot-cyber-sd-CY261.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY241",
+        "plik": "textures/bejot-cyber-sd-CY241.webp",
+        "hi": "textures/bejot-cyber-sd-CY241.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY251",
+        "plik": "textures/bejot-cyber-sd-CY251.webp",
+        "hi": "textures/bejot-cyber-sd-CY251.webp",
+        "verified": true
+       },
+       {
+        "kod": "CY252",
+        "plik": "textures/bejot-cyber-sd-CY252.webp",
+        "hi": "textures/bejot-cyber-sd-CY252.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Easy Studio Design",
+      "swatche": [
+       {
+        "kod": "EA772",
+        "plik": "textures/bejot-easy-EA772.webp",
+        "hi": "textures/bejot-easy-EA772.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA145",
+        "plik": "textures/bejot-easy-EA145.webp",
+        "hi": "textures/bejot-easy-EA145.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA622",
+        "plik": "textures/bejot-easy-EA622.webp",
+        "hi": "textures/bejot-easy-EA622.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA124",
+        "plik": "textures/bejot-easy-EA124.webp",
+        "hi": "textures/bejot-easy-EA124.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA027",
+        "plik": "textures/bejot-easy-EA027.webp",
+        "hi": "textures/bejot-easy-EA027.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA918",
+        "plik": "textures/bejot-easy-EA918.webp",
+        "hi": "textures/bejot-easy-EA918.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA636",
+        "plik": "textures/bejot-easy-EA636.webp",
+        "hi": "textures/bejot-easy-EA636.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA036",
+        "plik": "textures/bejot-easy-EA036.webp",
+        "hi": "textures/bejot-easy-EA036.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA863",
+        "plik": "textures/bejot-easy-EA863.webp",
+        "hi": "textures/bejot-easy-EA863.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA831",
+        "plik": "textures/bejot-easy-EA831.webp",
+        "hi": "textures/bejot-easy-EA831.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA642",
+        "plik": "textures/bejot-easy-EA642.webp",
+        "hi": "textures/bejot-easy-EA642.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA454",
+        "plik": "textures/bejot-easy-EA454.webp",
+        "hi": "textures/bejot-easy-EA454.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA200",
+        "plik": "textures/bejot-easy-EA200.webp",
+        "hi": "textures/bejot-easy-EA200.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA380",
+        "plik": "textures/bejot-easy-EA380.webp",
+        "hi": "textures/bejot-easy-EA380.webp",
+        "verified": true
+       },
+       {
+        "kod": "EA900",
+        "plik": "textures/bejot-easy-EA900.webp",
+        "hi": "textures/bejot-easy-EA900.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Oceanic",
+      "swatche": [
+       {
+        "kod": "OOC12",
+        "plik": "textures/bejot-oceanic-OOC12.webp",
+        "hi": "textures/bejot-oceanic-OOC12.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC05",
+        "plik": "textures/bejot-oceanic-OOC05.webp",
+        "hi": "textures/bejot-oceanic-OOC05.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC16",
+        "plik": "textures/bejot-oceanic-OOC16.webp",
+        "hi": "textures/bejot-oceanic-OOC16.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC14",
+        "plik": "textures/bejot-oceanic-OOC14.webp",
+        "hi": "textures/bejot-oceanic-OOC14.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC04",
+        "plik": "textures/bejot-oceanic-OOC04.webp",
+        "hi": "textures/bejot-oceanic-OOC04.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC15",
+        "plik": "textures/bejot-oceanic-OOC15.webp",
+        "hi": "textures/bejot-oceanic-OOC15.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC11",
+        "plik": "textures/bejot-oceanic-OOC11.webp",
+        "hi": "textures/bejot-oceanic-OOC11.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC01",
+        "plik": "textures/bejot-oceanic-OOC01.webp",
+        "hi": "textures/bejot-oceanic-OOC01.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Silvertex",
+      "swatche": [
+       {
+        "kod": "SV424",
+        "plik": "textures/bejot-silvertex-SV424.webp",
+        "hi": "textures/bejot-silvertex-SV424.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV009",
+        "plik": "textures/bejot-silvertex-SV009.webp",
+        "hi": "textures/bejot-silvertex-SV009.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV001",
+        "plik": "textures/bejot-silvertex-SV001.webp",
+        "hi": "textures/bejot-silvertex-SV001.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV298",
+        "plik": "textures/bejot-silvertex-SV298.webp",
+        "hi": "textures/bejot-silvertex-SV298.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV662",
+        "plik": "textures/bejot-silvertex-SV662.webp",
+        "hi": "textures/bejot-silvertex-SV662.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV661",
+        "plik": "textures/bejot-silvertex-SV661.webp",
+        "hi": "textures/bejot-silvertex-SV661.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV064",
+        "plik": "textures/bejot-silvertex-SV064.webp",
+        "hi": "textures/bejot-silvertex-SV064.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV211",
+        "plik": "textures/bejot-silvertex-SV211.webp",
+        "hi": "textures/bejot-silvertex-SV211.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV065",
+        "plik": "textures/bejot-silvertex-SV065.webp",
+        "hi": "textures/bejot-silvertex-SV065.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV508",
+        "plik": "textures/bejot-silvertex-SV508.webp",
+        "hi": "textures/bejot-silvertex-SV508.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV010",
+        "plik": "textures/bejot-silvertex-SV010.webp",
+        "hi": "textures/bejot-silvertex-SV010.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV563",
+        "plik": "textures/bejot-silvertex-SV563.webp",
+        "hi": "textures/bejot-silvertex-SV563.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV031",
+        "plik": "textures/bejot-silvertex-SV031.webp",
+        "hi": "textures/bejot-silvertex-SV031.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV307",
+        "plik": "textures/bejot-silvertex-SV307.webp",
+        "hi": "textures/bejot-silvertex-SV307.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV067",
+        "plik": "textures/bejot-silvertex-SV067.webp",
+        "hi": "textures/bejot-silvertex-SV067.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV213",
+        "plik": "textures/bejot-silvertex-SV213.webp",
+        "hi": "textures/bejot-silvertex-SV213.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV289",
+        "plik": "textures/bejot-silvertex-SV289.webp",
+        "hi": "textures/bejot-silvertex-SV289.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV401",
+        "plik": "textures/bejot-silvertex-SV401.webp",
+        "hi": "textures/bejot-silvertex-SV401.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV402",
+        "plik": "textures/bejot-silvertex-SV402.webp",
+        "hi": "textures/bejot-silvertex-SV402.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV902",
+        "plik": "textures/bejot-silvertex-SV902.webp",
+        "hi": "textures/bejot-silvertex-SV902.webp",
+        "verified": true
+       },
+       {
+        "kod": "SV091",
+        "plik": "textures/bejot-silvertex-SV091.webp",
+        "hi": "textures/bejot-silvertex-SV091.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS19",
+        "plik": "textures/bejot-synergy-LDS19.webp",
+        "hi": "textures/bejot-synergy-LDS19.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS32",
+        "plik": "textures/bejot-synergy-LDS32.webp",
+        "hi": "textures/bejot-synergy-LDS32.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS33",
+        "plik": "textures/bejot-synergy-LDS33.webp",
+        "hi": "textures/bejot-synergy-LDS33.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS54",
+        "plik": "textures/bejot-synergy-LDS54.webp",
+        "hi": "textures/bejot-synergy-LDS54.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS49",
+        "plik": "textures/bejot-synergy-LDS49.webp",
+        "hi": "textures/bejot-synergy-LDS49.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS59",
+        "plik": "textures/bejot-synergy-LDS59.webp",
+        "hi": "textures/bejot-synergy-LDS59.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS56",
+        "plik": "textures/bejot-synergy-LDS56.webp",
+        "hi": "textures/bejot-synergy-LDS56.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS57",
+        "plik": "textures/bejot-synergy-LDS57.webp",
+        "hi": "textures/bejot-synergy-LDS57.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS63",
+        "plik": "textures/bejot-synergy-LDS63.webp",
+        "hi": "textures/bejot-synergy-LDS63.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS62",
+        "plik": "textures/bejot-synergy-LDS62.webp",
+        "hi": "textures/bejot-synergy-LDS62.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS87",
+        "plik": "textures/bejot-synergy-LDS87.webp",
+        "hi": "textures/bejot-synergy-LDS87.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS86",
+        "plik": "textures/bejot-synergy-LDS86.webp",
+        "hi": "textures/bejot-synergy-LDS86.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS73",
+        "plik": "textures/bejot-synergy-LDS73.webp",
+        "hi": "textures/bejot-synergy-LDS73.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS74",
+        "plik": "textures/bejot-synergy-LDS74.webp",
+        "hi": "textures/bejot-synergy-LDS74.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS08",
+        "plik": "textures/bejot-synergy-LDS08.webp",
+        "hi": "textures/bejot-synergy-LDS08.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS21",
+        "plik": "textures/bejot-synergy-LDS21.webp",
+        "hi": "textures/bejot-synergy-LDS21.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS16",
+        "plik": "textures/bejot-synergy-LDS16.webp",
+        "hi": "textures/bejot-synergy-LDS16.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS35",
+        "plik": "textures/bejot-synergy-LDS35.webp",
+        "hi": "textures/bejot-synergy-LDS35.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS17",
+        "plik": "textures/bejot-synergy-LDS17.webp",
+        "hi": "textures/bejot-synergy-LDS17.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS27",
+        "plik": "textures/bejot-synergy-LDS27.webp",
+        "hi": "textures/bejot-synergy-LDS27.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Synergy - Studio Design",
+      "swatche": [
+       {
+        "kod": "LDS75",
+        "plik": "textures/bejot-synergy-sd-LDS75.webp",
+        "hi": "textures/bejot-synergy-sd-LDS75.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS84",
+        "plik": "textures/bejot-synergy-sd-LDS84.webp",
+        "hi": "textures/bejot-synergy-sd-LDS84.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS85",
+        "plik": "textures/bejot-synergy-sd-LDS85.webp",
+        "hi": "textures/bejot-synergy-sd-LDS85.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS71",
+        "plik": "textures/bejot-synergy-sd-LDS71.webp",
+        "hi": "textures/bejot-synergy-sd-LDS71.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS80",
+        "plik": "textures/bejot-synergy-sd-LDS80.webp",
+        "hi": "textures/bejot-synergy-sd-LDS80.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS81",
+        "plik": "textures/bejot-synergy-sd-LDS81.webp",
+        "hi": "textures/bejot-synergy-sd-LDS81.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS82",
+        "plik": "textures/bejot-synergy-sd-LDS82.webp",
+        "hi": "textures/bejot-synergy-sd-LDS82.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS18",
+        "plik": "textures/bejot-synergy-sd-LDS18.webp",
+        "hi": "textures/bejot-synergy-sd-LDS18.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS22",
+        "plik": "textures/bejot-synergy-sd-LDS22.webp",
+        "hi": "textures/bejot-synergy-sd-LDS22.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS76",
+        "plik": "textures/bejot-synergy-sd-LDS76.webp",
+        "hi": "textures/bejot-synergy-sd-LDS76.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS78",
+        "plik": "textures/bejot-synergy-sd-LDS78.webp",
+        "hi": "textures/bejot-synergy-sd-LDS78.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS77",
+        "plik": "textures/bejot-synergy-sd-LDS77.webp",
+        "hi": "textures/bejot-synergy-sd-LDS77.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS79",
+        "plik": "textures/bejot-synergy-sd-LDS79.webp",
+        "hi": "textures/bejot-synergy-sd-LDS79.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS88",
+        "plik": "textures/bejot-synergy-sd-LDS88.webp",
+        "hi": "textures/bejot-synergy-sd-LDS88.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS70",
+        "plik": "textures/bejot-synergy-sd-LDS70.webp",
+        "hi": "textures/bejot-synergy-sd-LDS70.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS36",
+        "plik": "textures/bejot-synergy-sd-LDS36.webp",
+        "hi": "textures/bejot-synergy-sd-LDS36.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS72",
+        "plik": "textures/bejot-synergy-sd-LDS72.webp",
+        "hi": "textures/bejot-synergy-sd-LDS72.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS07",
+        "plik": "textures/bejot-synergy-sd-LDS07.webp",
+        "hi": "textures/bejot-synergy-sd-LDS07.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS66",
+        "plik": "textures/bejot-synergy-sd-LDS66.webp",
+        "hi": "textures/bejot-synergy-sd-LDS66.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS67",
+        "plik": "textures/bejot-synergy-sd-LDS67.webp",
+        "hi": "textures/bejot-synergy-sd-LDS67.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS05",
+        "plik": "textures/bejot-synergy-sd-LDS05.webp",
+        "hi": "textures/bejot-synergy-sd-LDS05.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS64",
+        "plik": "textures/bejot-synergy-sd-LDS64.webp",
+        "hi": "textures/bejot-synergy-sd-LDS64.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS68",
+        "plik": "textures/bejot-synergy-sd-LDS68.webp",
+        "hi": "textures/bejot-synergy-sd-LDS68.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS65",
+        "plik": "textures/bejot-synergy-sd-LDS65.webp",
+        "hi": "textures/bejot-synergy-sd-LDS65.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS55",
+        "plik": "textures/bejot-synergy-sd-LDS55.webp",
+        "hi": "textures/bejot-synergy-sd-LDS55.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS58",
+        "plik": "textures/bejot-synergy-sd-LDS58.webp",
+        "hi": "textures/bejot-synergy-sd-LDS58.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS61",
+        "plik": "textures/bejot-synergy-sd-LDS61.webp",
+        "hi": "textures/bejot-synergy-sd-LDS61.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS60",
+        "plik": "textures/bejot-synergy-sd-LDS60.webp",
+        "hi": "textures/bejot-synergy-sd-LDS60.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS50",
+        "plik": "textures/bejot-synergy-sd-LDS50.webp",
+        "hi": "textures/bejot-synergy-sd-LDS50.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS51",
+        "plik": "textures/bejot-synergy-sd-LDS51.webp",
+        "hi": "textures/bejot-synergy-sd-LDS51.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS52",
+        "plik": "textures/bejot-synergy-sd-LDS52.webp",
+        "hi": "textures/bejot-synergy-sd-LDS52.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS53",
+        "plik": "textures/bejot-synergy-sd-LDS53.webp",
+        "hi": "textures/bejot-synergy-sd-LDS53.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS47",
+        "plik": "textures/bejot-synergy-sd-LDS47.webp",
+        "hi": "textures/bejot-synergy-sd-LDS47.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS46",
+        "plik": "textures/bejot-synergy-sd-LDS46.webp",
+        "hi": "textures/bejot-synergy-sd-LDS46.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS43",
+        "plik": "textures/bejot-synergy-sd-LDS43.webp",
+        "hi": "textures/bejot-synergy-sd-LDS43.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS28",
+        "plik": "textures/bejot-synergy-sd-LDS28.webp",
+        "hi": "textures/bejot-synergy-sd-LDS28.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS44",
+        "plik": "textures/bejot-synergy-sd-LDS44.webp",
+        "hi": "textures/bejot-synergy-sd-LDS44.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS45",
+        "plik": "textures/bejot-synergy-sd-LDS45.webp",
+        "hi": "textures/bejot-synergy-sd-LDS45.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS23",
+        "plik": "textures/bejot-synergy-sd-LDS23.webp",
+        "hi": "textures/bejot-synergy-sd-LDS23.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS48",
+        "plik": "textures/bejot-synergy-sd-LDS48.webp",
+        "hi": "textures/bejot-synergy-sd-LDS48.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS37",
+        "plik": "textures/bejot-synergy-sd-LDS37.webp",
+        "hi": "textures/bejot-synergy-sd-LDS37.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS39",
+        "plik": "textures/bejot-synergy-sd-LDS39.webp",
+        "hi": "textures/bejot-synergy-sd-LDS39.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS26",
+        "plik": "textures/bejot-synergy-sd-LDS26.webp",
+        "hi": "textures/bejot-synergy-sd-LDS26.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS42",
+        "plik": "textures/bejot-synergy-sd-LDS42.webp",
+        "hi": "textures/bejot-synergy-sd-LDS42.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS34",
+        "plik": "textures/bejot-synergy-sd-LDS34.webp",
+        "hi": "textures/bejot-synergy-sd-LDS34.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS38",
+        "plik": "textures/bejot-synergy-sd-LDS38.webp",
+        "hi": "textures/bejot-synergy-sd-LDS38.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS31",
+        "plik": "textures/bejot-synergy-sd-LDS31.webp",
+        "hi": "textures/bejot-synergy-sd-LDS31.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS20",
+        "plik": "textures/bejot-synergy-sd-LDS20.webp",
+        "hi": "textures/bejot-synergy-sd-LDS20.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS24",
+        "plik": "textures/bejot-synergy-sd-LDS24.webp",
+        "hi": "textures/bejot-synergy-sd-LDS24.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS29",
+        "plik": "textures/bejot-synergy-sd-LDS29.webp",
+        "hi": "textures/bejot-synergy-sd-LDS29.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS25",
+        "plik": "textures/bejot-synergy-sd-LDS25.webp",
+        "hi": "textures/bejot-synergy-sd-LDS25.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS40",
+        "plik": "textures/bejot-synergy-sd-LDS40.webp",
+        "hi": "textures/bejot-synergy-sd-LDS40.webp",
+        "verified": true
+       },
+       {
+        "kod": "LDS69",
+        "plik": "textures/bejot-synergy-sd-LDS69.webp",
+        "hi": "textures/bejot-synergy-sd-LDS69.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Valencia - Studio Design",
+      "swatche": [
+       {
+        "kod": "VL2119",
+        "plik": "textures/bejot-valencia-sd-VL_2119.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2119.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL6438",
+        "plik": "textures/bejot-valencia-sd-VL_6438.webp",
+        "hi": "textures/bejot-valencia-sd-VL_6438.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL8415",
+        "plik": "textures/bejot-valencia-sd-VL_8415.webp",
+        "hi": "textures/bejot-valencia-sd-VL_8415.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL8438",
+        "plik": "textures/bejot-valencia-sd-VL_8438.webp",
+        "hi": "textures/bejot-valencia-sd-VL_8438.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL5451",
+        "plik": "textures/bejot-valencia-sd-VL_5451.webp",
+        "hi": "textures/bejot-valencia-sd-VL_5451.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL5041",
+        "plik": "textures/bejot-valencia-sd-VL_5041.webp",
+        "hi": "textures/bejot-valencia-sd-VL_5041.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2110",
+        "plik": "textures/bejot-valencia-sd-VL_2110.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2110.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2020",
+        "plik": "textures/bejot-valencia-sd-VL_2020.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2020.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL6012",
+        "plik": "textures/bejot-valencia-sd-VL_6012.webp",
+        "hi": "textures/bejot-valencia-sd-VL_6012.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2116",
+        "plik": "textures/bejot-valencia-sd-VL_2116.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2116.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL6013",
+        "plik": "textures/bejot-valencia-sd-VL_6013.webp",
+        "hi": "textures/bejot-valencia-sd-VL_6013.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL0035",
+        "plik": "textures/bejot-valencia-sd-VL_0035.webp",
+        "hi": "textures/bejot-valencia-sd-VL_0035.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL6003",
+        "plik": "textures/bejot-valencia-sd-VL_6003.webp",
+        "hi": "textures/bejot-valencia-sd-VL_6003.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2112",
+        "plik": "textures/bejot-valencia-sd-VL_2112.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2112.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2001",
+        "plik": "textures/bejot-valencia-sd-VL_2001.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2001.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2074",
+        "plik": "textures/bejot-valencia-sd-VL_2074.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2074.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL9245",
+        "plik": "textures/bejot-valencia-sd-VL_9245.webp",
+        "hi": "textures/bejot-valencia-sd-VL_9245.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2114",
+        "plik": "textures/bejot-valencia-sd-VL_2114.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2114.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2113",
+        "plik": "textures/bejot-valencia-sd-VL_2113.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2113.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2021",
+        "plik": "textures/bejot-valencia-sd-VL_2021.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2021.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2002",
+        "plik": "textures/bejot-valencia-sd-VL_2002.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2002.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL7001",
+        "plik": "textures/bejot-valencia-sd-VL_7001.webp",
+        "hi": "textures/bejot-valencia-sd-VL_7001.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL3001",
+        "plik": "textures/bejot-valencia-sd-VL_3001.webp",
+        "hi": "textures/bejot-valencia-sd-VL_3001.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL3067",
+        "plik": "textures/bejot-valencia-sd-VL_3067.webp",
+        "hi": "textures/bejot-valencia-sd-VL_3067.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL3068",
+        "plik": "textures/bejot-valencia-sd-VL_3068.webp",
+        "hi": "textures/bejot-valencia-sd-VL_3068.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2106",
+        "plik": "textures/bejot-valencia-sd-VL_2106.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2106.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL5056",
+        "plik": "textures/bejot-valencia-sd-VL_5056.webp",
+        "hi": "textures/bejot-valencia-sd-VL_5056.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL5057",
+        "plik": "textures/bejot-valencia-sd-VL_5057.webp",
+        "hi": "textures/bejot-valencia-sd-VL_5057.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL0337",
+        "plik": "textures/bejot-valencia-sd-VL_0337.webp",
+        "hi": "textures/bejot-valencia-sd-VL_0337.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL0370",
+        "plik": "textures/bejot-valencia-sd-VL_0370.webp",
+        "hi": "textures/bejot-valencia-sd-VL_0370.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL5065",
+        "plik": "textures/bejot-valencia-sd-VL_5065.webp",
+        "hi": "textures/bejot-valencia-sd-VL_5065.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL4042",
+        "plik": "textures/bejot-valencia-sd-VL_4042.webp",
+        "hi": "textures/bejot-valencia-sd-VL_4042.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL4020",
+        "plik": "textures/bejot-valencia-sd-VL_4020.webp",
+        "hi": "textures/bejot-valencia-sd-VL_4020.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2008",
+        "plik": "textures/bejot-valencia-sd-VL_2008.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2008.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL5032",
+        "plik": "textures/bejot-valencia-sd-VL_5032.webp",
+        "hi": "textures/bejot-valencia-sd-VL_5032.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL4043",
+        "plik": "textures/bejot-valencia-sd-VL_4043.webp",
+        "hi": "textures/bejot-valencia-sd-VL_4043.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL4052",
+        "plik": "textures/bejot-valencia-sd-VL_4052.webp",
+        "hi": "textures/bejot-valencia-sd-VL_4052.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL4002",
+        "plik": "textures/bejot-valencia-sd-VL_4002.webp",
+        "hi": "textures/bejot-valencia-sd-VL_4002.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL5002",
+        "plik": "textures/bejot-valencia-sd-VL_5002.webp",
+        "hi": "textures/bejot-valencia-sd-VL_5002.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL4001",
+        "plik": "textures/bejot-valencia-sd-VL_4001.webp",
+        "hi": "textures/bejot-valencia-sd-VL_4001.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL9001",
+        "plik": "textures/bejot-valencia-sd-VL_9001.webp",
+        "hi": "textures/bejot-valencia-sd-VL_9001.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL0034",
+        "plik": "textures/bejot-valencia-sd-VL_0034.webp",
+        "hi": "textures/bejot-valencia-sd-VL_0034.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2522",
+        "plik": "textures/bejot-valencia-sd-VL_2522.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2522.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL8020",
+        "plik": "textures/bejot-valencia-sd-VL_8020.webp",
+        "hi": "textures/bejot-valencia-sd-VL_8020.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL9607",
+        "plik": "textures/bejot-valencia-sd-VL_9607.webp",
+        "hi": "textures/bejot-valencia-sd-VL_9607.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL8032",
+        "plik": "textures/bejot-valencia-sd-VL_8032.webp",
+        "hi": "textures/bejot-valencia-sd-VL_8032.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL1049",
+        "plik": "textures/bejot-valencia-sd-VL_1049.webp",
+        "hi": "textures/bejot-valencia-sd-VL_1049.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL1020",
+        "plik": "textures/bejot-valencia-sd-VL_1020.webp",
+        "hi": "textures/bejot-valencia-sd-VL_1020.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL1050",
+        "plik": "textures/bejot-valencia-sd-VL_1050.webp",
+        "hi": "textures/bejot-valencia-sd-VL_1050.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL1001",
+        "plik": "textures/bejot-valencia-sd-VL_1001.webp",
+        "hi": "textures/bejot-valencia-sd-VL_1001.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL0002",
+        "plik": "textures/bejot-valencia-sd-VL_0002.webp",
+        "hi": "textures/bejot-valencia-sd-VL_0002.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL2115",
+        "plik": "textures/bejot-valencia-sd-VL_2115.webp",
+        "hi": "textures/bejot-valencia-sd-VL_2115.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL0033",
+        "plik": "textures/bejot-valencia-sd-VL_0033.webp",
+        "hi": "textures/bejot-valencia-sd-VL_0033.webp",
+        "verified": true
+       },
+       {
+        "kod": "VL0001",
+        "plik": "textures/bejot-valencia-sd-VL_0001.webp",
+        "hi": "textures/bejot-valencia-sd-VL_0001.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 4,
+    "etykieta": "grupa 4",
+    "tkaniny": [
+     {
+      "nazwa": "Oceanic-Studio Design",
+      "swatche": [
+       {
+        "kod": "OOC28",
+        "plik": "textures/bejot-oceanic-studio-design-OOC28.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC28.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC30",
+        "plik": "textures/bejot-oceanic-studio-design-OOC30.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC30.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC25",
+        "plik": "textures/bejot-oceanic-studio-design-OOC25.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC25.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC27",
+        "plik": "textures/bejot-oceanic-studio-design-OOC27.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC27.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC29",
+        "plik": "textures/bejot-oceanic-studio-design-OOC29.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC29.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC18",
+        "plik": "textures/bejot-oceanic-studio-design-OOC18.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC18.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC26",
+        "plik": "textures/bejot-oceanic-studio-design-OOC26.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC26.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC22",
+        "plik": "textures/bejot-oceanic-studio-design-OOC22.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC22.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC24",
+        "plik": "textures/bejot-oceanic-studio-design-OOC24.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC24.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC19",
+        "plik": "textures/bejot-oceanic-studio-design-OOC19.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC19.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC23",
+        "plik": "textures/bejot-oceanic-studio-design-OOC23.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC23.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC17",
+        "plik": "textures/bejot-oceanic-studio-design-OOC17.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC17.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC21",
+        "plik": "textures/bejot-oceanic-studio-design-OOC21.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC21.webp",
+        "verified": true
+       },
+       {
+        "kod": "OOC20",
+        "plik": "textures/bejot-oceanic-studio-design-OOC20.webp",
+        "hi": "textures/bejot-oceanic-studio-design-OOC20.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Remix - Studio Design",
+      "swatche": [
+       {
+        "kod": "RX996",
+        "plik": "textures/bejot-remix-studio-design-996.webp",
+        "hi": "textures/bejot-remix-studio-design-996.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX276",
+        "plik": "textures/bejot-remix-studio-design-276.webp",
+        "hi": "textures/bejot-remix-studio-design-276.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX796",
+        "plik": "textures/bejot-remix-studio-design-796.webp",
+        "hi": "textures/bejot-remix-studio-design-796.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX286",
+        "plik": "textures/bejot-remix-studio-design-286.webp",
+        "hi": "textures/bejot-remix-studio-design-286.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX296",
+        "plik": "textures/bejot-remix-studio-design-296.webp",
+        "hi": "textures/bejot-remix-studio-design-296.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX126",
+        "plik": "textures/bejot-remix-studio-design-126.webp",
+        "hi": "textures/bejot-remix-studio-design-126.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX326",
+        "plik": "textures/bejot-remix-studio-design-326.webp",
+        "hi": "textures/bejot-remix-studio-design-326.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX346",
+        "plik": "textures/bejot-remix-studio-design-346.webp",
+        "hi": "textures/bejot-remix-studio-design-346.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX196",
+        "plik": "textures/bejot-remix-studio-design-196.webp",
+        "hi": "textures/bejot-remix-studio-design-196.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX356",
+        "plik": "textures/bejot-remix-studio-design-356.webp",
+        "hi": "textures/bejot-remix-studio-design-356.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX266",
+        "plik": "textures/bejot-remix-studio-design-266.webp",
+        "hi": "textures/bejot-remix-studio-design-266.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX393",
+        "plik": "textures/bejot-remix-studio-design-393.webp",
+        "hi": "textures/bejot-remix-studio-design-393.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX173",
+        "plik": "textures/bejot-remix-studio-design-173.webp",
+        "hi": "textures/bejot-remix-studio-design-173.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX136",
+        "plik": "textures/bejot-remix-studio-design-136.webp",
+        "hi": "textures/bejot-remix-studio-design-136.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX606",
+        "plik": "textures/bejot-remix-studio-design-606.webp",
+        "hi": "textures/bejot-remix-studio-design-606.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX163",
+        "plik": "textures/bejot-remix-studio-design-163.webp",
+        "hi": "textures/bejot-remix-studio-design-163.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX906",
+        "plik": "textures/bejot-remix-studio-design-906.webp",
+        "hi": "textures/bejot-remix-studio-design-906.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX123",
+        "plik": "textures/bejot-remix-studio-design-123.webp",
+        "hi": "textures/bejot-remix-studio-design-123.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX733",
+        "plik": "textures/bejot-remix-studio-design-733.webp",
+        "hi": "textures/bejot-remix-studio-design-733.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX743",
+        "plik": "textures/bejot-remix-studio-design-743.webp",
+        "hi": "textures/bejot-remix-studio-design-743.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX762",
+        "plik": "textures/bejot-remix-studio-design-762.webp",
+        "hi": "textures/bejot-remix-studio-design-762.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX773",
+        "plik": "textures/bejot-remix-studio-design-773.webp",
+        "hi": "textures/bejot-remix-studio-design-773.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX866",
+        "plik": "textures/bejot-remix-studio-design-866.webp",
+        "hi": "textures/bejot-remix-studio-design-866.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX716",
+        "plik": "textures/bejot-remix-studio-design-716.webp",
+        "hi": "textures/bejot-remix-studio-design-716.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX836",
+        "plik": "textures/bejot-remix-studio-design-836.webp",
+        "hi": "textures/bejot-remix-studio-design-836.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX816",
+        "plik": "textures/bejot-remix-studio-design-816.webp",
+        "hi": "textures/bejot-remix-studio-design-816.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX823",
+        "plik": "textures/bejot-remix-studio-design-823.webp",
+        "hi": "textures/bejot-remix-studio-design-823.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX113",
+        "plik": "textures/bejot-remix-studio-design-113.webp",
+        "hi": "textures/bejot-remix-studio-design-113.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX223",
+        "plik": "textures/bejot-remix-studio-design-223.webp",
+        "hi": "textures/bejot-remix-studio-design-223.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX923",
+        "plik": "textures/bejot-remix-studio-design-923.webp",
+        "hi": "textures/bejot-remix-studio-design-923.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX912",
+        "plik": "textures/bejot-remix-studio-design-912.webp",
+        "hi": "textures/bejot-remix-studio-design-912.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX933",
+        "plik": "textures/bejot-remix-studio-design-933.webp",
+        "hi": "textures/bejot-remix-studio-design-933.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX942",
+        "plik": "textures/bejot-remix-studio-design-942.webp",
+        "hi": "textures/bejot-remix-studio-design-942.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX412",
+        "plik": "textures/bejot-remix-studio-design-412.webp",
+        "hi": "textures/bejot-remix-studio-design-412.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX842",
+        "plik": "textures/bejot-remix-studio-design-842.webp",
+        "hi": "textures/bejot-remix-studio-design-842.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX982",
+        "plik": "textures/bejot-remix-studio-design-982.webp",
+        "hi": "textures/bejot-remix-studio-design-982.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX973",
+        "plik": "textures/bejot-remix-studio-design-973.webp",
+        "hi": "textures/bejot-remix-studio-design-973.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX873",
+        "plik": "textures/bejot-remix-studio-design-873.webp",
+        "hi": "textures/bejot-remix-studio-design-873.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX753",
+        "plik": "textures/bejot-remix-studio-design-753.webp",
+        "hi": "textures/bejot-remix-studio-design-753.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX852",
+        "plik": "textures/bejot-remix-studio-design-852.webp",
+        "hi": "textures/bejot-remix-studio-design-852.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX143",
+        "plik": "textures/bejot-remix-studio-design-143.webp",
+        "hi": "textures/bejot-remix-studio-design-143.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX722",
+        "plik": "textures/bejot-remix-studio-design-722.webp",
+        "hi": "textures/bejot-remix-studio-design-722.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX133",
+        "plik": "textures/bejot-remix-studio-design-133.webp",
+        "hi": "textures/bejot-remix-studio-design-133.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX682",
+        "plik": "textures/bejot-remix-studio-design-682.webp",
+        "hi": "textures/bejot-remix-studio-design-682.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX242",
+        "plik": "textures/bejot-remix-studio-design-242.webp",
+        "hi": "textures/bejot-remix-studio-design-242.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX233",
+        "plik": "textures/bejot-remix-studio-design-233.webp",
+        "hi": "textures/bejot-remix-studio-design-233.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX962",
+        "plik": "textures/bejot-remix-studio-design-962.webp",
+        "hi": "textures/bejot-remix-studio-design-962.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX422",
+        "plik": "textures/bejot-remix-studio-design-422.webp",
+        "hi": "textures/bejot-remix-studio-design-422.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX433",
+        "plik": "textures/bejot-remix-studio-design-433.webp",
+        "hi": "textures/bejot-remix-studio-design-433.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX252",
+        "plik": "textures/bejot-remix-studio-design-252.webp",
+        "hi": "textures/bejot-remix-studio-design-252.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX443",
+        "plik": "textures/bejot-remix-studio-design-443.webp",
+        "hi": "textures/bejot-remix-studio-design-443.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX452",
+        "plik": "textures/bejot-remix-studio-design-452.webp",
+        "hi": "textures/bejot-remix-studio-design-452.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX406",
+        "plik": "textures/bejot-remix-studio-design-406.webp",
+        "hi": "textures/bejot-remix-studio-design-406.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX612",
+        "plik": "textures/bejot-remix-studio-design-612.webp",
+        "hi": "textures/bejot-remix-studio-design-612.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX516",
+        "plik": "textures/bejot-remix-studio-design-516.webp",
+        "hi": "textures/bejot-remix-studio-design-516.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX543",
+        "plik": "textures/bejot-remix-studio-design-543.webp",
+        "hi": "textures/bejot-remix-studio-design-543.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX536",
+        "plik": "textures/bejot-remix-studio-design-536.webp",
+        "hi": "textures/bejot-remix-studio-design-536.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX643",
+        "plik": "textures/bejot-remix-studio-design-643.webp",
+        "hi": "textures/bejot-remix-studio-design-643.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX653",
+        "plik": "textures/bejot-remix-studio-design-653.webp",
+        "hi": "textures/bejot-remix-studio-design-653.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX632",
+        "plik": "textures/bejot-remix-studio-design-632.webp",
+        "hi": "textures/bejot-remix-studio-design-632.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX566",
+        "plik": "textures/bejot-remix-studio-design-566.webp",
+        "hi": "textures/bejot-remix-studio-design-566.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX662",
+        "plik": "textures/bejot-remix-studio-design-662.webp",
+        "hi": "textures/bejot-remix-studio-design-662.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX373",
+        "plik": "textures/bejot-remix-studio-design-373.webp",
+        "hi": "textures/bejot-remix-studio-design-373.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX686",
+        "plik": "textures/bejot-remix-studio-design-686.webp",
+        "hi": "textures/bejot-remix-studio-design-686.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX783",
+        "plik": "textures/bejot-remix-studio-design-783.webp",
+        "hi": "textures/bejot-remix-studio-design-783.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX672",
+        "plik": "textures/bejot-remix-studio-design-672.webp",
+        "hi": "textures/bejot-remix-studio-design-672.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX152",
+        "plik": "textures/bejot-remix-studio-design-152.webp",
+        "hi": "textures/bejot-remix-studio-design-152.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX954",
+        "plik": "textures/bejot-remix-studio-design-954.webp",
+        "hi": "textures/bejot-remix-studio-design-954.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX362",
+        "plik": "textures/bejot-remix-studio-design-362.webp",
+        "hi": "textures/bejot-remix-studio-design-362.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX183",
+        "plik": "textures/bejot-remix-studio-design-183.webp",
+        "hi": "textures/bejot-remix-studio-design-183.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX383",
+        "plik": "textures/bejot-remix-studio-design-383.webp",
+        "hi": "textures/bejot-remix-studio-design-383.webp",
+        "verified": true
+       },
+       {
+        "kod": "RX692",
+        "plik": "textures/bejot-remix-studio-design-692.webp",
+        "hi": "textures/bejot-remix-studio-design-692.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grupa": 5,
+    "etykieta": "grupa 5",
+    "tkaniny": [
+     {
+      "nazwa": "Steelcut Trio 3 - Studio Design",
+      "swatche": [
+       {
+        "kod": "SC466",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-466.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-466.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC453",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-453.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-453.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC446",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-446.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-446.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC236",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-236.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-236.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC506",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-506.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-506.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC436",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-436.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-436.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC576",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-576.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-576.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC515",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-515.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-515.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC526",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-526.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-526.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC533",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-533.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-533.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC553",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-553.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-553.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC686",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-686.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-686.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC666",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-666.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-666.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC636",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-636.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-636.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC336",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-336.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-336.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC776",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-776.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-776.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC796",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-796.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-796.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC756",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-756.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-756.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC953",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-953.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-953.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC946",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-946.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-946.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC213",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-213.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-213.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC226",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-226.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-226.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC426",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-426.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-426.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC645",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-645.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-645.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC383",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-383.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-383.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC883",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-883.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-883.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC976",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-976.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-976.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC966",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-966.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-966.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC996",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-996.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-996.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC983",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-983.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-983.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC713",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-713.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-713.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC865",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-865.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-865.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC746",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-746.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-746.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC716",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-716.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-716.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC616",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-616.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-616.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC416",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-416.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-416.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC806",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-806.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-806.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC246",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-246.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-246.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC276",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-276.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-276.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC376",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-376.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-376.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC176",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-176.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-176.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC476",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-476.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-476.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC266",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-266.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-266.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC253",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-253.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-253.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC153",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-153.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-153.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC916",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-916.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-916.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC113",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-113.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-113.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC906",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-906.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-906.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC205",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-205.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-205.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC105",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-105.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-105.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC133",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-133.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-133.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC124",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-124.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-124.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC283",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-283.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-283.webp",
+        "verified": true
+       },
+       {
+        "kod": "SC195",
+        "plik": "textures/bejot-steelcut-trio-3-studio-design-195.webp",
+        "hi": "textures/bejot-steelcut-trio-3-studio-design-195.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "osie": []
+ },
+ "hasCatalog": "hub"
+}

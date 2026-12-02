@@ -1,0 +1,608 @@
+{
+ "schema_version": "1.0",
+ "id": "mdd-color",
+ "status": "ready",
+ "archetyp": "szafa",
+ "producent": "MDD",
+ "kolekcja": "Color",
+ "zdjecie_glowne": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-6.webp",
+ "opis_nadrzedny": "Color to szafa, w której front jest kolorem, nie tłem. Sześć kodów w trzech wysokościach — 777, 1129 i 1833 mm — przy stałej szerokości 801 mm i głębokości 432 mm; wersje z K mają zamek. Front z kolorowego HPL w trzech odcieniach otwiera się systemem Push-to-Open, bez uchwytu: naciśnięcie i drzwi odskakują, płaszczyzna zostaje gładka. Producent pisze, że szafa ma „przyciągać uwagę i ożywiać pomieszczenie\" — w praktyce to mebel, który w open space robi za kolor strefy, a w szkole czy recepcji zastępuje ścianę w kolorze.\n\nKonstrukcja z płyty melaminowanej: wieniec górny 28 mm, korpus i ściana tylna 18 mm, obrzeża ABS 2 mm; front melamina lub HPL 18 mm. Półki 18 mm z zabezpieczeniem przed wysunięciem i nośnością 70 kg/m² — ponad dwa razy więcej niż w Standard, więc Color nadaje się na segregatory w pełnych rzędach. Zamek patentowy. Stopki 27 mm z regulacją poziomu od wewnątrz w zakresie 5 mm; opcjonalnie cokół metalowy M009 aluminium półmat albo wieniec górny A800GT z płyty 28 mm i szkłem LACOBEL 4 mm — blat szafy staje się wtedy powierzchnią odkładczą, po której da się przesuwać rzeczy bez rys.\n\nWzornik: 6 kolorów wieńców i korpusu w MFC, 3 kolory frontu HPL. Producent podkreśla „maksymalne możliwości dostosowania\": rozstaw półek, kolory, nóżki i akcesoria wybiera się w konfiguracji, więc dwie szafy Color w jednym biurze mogą wyglądać jak dwa różne meble. Wysokość 1833 mm to pełna szafa na cztery rzędy segregatorów; 777 mm — szafka pod parapet lub przy biurku. Wyprodukowano w Polsce.\n\nSześć kodów z rysunkami wymiarowymi z konfiguratora MDD w karcie. DB Meble — autoryzowany dystrybutor MDD: dobór koloru frontu do palety biura, konfiguracja, wycena dealerska. Do biur, szkół, uczelni, warsztatów i lokali usługowych.",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "mdd",
+   "przechowywanie"
+  ],
+  "nazwa_kategorii": "Przechowywanie",
+  "podkategoria_slug": "szafy",
+  "podkategoria_nazwa": "Szafy"
+ },
+ "kategorie": [
+  "przechowywanie"
+ ],
+ "termin_realizacji": {
+  "wartosc": "ok. 15 dni roboczych",
+  "verified": false
+ },
+ "warianty": [
+  {
+   "kod": "A2104HZ",
+   "nazwa": "Color A2104HZ",
+   "klasa": "szafa",
+   "domyslny": true,
+   "opis_db": "",
+   "specyfikacja": {
+    "material": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "PN-EN 14073-2:2006"
+     ],
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "801 × 432 × 777 mm",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "46,38 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "mdd-color-A2104HZ-wymiary.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "A2104HZK",
+   "nazwa": "Color A2104HZK",
+   "klasa": "szafa",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "material": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "PN-EN 14073-2:2006"
+     ],
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "801 × 432 × 777 mm",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "55 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "mdd-color-A2104HZK-wymiary.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "A3104HZ",
+   "nazwa": "Color A3104HZ",
+   "klasa": "szafa",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "material": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "PN-EN 14073-2:2006"
+     ],
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "801 × 432 × 1129 mm",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "64,5 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "mdd-color-A3104HZ-wymiary.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "A3104HZK",
+   "nazwa": "Color A3104HZK",
+   "klasa": "szafa",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "material": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "PN-EN 14073-2:2006"
+     ],
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "801 × 432 × 1129 mm",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "67 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "mdd-color-A3104HZK-wymiary.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "A5104HZ",
+   "nazwa": "Color A5104HZ",
+   "klasa": "szafa",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "material": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "PN-EN 14073-2:2006"
+     ],
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "801 × 432 × 1833 mm",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "115,55 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "mdd-color-A5104HZ-wymiary.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "A5104HZK",
+   "nazwa": "Color A5104HZK",
+   "klasa": "szafa",
+   "domyslny": false,
+   "opis_db": "",
+   "specyfikacja": {
+    "material": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "Wieniec górny - płyta melaminowana 28 mm, obrzeża ABS 2 mm;\nKorpus - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nŚciana tylna - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nFront - system \"Push-to-Open\", płyta melaminowana/HPL 18 mm;\nZamek patentowy;\nPółka - płyta melaminowana 18 mm, zabezpieczenie przed przypadkowym wysunięciem, obrzeże ABS 2 mm, max. obciażenie 70 kg/m²;\nWieniec dolny - płyta melaminowana 18 mm, obrzeża ABS 2 mm;\nStopki 27 mm - regulacja poziomu od wewnątrz w zakresie 5 mm;\n(opcja): cokół metalowy - kolor: M009 aluminium półmat;\n(opcja): wieniec górny A800GT - płyta melaminowana 28 mm + szkło LACOBEL 4 mm;\nWyprodukowano w Polsce, w Unii Europejskiej",
+     "verified": true
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "PN-EN 14073-2:2006"
+     ],
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "801 × 432 × 1833 mm",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "129 kg",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "mdd-color-A5104HZK-wymiary.svg",
+   "zdjecia": {
+    "wzorzec": null,
+    "lista": []
+   },
+   "atrybuty_porownania": {
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-6.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "11_ddsc01667x2.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "799x1200"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-1.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "9_complementary_offer_storage_mdd_2__2.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "799x1200"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-2.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "12_dsc01709x.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "1280x853"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-3.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "storages-cabinet-mdd-light-grey_1.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "900x1200"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-4.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "10_complementary_offer_storage_mdd_3__1.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "799x1200"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-5.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "storages-standard-cabinet-bookcase-mdd-light-grey-_1__1.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "900x1200"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-7.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "storages-standard-cabinet-bookcase-mdd-light-grey-_2__1.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "900x1200"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-8.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "20260309_mdd_sarp_0577_5.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "900x1200"
+  },
+  {
+   "plik": "_zdjecia_ogi/mdd-color/bank/mdd-color-mddpl-9.webp",
+   "wariant": "",
+   "podpis": "Color · szafa biurowa · MDD",
+   "zrodlo_nazwa": "8_complementary_offer_storage_mdd_1__1.jpg",
+   "zrodlo_bank": "mdd.eu produkt (packshoty studyjne)",
+   "px": "799x1200"
+  }
+ ],
+ "cechy_kolekcji": [
+  "Front z kolorowego HPL z systemem Push-to-Open — bez uchwytu, gładka płaszczyzna w trzech odcieniach",
+  "Trzy wysokości 777 / 1129 / 1833 mm przy module 801 × 432 mm; półki 70 kg/m²",
+  "Opcja wieńca ze szkłem LACOBEL 4 mm i cokołu metalowego — blat szafy jako powierzchnia odkładcza"
+ ],
+ "materialy": [
+  {
+   "typ": "katalog",
+   "nazwa": "Katalog — Meble uzupełniające (szafy · kontenery)",
+   "plik": "_mat_mdd_store/complementary-offer-2_17.pdf",
+   "okladka": "_mat_thumbs/complementary-offer-2_17.jpg"
+  },
+  {
+   "typ": "lookbook",
+   "nazwa": "Lookbook MDD",
+   "plik": "_mat_mdd_store/mdd_lookbook.pdf",
+   "okladka": "_mat_thumbs/mdd_lookbook.jpg"
+  },
+  {
+   "typ": "zasady",
+   "nazwa": "Zasady użytkowania i karta bezpieczeństwa — szafy biurowe",
+   "plik": "_mat_mdd_store/Szafy-biurowe-karta-bezpieczenstwa-203.pdf",
+   "okladka": "_mat_thumbs/Szafy-biurowe-karta-bezpieczenstwa-203.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — A2104HZ",
+   "plik": "_mat_mdd_store/instrukcje/mdd-color-A2104HZ.pdf",
+   "okladka": "_mat_thumbs/mdd-color-A2104HZ.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — A3104HZ",
+   "plik": "_mat_mdd_store/instrukcje/mdd-color-A3104HZ.pdf",
+   "okladka": "_mat_thumbs/mdd-color-A3104HZ.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — A5104HZ",
+   "plik": "_mat_mdd_store/instrukcje/mdd-color-A5104HZ.pdf",
+   "okladka": "_mat_thumbs/mdd-color-A5104HZ.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — A2104HZK",
+   "plik": "_mat_mdd_store/instrukcje/mdd-color-A2104HZK.pdf",
+   "okladka": "_mat_thumbs/mdd-color-A2104HZK.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — A3104HZK",
+   "plik": "_mat_mdd_store/instrukcje/mdd-color-A3104HZK.pdf",
+   "okladka": "_mat_thumbs/mdd-color-A3104HZK.jpg"
+  },
+  {
+   "typ": "instrukcja",
+   "nazwa": "Instrukcja montażu — A5104HZK",
+   "plik": "_mat_mdd_store/instrukcje/mdd-color-A5104HZK.pdf",
+   "okladka": "_mat_thumbs/mdd-color-A5104HZK.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "pytanie": "Jak działa Push-to-Open?",
+   "odpowiedz": "Naciśnięcie frontu zwalnia zatrzask i drzwi odskakują — bez uchwytu. Zamek patentowy w wersjach K blokuje front w pozycji zamkniętej.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie kolory frontu?",
+   "odpowiedz": "Trzy odcienie HPL z wzornika MDD; wieńce i korpus w sześciu kolorach MFC.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Ile wytrzymują półki?",
+   "odpowiedz": "70 kg/m² — pełne rzędy segregatorów na każdej półce; półki zabezpieczone przed wysunięciem.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Do czego jest wieniec ze szkłem?",
+   "odpowiedz": "A800GT to blat szafy z hartowanym szkłem LACOBEL 4 mm — odporny na zarysowania, do szaf niskich używanych jako powierzchnia odkładcza.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy jest wersja z zamkiem?",
+   "odpowiedz": "Tak — kody z K (A2104HZK, A3104HZK, A5104HZK) mają zamek patentowy.",
+   "poziom": "produkt",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Atesty, gwarancja, termin?",
+   "odpowiedz": "Atesty i certyfikaty przekazujemy na etapie oferty; warunki gwarancji MDD oraz termin realizacji potwierdzamy w ofercie.",
+   "poziom": "produkt",
+   "faqpage": true
+  }
+ ],
+ "meta": {},
+ "pokrycie_galerii": {
+  "na_karcie": 9,
+  "u_producenta": 9,
+  "roznica": "hero = packshot producenta (bylo: render konfiguratora); galeria 9 packshotow"
+ },
+ "warstwa2_wzornik": {
+  "render": true,
+  "verified": true,
+  "grupy_cenowe": [],
+  "osie": [
+   {
+    "nazwa": "Kolor wieńców (MFC)",
+    "typ": "wykonczenie",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "Kolor wieńców (MFC)",
+      "probki": [
+       {
+        "kod": "jasny-szary",
+        "nazwa": "Jasny szary",
+        "plik": "textures/mdd-mfc-jasny-szary.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "czarny",
+        "nazwa": "Czarny",
+        "plik": "textures/mdd-mfc-czarny.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "aluminium-satinato",
+        "nazwa": "Aluminium satinato",
+        "plik": "textures/mdd-mfc-aluminium-satinato.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "bialy-pastel",
+        "nazwa": "Biały pastel",
+        "plik": "textures/mdd-mfc-bialy-pastel.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "antracyt",
+        "nazwa": "Antracyt",
+        "plik": "textures/mdd-mfc-antracyt.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "bezowy-mat",
+        "nazwa": "Beżowy mat",
+        "plik": "textures/mdd-mfc-bezowy-mat.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nazwa": "Kolor korpusu (MFC)",
+    "typ": "wykonczenie",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "Kolor korpusu (MFC)",
+      "probki": [
+       {
+        "kod": "jasny-szary",
+        "nazwa": "Jasny szary",
+        "plik": "textures/mdd-mfc-jasny-szary.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "czarny",
+        "nazwa": "Czarny",
+        "plik": "textures/mdd-mfc-czarny.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "aluminium-satinato",
+        "nazwa": "Aluminium satinato",
+        "plik": "textures/mdd-mfc-aluminium-satinato.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "bialy-pastel",
+        "nazwa": "Biały pastel",
+        "plik": "textures/mdd-mfc-bialy-pastel.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "antracyt",
+        "nazwa": "Antracyt",
+        "plik": "textures/mdd-mfc-antracyt.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "bezowy-mat",
+        "nazwa": "Beżowy mat",
+        "plik": "textures/mdd-mfc-bezowy-mat.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nazwa": "Kolor frontu (HPL, Push-to-Open)",
+    "typ": "wykonczenie",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "Kolor frontu (HPL, Push-to-Open)",
+      "probki": [
+       {
+        "kod": "hpl-0175",
+        "nazwa": "Truflowy mat NCS S5005-Y50R",
+        "plik": "textures/mdd-mfc-hpl-0175.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "hpl-0176",
+        "nazwa": "Czerwony mat NCS S4050-Y50R",
+        "plik": "textures/mdd-mfc-hpl-0176.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       },
+       {
+        "kod": "hpl-0177",
+        "nazwa": "Szary mat NCS S2000-N",
+        "plik": "textures/mdd-mfc-hpl-0177.jpg",
+        "verified": true,
+        "zrodlo_koloru": "mdd-swatch"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
