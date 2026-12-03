@@ -1,0 +1,2495 @@
+{
+ "schema_version": "1.0",
+ "id": "profim-bit",
+ "status": "ready",
+ "producent": "Profim",
+ "gwarancja": "5 lat gwarancji",
+ "kolekcja": "Bit",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "profim",
+   "krzesla-konferencyjne"
+  ],
+  "nazwa_kategorii": "Krzesła konferencyjne",
+  "podkategoria_slug": "do-spotkan",
+  "podkategoria_nazwa": "Do spotkań"
+ },
+ "termin_realizacji": {
+  "orientacyjny_dni_rob": "15–20",
+  "extended_dodatkowo": "ok. 2 tygodnie",
+  "zobowiazujacy": false
+ },
+ "warianty": [
+  {
+   "kod": "550HC",
+   "nazwa": "Bit 550HC",
+   "klasa": "konferencyjne",
+   "wyroznik": "Bit 550HC",
+   "wycena_label": "Bit 550HC",
+   "domyslny": true,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne. kółka uniwersalne",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "waga_netto": {
+     "wartosc": "5,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "9,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "550HC, 550HC 2P - 5 szt",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "560 × 540 × 790 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-550hc.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-550hc-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-550hc-1.webp",
+     "profim-bit-550hc-2.webp",
+     "profim-bit-550hc-3.webp",
+     "profim-bit-550hc-4.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": "5,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "550H",
+   "nazwa": "Bit 550H",
+   "klasa": "konferencyjne",
+   "wyroznik": "Bit 550H",
+   "wycena_label": "Bit 550H",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "5,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "9,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "550H, 550H 2P - 5 szt",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "560 × 540 × 790 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-550h.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-550h-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-550h-1.webp",
+     "profim-bit-550h-2.webp",
+     "profim-bit-550h-3.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": "5,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "gabinetowy",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "550V",
+   "nazwa": "Bit 550V",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 550V",
+   "wycena_label": "Bit 550V",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "550V - 7,5 kg 550V 2P - 8,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "550V - 11,5 kg 550V 2P - 12,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "550V, 550V 2P - 3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 520 × 820 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-550v.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-550v-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-550v-1.webp",
+     "profim-bit-550v-2.webp",
+     "profim-bit-550v-3.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": "550V - 7,5 kg 550V 2P - 8,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "555H",
+   "nazwa": "Bit 555H",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 555H",
+   "wycena_label": "Bit 555H",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "siatkowe Rodzaje siatek oparcia: RUNNER",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "555H - 5,5 kg 555H 2P - 6,0 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "555H - 9,5 kg 555H 2P - 10 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "555H, 555H 2P - 5 szt",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "560 × 570 × 820 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-555h.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-555h-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-555h-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatkowe",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "555H - 5,5 kg 555H 2P - 6,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "555V",
+   "nazwa": "Bit 555V",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 555V",
+   "wycena_label": "Bit 555V",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "siatkowe Rodzaje siatek oparcia: RUNNER – kolor czarny, szary, biały",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "555V - 7,5 kg 555V 2P - 8,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "555V - 11,5 kg 555V 2P - 12,5 kg Cechy kolekcji wersja na płozie lub nogach możliwość sztaplowania opcja łączenia w rzędy do wyboru plastikowe lub tapicerowanie siedzisko oraz plastikowe, siatkowe lub tapicerowane oparcie",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "dodatkowe": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 550 × 850 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-555v.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-555v-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-555v-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatkowe",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "555V - 7,5 kg 555V 2P - 8,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "560H",
+   "nazwa": "Bit 560H",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 560H",
+   "wycena_label": "Bit 560H",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "nakładka tapicerowana - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "560H - 6,5 kg 560H 2P - 7,0 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "560H - 10,5 kg 560H 2P - 11,0 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "560H, 560H 2P - 3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "560 × 540 × 790 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-560h.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-560h-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-560h-1.webp",
+     "profim-bit-560h-2.webp",
+     "profim-bit-560h-3.webp",
+     "profim-bit-560h-4.webp",
+     "profim-bit-560h-5.webp",
+     "profim-bit-560h-6.webp",
+     "profim-bit-560h-7.webp",
+     "profim-bit-560h-8.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": "560H - 6,5 kg 560H 2P - 7,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "560V",
+   "nazwa": "Bit 560V",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 560V",
+   "wycena_label": "Bit 560V",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa, czarne",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "nakładka tapicerowana - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "560V - 8,0 kg 560V 2P - 9,0 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "560V - 12,0 kg 560V 2P - 13,0 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 520 × 820 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-560v.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-560v-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-560v-1.webp",
+     "profim-bit-560v-2.webp",
+     "profim-bit-560v-3.webp",
+     "profim-bit-560v-4.webp",
+     "profim-bit-560v-5.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": null,
+     "verified": false
+    },
+    "waga_kg": {
+     "wartosc": "560V - 8,0 kg 560V 2P - 9,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "570H",
+   "nazwa": "Bit 570H",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 570H",
+   "wycena_label": "Bit 570H",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa z nakładką tapicerowaną - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "nakładka tapicerowana - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "570H - 7,0 kg 570H 2P - 7,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "570H - 11,0 kg 570H 2P - 11,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "570H, 570H 2P - 3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "560 × 540 × 790 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-570h.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-570h-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-570h-1.webp",
+     "profim-bit-570h-2.webp",
+     "profim-bit-570h-3.webp",
+     "profim-bit-570h-4.webp",
+     "profim-bit-570h-5.webp",
+     "profim-bit-570h-6.webp",
+     "profim-bit-570h-7.webp",
+     "profim-bit-570h-8.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "570H - 7,0 kg 570H 2P - 7,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "570V",
+   "nazwa": "Bit 570V",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 570V",
+   "wycena_label": "Bit 570V",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "z tworzywa z nakładką tapicerowaną - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "nakładka tapicerowana - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "570V - 8,5 kg 570V 2P - 9,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "570V - 12,5 kg 570V 2P - 13,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 520 × 820 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-570v.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-570v-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-570v-1.webp",
+     "profim-bit-570v-2.webp",
+     "profim-bit-570v-3.webp",
+     "profim-bit-570v-4.webp",
+     "profim-bit-570v-5.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "570V - 8,5 kg 570V 2P - 9,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "575H",
+   "nazwa": "Bit 575H",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 575H",
+   "wycena_label": "Bit 575H",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "siatkowe Rodzaje siatek oparcia: RUNNER",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "nakładka tapicerowana - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "575H - 6,5 kg 575H 2P - 7,0 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "575H - 10,5 kg 575H 2P - 11,0 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "560 × 570 × 820 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-575h.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-575h-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-575h-1.webp",
+     "profim-bit-575h-2.webp",
+     "profim-bit-575h-3.webp",
+     "profim-bit-575h-4.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatkowe",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "575H - 6,5 kg 575H 2P - 7,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "575V",
+   "nazwa": "Bit 575V",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 575V",
+   "wycena_label": "Bit 575V",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "siatkowe Rodzaje siatek oparcia: RUNNER",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "nakładka tapicerowana - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "575V - 8,0 kg 575V 2P - 9,0 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "575V - 12,0 kg 575V 2P - 13,0 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": "3 szt.",
+     "verified": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 550 × 850 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-575v.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-575v-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-575v-1.webp",
+     "profim-bit-575v-2.webp",
+     "profim-bit-575v-3.webp",
+     "profim-bit-575v-4.webp",
+     "profim-bit-575v-5.webp",
+     "profim-bit-575v-6.webp",
+     "profim-bit-575v-7.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "siatkowe",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "575V - 8,0 kg 575V 2P - 9,0 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "580H",
+   "nazwa": "Bit 580H",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 580H",
+   "wycena_label": "Bit 580H",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "tapicerowane w całości, sklejka liściasta - pianka cięta - gęstość 25 kg/m3",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "tapicerowane w całości, sklejka liściasta - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "580H - 7 kg 580H 2P - 7,5 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "580H - 11,5 kg 580H 2P - 12 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "560 × 570 × 820 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-580h.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-580h-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-580h-1.webp",
+     "profim-bit-580h-2.webp",
+     "profim-bit-580h-3.webp",
+     "profim-bit-580h-4.webp",
+     "profim-bit-580h-5.webp",
+     "profim-bit-580h-6.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "580H - 7 kg 580H 2P - 7,5 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "580V",
+   "nazwa": "Bit 580V",
+   "klasa": "audytoryjne",
+   "wyroznik": "Bit 580V",
+   "wycena_label": "Bit 580V",
+   "domyslny": false,
+   "opis_db": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+   "specyfikacja": {
+    "oparcie": {
+     "wartosc": "tapicerowane w całości, sklejka liściasta - pianka cięta - gęstość 25 kg/m3",
+     "verified": true
+    },
+    "siedzisko": {
+     "wartosc": "tapicerowane w całości, sklejka liściasta - pianka cięta - gęstość 35 kg/m3",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "Rura metalowa o przekroju fi 22 mm.",
+     "verified": true
+    },
+    "wersje_kolorystyczne": {
+     "wartosc": "MetallicPro, Czarny RAL 9005, Biały RAL 9016, Ciemnozielony RAL 6004, Granatowy RAL 5003, Burgund RAL 3005, Salvia/Zielony RAL 6021, Niebieski RAL 5014, Terakota RAL 3012, Jasnoszary, Szary, Chrom.",
+     "verified": true
+    },
+    "blat": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "podlokietniki": {
+     "wartosc": "Twarde, z tworzywa, czarne.",
+     "verified": true
+    },
+    "stopki": {
+     "wartosc": "standard - stopki z wkładką filcową (do podłóg twardych) opcja - stopki z wkładką teflonową (uniwersalne)",
+     "verified": true
+    },
+    "waga_netto": {
+     "wartosc": "580V - 9,5 kg 580V 2P - 10 kg",
+     "verified": true
+    },
+    "waga_brutto": {
+     "wartosc": "580V - 14 kg 580V 2P - 14,5 kg",
+     "verified": true
+    },
+    "sztaplowanie": {
+     "wartosc": null,
+     "verified": false,
+     "nd": true
+    },
+    "dodatkowe": {
+     "wartosc": "łączenie w rzędy",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "550 × 540 × 850 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "Greenguard Gold",
+      "Greenguard",
+      "GS"
+     ],
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-bit-dims-580v.svg",
+   "zdjecia": {
+    "wzorzec": "profim-bit-580v-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-bit-580v-1.webp",
+     "profim-bit-580v-2.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "typ_oparcia": {
+     "wartosc": "tapicerowane",
+     "verified": true
+    },
+    "waga_kg": {
+     "wartosc": "580V - 9,5 kg 580V 2P - 10 kg",
+     "verified": true
+    },
+    "segment": {
+     "wartosc": "audytoryjny",
+     "verified": true
+    },
+    "podlokietniki": {
+     "wartosc": null,
+     "verified": false
+    },
+    "zaglowek": {
+     "wartosc": null,
+     "verified": false
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  }
+ ],
+ "galeria": [
+  {
+   "plik": "profim-bit-550h-g1.webp",
+   "wariant": "550H",
+   "rola": "packshot"
+  },
+  {
+   "plik": "profim-bit-550h-g2.webp",
+   "wariant": "550H"
+  },
+  {
+   "plik": "profim-bit-550hc-g1.webp",
+   "wariant": "550HC"
+  },
+  {
+   "plik": "profim-bit-550hc-g2.webp",
+   "wariant": "550HC"
+  },
+  {
+   "plik": "profim-bit-550hc-g3.webp",
+   "wariant": "550HC"
+  },
+  {
+   "plik": "profim-bit-550v-g1.webp",
+   "wariant": "550V"
+  },
+  {
+   "plik": "profim-bit-550v-g2.webp",
+   "wariant": "550V"
+  },
+  {
+   "plik": "profim-bit-560h-g1.webp",
+   "wariant": "560H"
+  },
+  {
+   "plik": "profim-bit-560h-g2.webp",
+   "wariant": "560H"
+  },
+  {
+   "plik": "profim-bit-560h-g3.webp",
+   "wariant": "560H"
+  },
+  {
+   "plik": "profim-bit-560h-g4.webp",
+   "wariant": "560H"
+  },
+  {
+   "plik": "profim-bit-560v-g1.webp",
+   "wariant": "560V"
+  },
+  {
+   "plik": "profim-bit-560v-g2.webp",
+   "wariant": "560V"
+  },
+  {
+   "plik": "profim-bit-560v-g3.webp",
+   "wariant": "560V"
+  },
+  {
+   "plik": "profim-bit-560v-g4.webp",
+   "wariant": "560V"
+  },
+  {
+   "plik": "profim-bit-570h-g1.webp",
+   "wariant": "570H"
+  },
+  {
+   "plik": "profim-bit-570h-g2.webp",
+   "wariant": "570H"
+  },
+  {
+   "plik": "profim-bit-570h-g3.webp",
+   "wariant": "570H"
+  },
+  {
+   "plik": "profim-bit-570h-g4.webp",
+   "wariant": "570H"
+  },
+  {
+   "plik": "profim-bit-570v-g1.webp",
+   "wariant": "570V"
+  },
+  {
+   "plik": "profim-bit-570v-g2.webp",
+   "wariant": "570V"
+  },
+  {
+   "plik": "profim-bit-570v-g3.webp",
+   "wariant": "570V"
+  },
+  {
+   "plik": "profim-bit-570v-g4.webp",
+   "wariant": "570V"
+  },
+  {
+   "plik": "profim-bit-575h-g1.webp",
+   "wariant": "575H"
+  },
+  {
+   "plik": "profim-bit-575h-g2.webp",
+   "wariant": "575H"
+  },
+  {
+   "plik": "profim-bit-575h-g3.webp",
+   "wariant": "575H"
+  },
+  {
+   "plik": "profim-bit-575v-g1.webp",
+   "wariant": "575V"
+  },
+  {
+   "plik": "profim-bit-575v-g2.webp",
+   "wariant": "575V"
+  },
+  {
+   "plik": "profim-bit-575v-g3.webp",
+   "wariant": "575V"
+  },
+  {
+   "plik": "profim-bit-575v-g4.webp",
+   "wariant": "575V"
+  },
+  {
+   "plik": "profim-bit-580h-g1.webp",
+   "wariant": "580H"
+  },
+  {
+   "plik": "profim-bit-580h-g2.webp",
+   "wariant": "580H"
+  },
+  {
+   "plik": "profim-bit-580h-g3.webp",
+   "wariant": "580H"
+  },
+  {
+   "plik": "profim-bit-580h-g4.webp",
+   "wariant": "580H"
+  },
+  {
+   "plik": "profim-bit-580v-g1.webp",
+   "wariant": "580V"
+  }
+ ],
+ "cechy_kolekcji": [],
+ "materialy": [
+  {
+   "typ": "wzornik",
+   "nazwa": "Wzornik tkanin Profim (PDF)",
+   "plik": "profim-wzornik-tkanin.pdf",
+   "okladka": "profim-wzornik-tkanin-okladka.webp"
+  },
+  {
+   "typ": "wzornik",
+   "nazwa": "Karta kolorów standardowych Profim (PDF)",
+   "plik": "profim-karta-kolorow.pdf",
+   "okladka": "profim-karta-kolorow-okladka.webp"
+  },
+  {
+   "typ": "katalog",
+   "nazwa": "Katalog ogólny Profim — Seating Book (PDF)",
+   "plik": "profim-katalog-ogolny.pdf",
+   "okladka": "profim-katalog-ogolny-okladka.webp"
+  }
+ ],
+ "wideo": [],
+ "wybor_klienta": {
+  "produkt": "Xenon",
+  "wariant": "11",
+  "tkanina": null,
+  "ilosc": 1,
+  "konfiguracja": {}
+ },
+ "kontakt": {
+  "telefon": "+48506147435",
+  "telefon_display": "506 147 435",
+  "email": "dbmeble@dbmeble.pl",
+  "cta": "Umów konsultację"
+ },
+ "archetyp": "krzeslo-konferencyjne-stale",
+ "opis_nadrzedny": "Wszechstronne krzesło konferencyjne do sal każdej wielkości — sprawdza się też w biurze i poczekalni. Prosta forma siedziska i oparcia, możliwość sztaplowania i łączenia w rzędy. Szeroki wybór wykończeń: od plastiku, przez siatkę, po pełną tapicerkę — dopasujesz je do charakteru i budżetu sali.",
+ "kategorie": [
+  "krzesla-konferencyjne"
+ ],
+ "segmenty": [
+  "audytoryjny",
+  "gabinetowy"
+ ],
+ "uzupelniajace": [],
+ "faqpage": true,
+ "faq": [
+  {
+   "pytanie": "Czym różnią się modele 550–580?",
+   "odpowiedz": "Oparciem: z tworzywa (czarne), siatkowe RUNNER (czarna, szara lub biała siatka), z nakładką tapicerowaną lub tapicerowane w całości na sklejce. Litera to podstawa: H — cztery nogi, V — płoza, HC — cztery nogi na kółkach.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Które oparcie do sali konferencyjnej?",
+   "odpowiedz": "Siatkowe RUNNER przewiewa i sprawdza się przy całodniowych spotkaniach; tapicerowane w całości daje najwięcej komfortu i wygląd bliższy fotelom; z tworzywa jest najłatwiejsze w czyszczeniu — do stołówek i poczekalni.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy Bit ma podłokietniki?",
+   "odpowiedz": "Tak — twarde, z tworzywa, czarne; w wersji HC także kółka uniwersalne.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Z czego jest stelaż i w jakich kolorach?",
+   "odpowiedz": "Rura stalowa fi 22 mm w kolorach MetallicPro, czarnym, białym, ciemnozielonym, granatowym, burgundowym, salvia, niebieskim, terakocie, szarościach lub chromie.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaka jest gwarancja?",
+   "odpowiedz": "Profim udziela na Bit 5 lat gwarancji.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jaki jest termin realizacji?",
+   "odpowiedz": "Termin realizacji Bit wynosi zwykle 15–20 dni roboczych; dokładny termin potwierdzamy przy zamówieniu.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie certyfikaty ma Bit?",
+   "odpowiedz": "Bit ma certyfikaty: Möbelfakta, Greenguard Gold, GS.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie stopki są dostępne?",
+   "odpowiedz": "Standard — stopki z wkładką filcową (podłogi twarde), opcja — teflonowe uniwersalne.",
+   "faqpage": true
+  }
+ ],
+ "pokrycie_galerii": {
+  "na_karcie": 35,
+  "u_producenta": "main_photo/wariant (API 500 dla pelnej galerii)",
+  "roznica": null
+ },
+ "h1": "Bit",
+ "warstwa2_wzornik": {
+  "render": false,
+  "grupy_cenowe": [
+   {
+    "grupa": 0,
+    "etykieta": "grupa 0 — podstawowa",
+    "tkaniny": [
+     {
+      "nazwa": "Alba",
+      "swatche": [
+       {
+        "kod": "3005",
+        "plik": "profim-tk-alba-01.webp"
+       },
+       {
+        "kod": "6005",
+        "plik": "profim-tk-alba-02.webp"
+       },
+       {
+        "kod": "6026",
+        "plik": "profim-tk-alba-03.webp"
+       },
+       {
+        "kod": "6031",
+        "plik": "profim-tk-alba-04.webp"
+       },
+       {
+        "kod": "7026",
+        "plik": "profim-tk-alba-05.webp"
+       },
+       {
+        "kod": "8003",
+        "plik": "profim-tk-alba-06.webp"
+       },
+       {
+        "kod": "8010",
+        "plik": "profim-tk-alba-07.webp"
+       },
+       {
+        "kod": "8078",
+        "plik": "profim-tk-alba-08.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Evo",
+      "swatche": [
+       {
+        "kod": "EV1",
+        "plik": "profim-tk-evo-01.webp",
+        "hi": "textures/hi-evo-EV1.webp"
+       },
+       {
+        "kod": "EV14",
+        "plik": "profim-tk-evo-02.webp",
+        "hi": "textures/hi-evo-EV14.webp"
+       },
+       {
+        "kod": "EV11",
+        "plik": "profim-tk-evo-03.webp",
+        "hi": "textures/hi-evo-EV11.webp"
+       },
+       {
+        "kod": "EV25",
+        "plik": "profim-tk-evo-04.webp",
+        "hi": "textures/hi-evo-EV25.webp"
+       },
+       {
+        "kod": "EV10",
+        "plik": "profim-tk-evo-05.webp"
+       },
+       {
+        "kod": "EV2",
+        "plik": "profim-tk-evo-06.webp"
+       },
+       {
+        "kod": "EV24",
+        "plik": "profim-tk-evo-07.webp"
+       },
+       {
+        "kod": "EV5",
+        "plik": "profim-tk-evo-08.webp",
+        "hi": "textures/hi-evo-EV5.webp"
+       }
+      ],
+      "duza": "profim-tk-evo-duza.webp"
+     },
+     {
+      "nazwa": "Next",
+      "swatche": [
+       {
+        "kod": "NX10",
+        "plik": "profim-tk-next-01.webp"
+       },
+       {
+        "kod": "NX12",
+        "plik": "profim-tk-next-02.webp"
+       },
+       {
+        "kod": "NX14",
+        "plik": "profim-tk-next-03.webp"
+       },
+       {
+        "kod": "NX16",
+        "plik": "profim-tk-next-04.webp"
+       },
+       {
+        "kod": "NX15",
+        "plik": "profim-tk-next-05.webp"
+       },
+       {
+        "kod": "NX11",
+        "plik": "profim-tk-next-06.webp"
+       },
+       {
+        "kod": "NX1",
+        "plik": "profim-tk-next-07.webp"
+       },
+       {
+        "kod": "NX7",
+        "plik": "profim-tk-next-08.webp"
+       }
+      ],
+      "duza": "profim-tk-next-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Alba",
+     "Evo",
+     "Next"
+    ]
+   },
+   {
+    "grupa": 1,
+    "etykieta": "grupa 1",
+    "tkaniny": [
+     {
+      "nazwa": "Cura Loop",
+      "swatche": [
+       {
+        "kod": "Cura-60999",
+        "plik": "profim-tk-cura-01.webp",
+        "hi": "textures/hi-cura-loop-Cura60999.webp"
+       },
+       {
+        "kod": "Cura-60109",
+        "plik": "profim-tk-cura-02.webp"
+       },
+       {
+        "kod": "Cura-60110",
+        "plik": "profim-tk-cura-03.webp",
+        "hi": "textures/hi-cura-loop-Cura60110.webp"
+       },
+       {
+        "kod": "Cura-61168",
+        "plik": "profim-tk-cura-04.webp",
+        "hi": "textures/hi-cura-loop-Cura61168.webp"
+       },
+       {
+        "kod": "Cura-66165",
+        "plik": "profim-tk-cura-05.webp"
+       },
+       {
+        "kod": "Cura-66170",
+        "plik": "profim-tk-cura-06.webp",
+        "hi": "textures/hi-cura-loop-Cura66170.webp"
+       },
+       {
+        "kod": "Cura-66167",
+        "plik": "profim-tk-cura-07.webp",
+        "hi": "textures/hi-cura-loop-Cura66167.webp"
+       },
+       {
+        "kod": "Cura-68182",
+        "plik": "profim-tk-cura-08.webp",
+        "hi": "textures/hi-cura-loop-Cura68182.webp"
+       },
+       {
+        "kod": "Cura-68186",
+        "plik": "profim-tk-cura-09.webp",
+        "hi": "textures/hi-cura-loop-Cura68186.webp"
+       },
+       {
+        "kod": "Cura-62083",
+        "plik": "profim-tk-cura-10.webp",
+        "hi": "textures/hi-cura-loop-Cura62083.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Medley",
+      "swatche": [
+       {
+        "kod": "60003_ME14",
+        "plik": "profim-tk-medley-01.webp"
+       },
+       {
+        "kod": "60999_ME16",
+        "plik": "profim-tk-medley-02.webp"
+       },
+       {
+        "kod": "67006_ME9",
+        "plik": "profim-tk-medley-03.webp"
+       },
+       {
+        "kod": "66007_ME10",
+        "plik": "profim-tk-medley-04.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Sprint",
+      "swatche": [
+       {
+        "kod": "PS030",
+        "plik": "profim-tk-sprint-01.webp",
+        "hi": "textures/hi-sprint-PS030.webp"
+       },
+       {
+        "kod": "PS004",
+        "plik": "profim-tk-sprint-02.webp",
+        "hi": "textures/hi-sprint-PS004.webp"
+       },
+       {
+        "kod": "PS039",
+        "plik": "profim-tk-sprint-03.webp",
+        "hi": "textures/hi-sprint-PS039.webp"
+       },
+       {
+        "kod": "PS040",
+        "plik": "profim-tk-sprint-04.webp",
+        "hi": "textures/hi-sprint-PS040.webp"
+       },
+       {
+        "kod": "PS041",
+        "plik": "profim-tk-sprint-05.webp"
+       },
+       {
+        "kod": "PS033",
+        "plik": "profim-tk-sprint-06.webp"
+       },
+       {
+        "kod": "PS028",
+        "plik": "profim-tk-sprint-07.webp"
+       },
+       {
+        "kod": "07PS010",
+        "plik": "profim-tk-sprint-08.webp",
+        "hi": "textures/hi-sprint-07PS010.webp"
+       }
+      ],
+      "duza": "profim-tk-sprint-duza.webp"
+     },
+     {
+      "nazwa": "Valencia",
+      "swatche": [
+       {
+        "kod": "107-4045",
+        "plik": "profim-tk-valencia-01.webp",
+        "hi": "textures/hi-valencia-1074045.webp"
+       },
+       {
+        "kod": "107-4003",
+        "plik": "profim-tk-valencia-02.webp",
+        "hi": "textures/hi-valencia-1074003.webp"
+       },
+       {
+        "kod": "107-9035",
+        "plik": "profim-tk-valencia-03.webp",
+        "hi": "textures/hi-valencia-1079035.webp"
+       },
+       {
+        "kod": "107-4042",
+        "plik": "profim-tk-valencia-04.webp"
+       },
+       {
+        "kod": "107-2116",
+        "plik": "profim-tk-valencia-05.webp"
+       },
+       {
+        "kod": "107-0002",
+        "plik": "profim-tk-valencia-06.webp"
+       },
+       {
+        "kod": "107-2107",
+        "plik": "profim-tk-valencia-07.webp"
+       },
+       {
+        "kod": "107-0034",
+        "plik": "profim-tk-valencia-08.webp",
+        "hi": "textures/hi-valencia-1070034.webp"
+       }
+      ],
+      "duza": "profim-tk-valencia-duza.webp"
+     },
+     {
+      "nazwa": "Xtreme",
+      "swatche": [
+       {
+        "kod": "YS009",
+        "plik": "profim-tk-xtreme-01.webp"
+       },
+       {
+        "kod": "YS145",
+        "plik": "profim-tk-xtreme-02.webp"
+       },
+       {
+        "kod": "YS081",
+        "plik": "profim-tk-xtreme-03.webp"
+       },
+       {
+        "kod": "YS094",
+        "plik": "profim-tk-xtreme-04.webp"
+       },
+       {
+        "kod": "YS026",
+        "plik": "profim-tk-xtreme-05.webp"
+       },
+       {
+        "kod": "YS047",
+        "plik": "profim-tk-xtreme-06.webp"
+       },
+       {
+        "kod": "YS096",
+        "plik": "profim-tk-xtreme-07.webp"
+       },
+       {
+        "kod": "YS136",
+        "plik": "profim-tk-xtreme-08.webp"
+       },
+       {
+        "kod": "YS079",
+        "plik": "profim-tk-xtreme-09.webp"
+       }
+      ],
+      "duza": "profim-tk-xtreme-duza.webp"
+     }
+    ],
+    "sklad": [
+     "Cura Loop",
+     "Medley",
+     "Sprint",
+     "Valencia",
+     "Xtreme"
+    ]
+   },
+   {
+    "grupa": 2,
+    "etykieta": "grupa 2",
+    "tkaniny": [
+     {
+      "nazwa": "Select",
+      "swatche": [
+       {
+        "kod": "Select_60999",
+        "plik": "profim-tk-select-01.webp"
+       },
+       {
+        "kod": "Select_60051",
+        "plik": "profim-tk-select-02.webp"
+       },
+       {
+        "kod": "Select_60134",
+        "plik": "profim-tk-select-03.webp"
+       },
+       {
+        "kod": "Select_60003",
+        "plik": "profim-tk-select-04.webp"
+       },
+       {
+        "kod": "Select_60139",
+        "plik": "profim-tk-select-05.webp"
+       },
+       {
+        "kod": "Select_66194",
+        "plik": "profim-tk-select-06.webp"
+       },
+       {
+        "kod": "Select_66071",
+        "plik": "profim-tk-select-07.webp"
+       },
+       {
+        "kod": "Select_67097",
+        "plik": "profim-tk-select-08.webp"
+       },
+       {
+        "kod": "Select_67098",
+        "plik": "profim-tk-select-09.webp"
+       },
+       {
+        "kod": "Select_68209",
+        "plik": "profim-tk-select-10.webp"
+       },
+       {
+        "kod": "Select_68210",
+        "plik": "profim-tk-select-11.webp"
+       },
+       {
+        "kod": "Select_60132",
+        "plik": "profim-tk-select-12.webp"
+       },
+       {
+        "kod": "Select_61186",
+        "plik": "profim-tk-select-13.webp"
+       },
+       {
+        "kod": "Select_65117",
+        "plik": "profim-tk-select-14.webp"
+       },
+       {
+        "kod": "Select_61184",
+        "plik": "profim-tk-select-15.webp"
+       },
+       {
+        "kod": "Select_62097",
+        "plik": "profim-tk-select-16.webp"
+       }
+      ],
+      "duza": "profim-tk-select-duza.webp"
+     },
+     {
+      "nazwa": "Tonal",
+      "swatche": [
+       {
+        "kod": "60122",
+        "plik": "profim-tk-tonal-01.webp"
+       },
+       {
+        "kod": "60124",
+        "plik": "profim-tk-tonal-02.webp"
+       },
+       {
+        "kod": "60999",
+        "plik": "profim-tk-tonal-03.webp"
+       },
+       {
+        "kod": "61180",
+        "plik": "profim-tk-tonal-04.webp"
+       },
+       {
+        "kod": "64210",
+        "plik": "profim-tk-tonal-05.webp"
+       },
+       {
+        "kod": "64211",
+        "plik": "profim-tk-tonal-06.webp"
+       },
+       {
+        "kod": "67089",
+        "plik": "profim-tk-tonal-07.webp"
+       },
+       {
+        "kod": "67090",
+        "plik": "profim-tk-tonal-08.webp"
+       }
+      ],
+      "extended": true
+     }
+    ],
+    "sklad": [
+     "Select",
+     "Tonal"
+    ]
+   },
+   {
+    "grupa": 3,
+    "etykieta": "grupa 3",
+    "tkaniny": [
+     {
+      "nazwa": "Capture",
+      "swatche": [
+       {
+        "kod": "4102",
+        "plik": "profim-tk-capture-01.webp"
+       },
+       {
+        "kod": "4301",
+        "plik": "profim-tk-capture-02.webp"
+       },
+       {
+        "kod": "4401",
+        "plik": "profim-tk-capture-03.webp"
+       },
+       {
+        "kod": "4601",
+        "plik": "profim-tk-capture-04.webp"
+       },
+       {
+        "kod": "5101",
+        "plik": "profim-tk-capture-05.webp"
+       },
+       {
+        "kod": "5103",
+        "plik": "profim-tk-capture-06.webp"
+       },
+       {
+        "kod": "5501",
+        "plik": "profim-tk-capture-07.webp"
+       },
+       {
+        "kod": "6001",
+        "plik": "profim-tk-capture-08.webp"
+       },
+       {
+        "kod": "6401",
+        "plik": "profim-tk-capture-09.webp"
+       },
+       {
+        "kod": "6601",
+        "plik": "profim-tk-capture-10.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Mainline Flax",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     },
+     {
+      "nazwa": "Oceanic",
+      "swatche": [
+       {
+        "kod": "OOC01-Flotsam",
+        "plik": "profim-tk-oceanic-01.webp"
+       },
+       {
+        "kod": "OOC08-Bay",
+        "plik": "profim-tk-oceanic-02.webp"
+       },
+       {
+        "kod": "OOC14-Riptide",
+        "plik": "profim-tk-oceanic-03.webp"
+       },
+       {
+        "kod": "OOC13-Paddle",
+        "plik": "profim-tk-oceanic-04.webp"
+       },
+       {
+        "kod": "OOC06-Atoll",
+        "plik": "profim-tk-oceanic-05.webp"
+       },
+       {
+        "kod": "OOC11-Neptune",
+        "plik": "profim-tk-oceanic-06.webp"
+       },
+       {
+        "kod": "OOC04-Sea",
+        "plik": "profim-tk-oceanic-07.webp"
+       },
+       {
+        "kod": "OOC12-Aquatic",
+        "plik": "profim-tk-oceanic-08.webp"
+       },
+       {
+        "kod": "OOC16-Seafarer",
+        "plik": "profim-tk-oceanic-09.webp"
+       }
+      ]
+     },
+     {
+      "nazwa": "Parcel Loop",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     },
+     {
+      "nazwa": "Step",
+      "swatche": [
+       {
+        "kod": "60091",
+        "plik": "profim-tk-step-01.webp",
+        "hi": "textures/hi-step-60091.webp"
+       },
+       {
+        "kod": "60999_ST16",
+        "plik": "profim-tk-step-02.webp",
+        "hi": "textures/hi-step-60999ST16.webp"
+       },
+       {
+        "kod": "62057",
+        "plik": "profim-tk-step-03.webp"
+       },
+       {
+        "kod": "67004",
+        "plik": "profim-tk-step-04.webp",
+        "hi": "textures/hi-step-67004.webp"
+       },
+       {
+        "kod": "66152",
+        "plik": "profim-tk-step-05.webp"
+       },
+       {
+        "kod": "68161",
+        "plik": "profim-tk-step-06.webp"
+       },
+       {
+        "kod": "60090",
+        "plik": "profim-tk-step-07.webp",
+        "hi": "textures/hi-step-60090.webp"
+       },
+       {
+        "kod": "63075",
+        "plik": "profim-tk-step-08.webp"
+       }
+      ],
+      "duza": "profim-tk-step-duza.webp"
+     },
+     {
+      "nazwa": "Synergy",
+      "swatche": [
+       {
+        "kod": "LDS08",
+        "plik": "profim-tk-synergy-01.webp",
+        "hi": "textures/hi-synergy-LDS08.webp"
+       },
+       {
+        "kod": "LDS16",
+        "plik": "profim-tk-synergy-02.webp"
+       },
+       {
+        "kod": "LDS17_SY15",
+        "plik": "profim-tk-synergy-03.webp",
+        "hi": "textures/hi-synergy-LDS17SY15.webp"
+       },
+       {
+        "kod": "LDS62",
+        "plik": "profim-tk-synergy-04.webp"
+       },
+       {
+        "kod": "LDS56",
+        "plik": "profim-tk-synergy-05.webp",
+        "hi": "textures/hi-synergy-LDS56.webp"
+       },
+       {
+        "kod": "LDS49",
+        "plik": "profim-tk-synergy-06.webp",
+        "hi": "textures/hi-synergy-LDS49.webp"
+       },
+       {
+        "kod": "LDS74",
+        "plik": "profim-tk-synergy-07.webp"
+       },
+       {
+        "kod": "LDS73_SY3",
+        "plik": "profim-tk-synergy-08.webp",
+        "hi": "textures/hi-synergy-LDS73SY3.webp"
+       }
+      ],
+      "duza": "profim-tk-synergy-duza.webp"
+     },
+     {
+      "nazwa": "Technicolour",
+      "swatche": [],
+      "placeholder": "zapytaj o wzornik"
+     }
+    ],
+    "sklad": [
+     "Capture",
+     "Mainline Flax",
+     "Oceanic",
+     "Parcel Loop",
+     "Step",
+     "Synergy",
+     "Technicolour"
+    ]
+   },
+   {
+    "grupa": 4,
+    "etykieta": "grupa 4",
+    "tkaniny": [
+     {
+      "nazwa": "Steelcut 3",
+      "swatche": [
+       {
+        "kod": "0190",
+        "plik": "profim-tk-steelcut-3-01.webp"
+       },
+       {
+        "kod": "0655",
+        "plik": "profim-tk-steelcut-3-02.webp"
+       }
+      ],
+      "extended": true
+     },
+     {
+      "nazwa": "Steelcut Trio 3",
+      "swatche": [
+       {
+        "kod": "0133",
+        "plik": "profim-tk-steelcut-trio-3-01.webp"
+       },
+       {
+        "kod": "0153",
+        "plik": "profim-tk-steelcut-trio-3-02.webp"
+       },
+       {
+        "kod": "0213",
+        "plik": "profim-tk-steelcut-trio-3-03.webp"
+       },
+       {
+        "kod": "0253",
+        "plik": "profim-tk-steelcut-trio-3-04.webp"
+       },
+       {
+        "kod": "0276",
+        "plik": "profim-tk-steelcut-trio-3-05.webp"
+       },
+       {
+        "kod": "0383",
+        "plik": "profim-tk-steelcut-trio-3-06.webp"
+       },
+       {
+        "kod": "0645",
+        "plik": "profim-tk-steelcut-trio-3-07.webp"
+       },
+       {
+        "kod": "0796",
+        "plik": "profim-tk-steelcut-trio-3-08.webp"
+       }
+      ],
+      "extended": true
+     }
+    ],
+    "sklad": [
+     "Steelcut 3",
+     "Steelcut Trio 3"
+    ]
+   }
+  ],
+  "extended_info": "Tkaniny Extended (Tonal, Steelcut 3, Steelcut Trio 3) wydłużają termin o ok. 2 tygodnie — bez dopłaty.",
+  "siatki": [
+   "Runner"
+  ],
+  "osie": [
+   {
+    "typ": "stelaz",
+    "nazwa": "Rodzaj stelaża",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "Wersja stelaża",
+      "probki": [
+       {
+        "kod": "",
+        "nazwa": "czarny (standard)",
+        "hex": "#1c1c1c",
+        "verified": false
+       },
+       {
+        "kod": "7CFRA001",
+        "nazwa": "chrom",
+        "hex": "#cbd0d3",
+        "verified": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "typ": "stelaz",
+    "nazwa": "Wykończenie bazy / stelaża",
+    "verified": true,
+    "items": [
+     {
+      "nazwa": "Kolor lakieru (RAL)",
+      "probki": [
+       {
+        "kod": "7COPR002",
+        "nazwa": "MetallicPro",
+        "hex": "#34363a",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Biały RAL 9016",
+        "hex": "#f1f0ea",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Ciemnozielony RAL 6004",
+        "hex": "#1f3a3d",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Granatowy RAL 5003",
+        "hex": "#1f3149",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Burgund RAL 3005",
+        "hex": "#4e1c1b",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Salvia/Zielony RAL 6021",
+        "hex": "#89ac76",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Niebieski RAL 5014",
+        "hex": "#637293",
+        "verified": false
+       },
+       {
+        "kod": "7COPR002",
+        "nazwa": "Terakota RAL 3012",
+        "hex": "#c6846d",
+        "verified": false
+       },
+       {
+        "kod": "7COPR003",
+        "nazwa": "Jasnoszary",
+        "hex": "#c9c9c9",
+        "verified": false
+       },
+       {
+        "kod": "7COPR003",
+        "nazwa": "Szary",
+        "hex": "#8a8a8a",
+        "verified": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
