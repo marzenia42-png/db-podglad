@@ -1,0 +1,638 @@
+{
+ "schema_version": "1.0",
+ "id": "profim-revo-stoly-kawowe",
+ "status": "ready",
+ "producent": "Profim",
+ "gwarancja": "5 lat gwarancji",
+ "kolekcja": "Revo Tables",
+ "kategoria": {
+  "sciezka": [
+   "producenci",
+   "profim",
+   "stoliki-kawowe"
+  ],
+  "nazwa_kategorii": "Stoliki kawowe",
+  "podkategoria_slug": "revo",
+  "podkategoria_nazwa": "Revo"
+ },
+ "termin_realizacji": null,
+ "warianty": [
+  {
+   "kod": "C75",
+   "nazwa": "Revo C75",
+   "klasa": "stół",
+   "wyroznik": "Revo C75 — 750 × 750 × 450 mm",
+   "wycena_label": "Revo C75 (750 × 750 × 450 mm)  [art. MRVC750000]",
+   "domyslny": true,
+   "opis_db": "Stolik kawowy Revo o blacie 75 cm. Do fotela lub krótkiej sofy.",
+   "specyfikacja": {
+    "blat": {
+     "wartosc": "grubość 13 mm; forniry naturalne (jesion, buk, dąb, orzech), forniry barwione lub HPL — szeroka paleta kolorów",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "podstawa: blacha metalowa 6 mm; kolumna: rura metalowa Ø60 mm (gr. 2 mm); baza kwadratowa, płaska",
+     "verified": true
+    },
+    "kolory_stelaza": {
+     "wartosc": "MetallicPro, czarny, biały, jasnoszary, szary, ciemnozielony, granatowy, burgund, salvia/zielony, niebieski, terracota",
+     "verified": true
+    },
+    "wykonczenia_blatu": {
+     "wartosc": "naturalne NA/NB/NO/NW; barwione jesion CNA01–CNA07; HPL LW01–LW07",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "450 mm",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "750 × 750 × 450 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EN 15372",
+      "Greenguard Gold",
+      "EPD"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Pearson Lloyd",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-revo-c75-dims.svg",
+   "zdjecia": {
+    "wzorzec": "profim-revo-c75-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-revo-c75-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "ksztalt_blatu": {
+     "wartosc": "prostokątny",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "baza kwadratowa",
+     "verified": true
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "C150",
+   "nazwa": "Revo C150",
+   "klasa": "stół",
+   "wyroznik": "Revo C150 — 1500 × 750 × 450 mm",
+   "wycena_label": "Revo C150 (1500 × 750 × 450 mm)  [art. MRVC150000]",
+   "domyslny": false,
+   "opis_db": "Stolik kawowy Revo o blacie 150 cm. Przed długą sofą albo pośrodku strefy relaksu.",
+   "specyfikacja": {
+    "blat": {
+     "wartosc": "grubość 13 mm; forniry naturalne (jesion, buk, dąb, orzech), forniry barwione lub HPL — szeroka paleta kolorów",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "podstawa: blacha metalowa 6 mm; kolumna: rura metalowa Ø60 mm (gr. 2 mm); baza prostokątna, płaska",
+     "verified": true
+    },
+    "kolory_stelaza": {
+     "wartosc": "MetallicPro, czarny, biały, jasnoszary, szary, ciemnozielony, granatowy, burgund, salvia/zielony, niebieski, terracota",
+     "verified": true
+    },
+    "wykonczenia_blatu": {
+     "wartosc": "naturalne NA/NB/NO/NW; barwione jesion CNA01–CNA07; HPL LW01–LW07",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "450 mm",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "1500 × 750 × 450 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EN 15372",
+      "Greenguard Gold",
+      "EPD"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Pearson Lloyd",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-revo-c150-dims.svg",
+   "zdjecia": {
+    "wzorzec": "profim-revo-c150-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-revo-c150-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "ksztalt_blatu": {
+     "wartosc": "prostokątny",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "baza prostokątna",
+     "verified": true
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "LS65",
+   "nazwa": "Revo LS65",
+   "klasa": "stół",
+   "wyroznik": "Revo LS65 — 650 × 350 × 670 mm",
+   "wycena_label": "Revo LS65 (650 × 350 × 670 mm)  [art. MRVLS65000]",
+   "domyslny": false,
+   "opis_db": "Stolik pomocniczy Revo. Dostawiany do sofy — na laptopa lub dokumenty.",
+   "specyfikacja": {
+    "blat": {
+     "wartosc": "grubość 13 mm; forniry naturalne (jesion, buk, dąb, orzech), forniry barwione lub HPL — szeroka paleta kolorów",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "podstawa: blacha metalowa 6 mm; kolumna: rura metalowa Ø60 mm (gr. 2 mm); baza prostokątna, płaska",
+     "verified": true
+    },
+    "kolory_stelaza": {
+     "wartosc": "MetallicPro, czarny, biały, jasnoszary, szary, ciemnozielony, granatowy, burgund, salvia/zielony, niebieski, terracota",
+     "verified": true
+    },
+    "wykonczenia_blatu": {
+     "wartosc": "naturalne NA/NB/NO/NW; barwione jesion CNA01–CNA07; HPL LW01–LW07",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "670 mm",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "650 × 350 × 670 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EN 15372",
+      "Greenguard Gold",
+      "EPD"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Pearson Lloyd",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-revo-ls65-dims.svg",
+   "zdjecia": {
+    "wzorzec": "profim-revo-ls65-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-revo-ls65-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "ksztalt_blatu": {
+     "wartosc": "prostokątny",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "baza prostokątna",
+     "verified": true
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  },
+  {
+   "kod": "LR48",
+   "nazwa": "Revo LR48",
+   "klasa": "stół",
+   "wyroznik": "Revo LR48 — Ø480 × 670 mm",
+   "wycena_label": "Revo LR48 (Ø480 × 670 mm)  [art. MRVLR48000]",
+   "domyslny": false,
+   "opis_db": "Mały stolik pomocniczy Revo. Dostawiany bokiem do siedziska — na kawę i drobiazgi.",
+   "specyfikacja": {
+    "blat": {
+     "wartosc": "grubość 13 mm; forniry naturalne (jesion, buk, dąb, orzech), forniry barwione lub HPL — szeroka paleta kolorów",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "podstawa: blacha metalowa 6 mm; kolumna: rura metalowa Ø60 mm (gr. 2 mm); baza okrągła, płaska",
+     "verified": true
+    },
+    "kolory_stelaza": {
+     "wartosc": "MetallicPro, czarny, biały, jasnoszary, szary, ciemnozielony, granatowy, burgund, salvia/zielony, niebieski, terracota",
+     "verified": true
+    },
+    "wykonczenia_blatu": {
+     "wartosc": "naturalne NA/NB/NO/NW; barwione jesion CNA01–CNA07; HPL LW01–LW07",
+     "verified": true
+    },
+    "wysokosc": {
+     "wartosc": "670 mm",
+     "verified": true
+    },
+    "wymiary_mm": {
+     "wartosc": "Ø480 × 670 mm",
+     "verified": true,
+     "ocr": "vision"
+    },
+    "certyfikaty": {
+     "wartosc": [
+      "Möbelfakta",
+      "EN 15372",
+      "Greenguard Gold",
+      "EPD"
+     ],
+     "verified": true
+    },
+    "projektant": {
+     "wartosc": "Pearson Lloyd",
+     "verified": true
+    }
+   },
+   "rysunek_wymiarowy": "profim-revo-lr48-dims.svg",
+   "zdjecia": {
+    "wzorzec": "profim-revo-lr48-{n}.webp",
+    "od": 1,
+    "lista": [
+     "profim-revo-lr48-1.webp"
+    ]
+   },
+   "atrybuty_porownania": {
+    "ksztalt_blatu": {
+     "wartosc": "okrągły",
+     "verified": true
+    },
+    "stelaz": {
+     "wartosc": "baza okrągła",
+     "verified": true
+    },
+    "klasa_cenowa": {
+     "wartosc": null,
+     "verified": false
+    }
+   }
+  }
+ ],
+ "galeria_start": "aranz",
+ "galeria": [
+  {
+   "plik": "profim-revo-kawowe-aranz-1.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  },
+  {
+   "plik": "profim-revo-kawowe-aranz-2.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  },
+  {
+   "plik": "profim-revo-kawowe-aranz-3.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  },
+  {
+   "plik": "profim-revo-kawowe-aranz-4.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  },
+  {
+   "plik": "profim-revo-kawowe-aranz-5.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  },
+  {
+   "plik": "profim-revo-kawowe-aranz-6.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  },
+  {
+   "plik": "profim-revo-kawowe-aranz-7.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  },
+  {
+   "plik": "profim-revo-kawowe-aranz-8.webp",
+   "wariant": "wspoln",
+   "kazdy": true,
+   "rola": "aranz"
+  }
+ ],
+ "cechy_kolekcji": [
+  "Projekt studia Pearson Lloyd — ta sama rodzina co stoły konferencyjne Revo",
+  "Stoliki kawowe C75 i C150 (wys. 450 mm)",
+  "Stoliki pomocnicze LS65 i okrągły LR48 (wys. 670 mm)",
+  "Jedna stalowa kolumna na płaskiej podstawie",
+  "Blat 13 mm: fornir naturalny, fornir barwiony lub HPL",
+  "Stelaż w 11 kolorach, dowolne łączenie z kolorem blatu",
+  "Möbelfakta, Greenguard Gold, EN 15372, EPD"
+ ],
+ "materialy": [
+  {
+   "typ": "wzornik",
+   "nazwa": "Karta kolorów standardowych Profim (PDF)",
+   "plik": "profim-karta-kolorow.pdf",
+   "okladka": "profim-karta-kolorow-okladka.webp"
+  },
+  {
+   "typ": "katalog",
+   "nazwa": "Katalog ogólny Profim — Seating Book (PDF)",
+   "plik": "profim-katalog-ogolny.pdf",
+   "okladka": "profim-katalog-ogolny-okladka.webp"
+  }
+ ],
+ "wideo": [],
+ "archetyp": "stolik-kawowy",
+ "kategorie": [
+  "stoliki-kawowe"
+ ],
+ "segmenty": [],
+ "wybor_klienta": {
+  "produkt": "Revo Tables",
+  "wariant": "C75",
+  "tkanina": null,
+  "ilosc": 1,
+  "konfiguracja": {}
+ },
+ "kontakt": {
+  "telefon": "+48506147435",
+  "telefon_display": "506 147 435",
+  "email": "dbmeble@dbmeble.pl",
+  "cta": "Umów konsultację"
+ },
+ "opis_krotki": "Stoliki Revo projektu Pearson Lloyd — niskie C75 i C150 (wys. 450 mm) oraz pomocnicze LS65 i okrągły LR48 (wys. 670 mm). Blat 13 mm z forniru albo HPL, stelaż w 11 kolorach.",
+ "opis_nadrzedny": "Stoliki Revo to część kolekcji stołów Profim zaprojektowanej przez studio Pearson Lloyd. Tak jak większe stoły z tej rodziny, stoją na jednej kolumnie z płaską, stalową podstawą.\n\nDo wyboru są dwa stoliki kawowe o wysokości 450 mm — kwadratowy C75 (750 × 750 mm) i podłużny C150 (1500 × 750 mm) — oraz dwa wyższe stoliki pomocnicze o wysokości 670 mm: prostokątny LS65 (650 × 350 mm) i okrągły LR48 (Ø 480 mm). Rysunek każdego modelu jest w zakładce Wymiary.\n\nPodstawa jest z blachy stalowej grubości 6 mm, kolumna z rury o średnicy 60 mm. Blat ma 13 mm grubości: fornir naturalny (jesion, buk, dąb, orzech), fornir jesionowy barwiony albo HPL. Stelaż jest w 11 kolorach i łączy się dowolnie z kolorem blatu — wszystkie próbki są w zakładce Wzornik.\n\nStoliki mają certyfikaty Möbelfakta i Greenguard Gold, przeszły badania wg normy EN 15372 i mają deklarację środowiskową EPD.",
+ "uzupelniajace": [
+  {
+   "typ": "system",
+   "id": "profim-revo-stol",
+   "nazwa": "Revo — system modułowy",
+   "uwaga": "z tej samej kolekcji Revo (Pearson Lloyd)"
+  }
+ ],
+ "faqpage": true,
+ "faq": [
+  {
+   "pytanie": "Jakie stoliki są w kolekcji Revo?",
+   "odpowiedz": "Dwa stoliki kawowe o wysokości 450 mm — C75 (750 × 750 mm) i C150 (1500 × 750 mm) — oraz dwa stoliki pomocnicze o wysokości 670 mm: LS65 (650 × 350 mm) i okrągły LR48 (Ø 480 mm).",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czym różni się stolik kawowy od pomocniczego?",
+   "odpowiedz": "Stoliki kawowe C75 i C150 są niskie (450 mm) i stają przed sofą albo pośrodku strefy wypoczynku. Stoliki pomocnicze LS65 i LR48 są wyższe (670 mm) i dostawia się je obok fotela lub sofy.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Z czego są wykonane?",
+   "odpowiedz": "Podstawa to płaska blacha stalowa grubości 6 mm, kolumna — rura stalowa o średnicy 60 mm. Blat ma 13 mm grubości: fornir naturalny, fornir jesionowy barwiony albo HPL.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie kolory są dostępne?",
+   "odpowiedz": "Stelaż w 11 kolorach. Blat w czterech fornirach naturalnych (jesion, buk, dąb, orzech), pięciu kolorach forniru barwionego i sześciu kolorach HPL. Próbki zobaczą Państwo w zakładce Wzornik.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy stoliki pasują do stołów konferencyjnych Revo?",
+   "odpowiedz": "Tak — to jedna kolekcja tego samego projektanta, z tymi samymi wykończeniami blatu i stelaża. Można więc urządzić salę spotkań i strefę wypoczynku w jednym stylu.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Czy stoliki pasują do sof Revo?",
+   "odpowiedz": "Tak — sofy i stoliki Revo zaprojektowało to samo studio Pearson Lloyd; kolory stelaża i blatu można dobrać do tkanin sof.",
+   "faqpage": true
+  },
+  {
+   "pytanie": "Jakie certyfikaty mają stoliki Revo?",
+   "odpowiedz": "Möbelfakta, Greenguard Gold, badania wg normy EN 15372 oraz deklaracja środowiskowa EPD.",
+   "faqpage": true
+  }
+ ],
+ "seo": {
+  "title": "Revo stoliki kawowe Profim — C75, C150, LS65, LR48 | DB Meble",
+  "meta": "Stoliki Revo Profim (Pearson Lloyd): niskie C75 i C150 oraz pomocnicze LS65 i okrągły LR48. Blat 13 mm z forniru lub HPL, stelaż w 11 kolorach."
+ },
+ "h1": "Revo — stoliki kawowe",
+ "zdjecie_glowne": "profim-revo-kawowe-aranz-1.webp",
+ "projektant": "Pearson Lloyd",
+ "warstwa2_wzornik": {
+  "render": false,
+  "osie": [
+   {
+    "typ": "stelaz",
+    "nazwa": "Kolor stelaża",
+    "probki": [
+     {
+      "nazwa": "MetallicPro",
+      "plik": "profim-revo-stel-metallicpro.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Czarny",
+      "kod": "RAL 9005",
+      "plik": "profim-revo-stel-czarny.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Biały",
+      "kod": "RAL 9016",
+      "plik": "profim-revo-stel-bialy.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Jasnoszary",
+      "plik": "profim-revo-stel-jasnoszary.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Szary",
+      "plik": "profim-revo-stel-szary.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Ciemnozielony",
+      "kod": "RAL 6004",
+      "plik": "profim-revo-stel-ciemnozielony.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Granatowy",
+      "kod": "RAL 5003",
+      "plik": "profim-revo-stel-granatowy.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Burgund",
+      "kod": "RAL 3005",
+      "plik": "profim-revo-stel-burgund.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Zielony (salvia)",
+      "kod": "RAL 6021",
+      "plik": "profim-revo-stel-salvia.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Niebieski",
+      "kod": "RAL 5014",
+      "plik": "profim-revo-stel-niebieski.webp",
+      "verified": true
+     },
+     {
+      "nazwa": "Terakota",
+      "kod": "RAL 3012",
+      "plik": "profim-revo-stel-terakota.webp",
+      "verified": true
+     }
+    ]
+   },
+   {
+    "typ": "blat",
+    "nazwa": "Kolor blatu",
+    "items": [
+     {
+      "nazwa": "Fornir naturalny",
+      "probki": [
+       {
+        "nazwa": "Jesion",
+        "kod": "NA",
+        "plik": "profim-revo-forn-na.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Buk",
+        "kod": "NB",
+        "plik": "profim-revo-forn-nb.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Dąb",
+        "kod": "NO",
+        "plik": "profim-revo-forn-no.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Orzech",
+        "kod": "NW",
+        "plik": "profim-revo-forn-nw.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "Fornir barwiony",
+      "probki": [
+       {
+        "nazwa": "Jesion biały",
+        "kod": "CNA01",
+        "plik": "profim-revo-forn-cna01.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Jesion czarny",
+        "kod": "CNA02",
+        "plik": "profim-revo-forn-cna02.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Jesion ciemnozielony",
+        "kod": "CNA05 · RAL 6004",
+        "plik": "profim-revo-forn-cna05.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Jesion granatowy",
+        "kod": "CNA06 · RAL 5003",
+        "plik": "profim-revo-forn-cna06.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Jesion bordowy",
+        "kod": "CNA07 · RAL 3005",
+        "plik": "profim-revo-forn-cna07.webp",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "nazwa": "HPL",
+      "probki": [
+       {
+        "nazwa": "Biały",
+        "kod": "LW01 · RAL 9016",
+        "plik": "profim-revo-hpl-lw01.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Jasnoszary",
+        "kod": "LW03",
+        "plik": "profim-revo-hpl-lw03.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Szary",
+        "kod": "LW04 · RAL 7037",
+        "plik": "profim-revo-hpl-lw04.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Czarny",
+        "kod": "LW02 · RAL 9011",
+        "plik": "profim-revo-hpl-lw02.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Granatowy",
+        "kod": "LW06 · RAL 5003",
+        "plik": "profim-revo-hpl-lw06.webp",
+        "verified": true
+       },
+       {
+        "nazwa": "Bordowy jasny",
+        "kod": "LW07 · RAL 3004",
+        "plik": "profim-revo-hpl-lw07.webp",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
