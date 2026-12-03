@@ -1,6 +1,6 @@
 /* straznik podgladu (generowany) */
 (function(){
-  var me=document.currentScript, BASE=new URL('./',me.src), LIVE='https://dbmeble.pl/', PAGES=["","kontakt/","o-nas/"], PDFS=[];
+  var me=document.currentScript, BASE=new URL('./',me.src), LIVE='https://dbmeble.pl/', PAGES=["kontakt/","","o-nas/","realizacje/","blog/o-nas-20-lat-mebli-biurowych/"], PDFS=[];
   var MSG='PODGL\u0104D: formularz nie wysy\u0142a wiadomo\u015bci. Na stronie dbmeble.pl wy\u015ble.';
   var of=window.fetch;
   window.fetch=function(u,o){ if(String(u&&u.url||u).indexOf('kontakt.php')>-1){ alert(MSG); return Promise.reject(new Error('podglad')); } return of.apply(this,arguments); };

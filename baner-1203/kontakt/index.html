@@ -43,7 +43,8 @@ html[data-theme=light] p{color:rgba(26,23,20,.8)}
 .khero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,24,.62) 0%,rgba(20,20,24,.72) 55%,rgba(26,26,30,.9) 100%);z-index:1}
 .khero-in{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto}
 .khero .lead{color:rgba(250,250,248,.92);max-width:52ch}
-.khero .ai-tag{margin-top:22px;color:rgba(250,250,248,.5)}
+.hero-ai-credit{position:absolute;top:clamp(74px,11vw,94px);right:clamp(12px,3vw,28px);z-index:3;margin:0;padding:6px 12px;border-radius:4px;background:rgba(16,16,19,.5);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);color:rgba(250,250,248,.82);font:400 11px/1.35 "DM Sans",sans-serif;letter-spacing:.01em;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+@media(max-width:640px){.hero-ai-credit{top:auto;bottom:14px;right:16px;font-size:10px;line-height:1.3;padding:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0;color:rgba(250,250,248,.6)}}
 /* P0 03.12: hero ma zawsze ciemne zdjecie -> jasny tekst takze w trybie jasnym */
 .khero h1,html[data-theme=light] .khero h1{color:#FAFAF8}
 html[data-theme=light] .khero .lead{color:rgba(250,250,248,.92)}
@@ -112,8 +113,9 @@ html[data-theme=light] .form input,html[data-theme=light] .form textarea{backgro
 .form input:focus,.form textarea:focus{outline:0;border-color:var(--gold)}
 .form textarea{min-height:130px;resize:vertical}
 .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
-.rodo{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:rgba(250,250,248,.72);margin:4px 0 22px;letter-spacing:normal;text-transform:none}
-html[data-theme=light] .rodo{color:rgba(26,23,20,.7)}
+.form .rodo{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;color:rgba(250,250,248,.72);margin:4px 0 28px;letter-spacing:normal;text-transform:none}
+.form .btn{margin-top:0}
+html[data-theme=light] .form .rodo{color:rgba(26,23,20,.7)}
 .rodo input{width:auto;margin:3px 0 0;flex:0 0 auto}
 .btn{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:var(--gold);border:1px solid var(--gold);border-radius:2px;padding:16px 36px;font-weight:500;cursor:pointer;font-family:var(--sans)}
 .btn:hover{background:var(--gold-2);border-color:var(--gold-2)}
@@ -136,8 +138,8 @@ html[data-theme=light] .rodo{color:rgba(26,23,20,.7)}
     <p class="eyebrow">DB Meble · DB Concept Space</p>
     <h1>Porozmawiajmy o Twojej przestrzeni</h1>
     <p class="lead">Doradztwo, projekt, wizualizacja, wycena, dostawa i montaż — jeden partner od koncepcji po gotowe biuro. Napisz albo zadzwoń: dobierzemy rozwiązanie do tego, jak naprawdę pracuje Twój zespół.</p>
-    <p class="ai-tag">Zdjęcie ulepszone przy użyciu AI</p>
   </div>
+  <p class="hero-ai-credit" title="Zdjęcie ulepszone przy użyciu AI" aria-label="Zdjęcie ulepszone przy użyciu AI">AI</p>
 </header>
 
 <main class="wrap">
@@ -175,7 +177,6 @@ html[data-theme=light] .rodo{color:rgba(26,23,20,.7)}
       </div>
       <div class="mapcap"><b>DB Meble</b><br>ul. Słowackiego 90A · Myślenice</div>
       <span class="mappin"><svg width="46" height="58" viewBox="0 0 46 58" xmlns="http://www.w3.org/2000/svg"><path d="M23 2C12 2 3 10.5 3 21.3 3 35.6 23 56 23 56s20-20.4 20-34.7C43 10.5 34 2 23 2z" fill="#C8A96A" stroke="#1A1A1E" stroke-width="2.5"/><circle cx="23" cy="21" r="7.5" fill="#1A1A1E"/></svg></span>
-      <span class="osm">© OpenStreetMap</span>
       <span class="go">Zobacz na mapie Google →</span>
     </a>
     <p class="mapnote">Wizyty w showroomie wyłącznie po wcześniejszym umówieniu — zadzwoń <a href="tel:+48506147435">506 147 435</a> lub napisz <a href="mailto:dbmeble@dbmeble.pl">dbmeble@dbmeble.pl</a>. <span class="osmnote">Mapa: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">współtwórcy OpenStreetMap</a>.</span></p>
@@ -183,7 +184,7 @@ html[data-theme=light] .rodo{color:rgba(26,23,20,.7)}
 
   <h2>Godziny i wizyty</h2>
   <div class="hours">
-    <div><span class="d">Obsługa online i telefoniczna:</span> &nbsp; <span class="t">pon–pt 7:00–20:00</span></div>
+    <div><span class="d">Obsługa online i telefoniczna:</span> <span class="t">pon–pt 7:00–20:00</span></div>
   </div>
   <p class="note">Realizacje w całej Polsce i Europie — Kraków, Warszawa, Rzym, Londyn, Berlin, Wiedeń, Barcelona.</p>
 
