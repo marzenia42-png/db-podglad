@@ -1,0 +1,23 @@
+{
+  "_opis": "Słownik synonimów wyszukiwarki (web/search.js, UX 1202 F). Zapis bez polskich znaków i małymi literami; odmiana działa sama (rdzeń słowa). 'frazy' = zamienniki całych wyrażeń (zapytanie zawiera frazę z grupy -> pasuje dowolna fraza z tej grupy). 'slowa' = zamienniki pojedynczych słów (każde słowo z grupy pasuje zamiast każdego innego). Najdłuższa pasująca fraza wygrywa (fotel gabinetowy > fotel). Dopisując grupę sprawdź: node tools/test_szukaj.cjs",
+  "frazy": [
+    ["biurko regulowane", "biurko elektryczne", "biurko podnoszone", "biurko z regulacja wysokosci", "biurko stojace", "biurko do pracy na stojaco", "biurko sit stand"],
+    ["kabina akustyczna", "budka akustyczna", "box akustyczny", "budka telefoniczna", "kabina telefoniczna", "phone booth", "budka do rozmow", "kapsula akustyczna"],
+    ["panel akustyczny", "panel wyciszajacy", "panel dzwiekochlonny", "wyciszenie biura"],
+    ["fotel", "fotel obrotowy", "krzeslo obrotowe", "fotel biurowy", "krzeslo biurowe", "krzeslo pracownicze", "fotel pracowniczy", "krzeslo ergonomiczne", "fotel ergonomiczny"],
+    ["fotel gabinetowy", "fotel prezesowski", "fotel dyrektorski", "fotel menedzerski", "fotel managerski", "fotel kierowniczy", "fotele menedzerskie"],
+    ["krzeslo konferencyjne", "fotel konferencyjny", "krzeslo do sali konferencyjnej", "krzeslo do sali", "krzeslo do spotkan"],
+    ["stol konferencyjny", "stol do sali konferencyjnej", "stol do spotkan", "stol do sali"],
+    ["hoker", "stolek barowy", "krzeslo barowe", "hoker barowy"],
+    ["lada recepcyjna", "recepcja", "lada"],
+    ["stolik kawowy", "lawa", "stolik do kawy"],
+    ["szafa aktowa", "szafa biurowa", "szafa na dokumenty", "szafa na akta"],
+    ["szafka skrytkowa", "locker", "szafka pracownicza", "szafka na rzeczy"]
+  ],
+  "slowa": [
+    ["kabina", "budka", "boks"],
+    ["sofa", "kanapa"],
+    ["pufa", "puf"],
+    ["prezesowski", "dyrektorski", "gabinetowy", "menedzerski", "managerski", "kierowniczy"]
+  ]
+}
