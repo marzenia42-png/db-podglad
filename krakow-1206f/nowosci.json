@@ -1,0 +1,50 @@
+[
+ {
+  "typ": "realizacja",
+  "tytul": "Nowe biuro na Śląsku — dbamy o Twoją przestrzeń",
+  "link": "realizacje/biuro-open-space-slask/",
+  "zdjecie": "images/realizacje/biuro-open-space-slask/wa01.webp",
+  "data_od": "2026-11-26",
+  "data_do": "2027-05-26"
+ },
+ {
+  "typ": "poradnik",
+  "tytul": "Blog: Mały gabinet — jak urządzić",
+  "link": "blog/maly-gabinet-jak-urzadzic/",
+  "zdjecie": "images/mdd-mito-gabinetowe-elektryczne-aranz-10.webp",
+  "data_od": "2026-11-19",
+  "data_do": "2027-05-19"
+ },
+ {
+  "typ": "realizacja",
+  "tytul": "Biuro na 240 stanowisk — Wrocław",
+  "link": "blog/realizacja-wroclaw-biuro-240-stanowisk/",
+  "zdjecie": "images/realizacje/realizacja-wroclaw/01.webp",
+  "data_od": "2026-11-06",
+  "data_do": "2027-05-06"
+ },
+ {
+  "typ": "oferta",
+  "tytul": "Szatnia i lockery — nowe kategorie",
+  "link": "kategorie/szatnia/",
+  "zdjecie": "images/malow-sus-aranzacja-przebieralnia.webp",
+  "data_od": "2026-11-10",
+  "data_do": "2027-05-10"
+ },
+ {
+  "typ": "poradnik",
+  "tytul": "Szatnia pracownicza — jak dobrać szafy",
+  "link": "blog/szatnia-pracownicza-jak-dobrac-szafy-metalowe/",
+  "zdjecie": "images/malow-sum-aranzacja-fitness.webp",
+  "data_od": "2026-11-11",
+  "data_do": "2027-05-11"
+ },
+ {
+  "typ": "oferta",
+  "tytul": "Xilium — Nowy Styl",
+  "link": "producenci/nowy-styl/krzesla-obrotowe/pracownicze/nowy-styl-xilium-obrotowe/",
+  "zdjecie": "images/nowy-styl-xilium-aranz-03.jpg",
+  "data_od": "2026-11-10",
+  "data_do": "2027-05-10"
+ }
+]
